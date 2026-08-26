@@ -19,13 +19,20 @@ uv run python -m torcxo.examples.smoke_test
 ```
 torcxo/
 ├── pyproject.toml              # uv project config; CPU-only PyTorch by default
+├── samples/                    # Dummy CSV datasets
+│   ├── housing.csv             # square_feet → price (200 rows)
+│   ├── salary.csv              # years_experience → salary (150 rows)
+│   └── energy.csv              # temperature → energy_kwh (300 rows)
+├── scripts/
+│   └── generate_samples.py     # Regenerate sample CSVs (stdlib only)
 ├── src/torcxo/
 │   ├── __init__.py
 │   ├── device.py               # GPU detection + device selection
 │   ├── setup_rocm.sh           # ROCm 5.4.2 installer (run manually)
 │   └── examples/
 │       ├── smoke_test.py       # Quick GPU/PyTorch verification
-│       ├── linear_regression.py # Basic ML on synthetic data
+│       ├── linear_regression.py     # Basic ML on synthetic data
+│       ├── linear_regression.ipynb  # Notebook version with matplotlib plots
 │       └── train_mnist.py      # MNIST CNN demo
 ```
 
