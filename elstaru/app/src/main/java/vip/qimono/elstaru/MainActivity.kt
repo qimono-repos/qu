@@ -8,9 +8,16 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.adaptive.currentWindowAdaptiveInfoV2
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.lifecycle.viewmodel.compose.viewModel
+import vip.qimono.elstaru.layout.ElstaruLayoutMode
 import vip.qimono.elstaru.layout.PostureDetector
-import vip.qimono.elstaru.ui.debug.DebugTelemetryScreen
+import vip.qimono.elstaru.ui.layouts.CompactElstaruLayout
+import vip.qimono.elstaru.ui.layouts.FullyOpenElstaruLayout
+import vip.qimono.elstaru.ui.layouts.TabletopElstaruLayout
+import vip.qimono.elstaru.viewmodel.GroverViewModel
 import vip.qimono.elstaru.ui.theme.ElstaruTheme
 
 class MainActivity : ComponentActivity() {
@@ -21,13 +28,17 @@ class MainActivity : ComponentActivity() {
             ElstaruTheme {
                 val adaptiveInfo = currentWindowAdaptiveInfoV2()
                 val layoutMode = PostureDetector.calculateElstaruLayoutMode(adaptiveInfo)
+                
+                val groverViewModel: GroverViewModel = viewModel()
+                val groverState by groverViewModel.uiState.collectAsState()
 
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    DebugTelemetryScreen(
-                        layoutMode = layoutMode,
-                        adaptiveInfo = adaptiveInfo,
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                    val modifier = Modifier.padding(innerPadding)
+                    when (layoutMode) {
+                        ElstaruLayoutMode.COMPACT -> CompactElstaruLayout(state = groverState, modifier = modifier)
+                        ElstaruLayoutMode.FULLY_OPEN -> FullyOpenElstaruLayout(state = groverState, modifier = modifier)
+                        ElstaruLayoutMode.TABLETOP -> TabletopElstaruLayout(state = groverState, modifier = modifier)
+                    }
                 }
             }
         }
