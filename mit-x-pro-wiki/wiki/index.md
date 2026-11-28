@@ -153,3 +153,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/qimono-commercial-strategy]] — two audiences, fintech discovery, regional quantum campaign and signature convention.
 
 - [[analyses/trapped-ion-technology-evolution]] — approved six-axis, four-paper waterfall with CSV and four cumulative SVG frames; experimental counts distinguished from subjective impact scores.
+
+- [[analyses/plot-waterfall/README]] — perspective waterfall using the reference layer colors (#1B365D 2017, #2E6B9E 2020, #4A90E2 2023, #87CEEB 2026). Stdlib plot.py writes the SVG.
