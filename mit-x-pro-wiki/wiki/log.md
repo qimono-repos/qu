@@ -273,3 +273,7 @@ Added six-axis percentage waterfall and proposed reference events; separated fin
 ## [2026-11-28] query | Approved four-generation waterfall
 
 Added final six-axis CSV dataset, four cumulative SVG frames and linked analysis note; 2017 rear to 2026 foreground, solid lines, fixed projection. Embedded final frame in draft 002 and indexed note. Removed connectivity and unavailable comparable metrics from final design; retained earlier figures as historical alternatives. No new empirical impact measurements or raw course edits.
+
+## [2026-11-28] query | Waterfall label decluttering
+
+Only the newest visible layer carries numerical data labels in each cumulative SVG frame; historical profiles, year labels, fixed geometry and CSV values remain unchanged.
