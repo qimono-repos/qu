@@ -293,3 +293,7 @@ Added versioned source records and linked paper notes for Reiher 2017 and Zhai 2
 ## [2026-11-28] ingest | FeMoco visualization and campaign pitch
 
 Indexed RCSB 3U7Q and visualization documentation; linked draft 003, revised YC speech and PROXORA kiosk campaign/budget source. Coordinates and native build not yet tested.
+
+## [2026-11-28] query | Founder chemistry motivation and YC diligence
+
+Reopened canonical chemistry transcript, recorded timestamps and lecture caveats; expanded draft 003 with founder video, application fields, investor Q&A and Q3 teaser. Reused existing Reiher, Zhai and IEA references; no new paper or visualization changes.
