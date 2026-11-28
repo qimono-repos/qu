@@ -33,3 +33,5 @@ Manin (1980) and Feynman (1982) observed that simulating a quantum system on a c
 
 - [Introduction: quantum simulation](../sources/week-4-00-introduction-quantum-simulation.md)
 - See [[concepts/hamiltonian-simulation]], [[concepts/quantum-chemistry]], [[concepts/vqe]]
+
+Related concept: [[concepts/dmrg|DMRG — density matrix renormalization group]].
