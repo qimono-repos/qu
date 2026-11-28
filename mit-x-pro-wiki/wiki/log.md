@@ -265,3 +265,7 @@ Documented $275k funding versus client assessment funnel, agriculture and fintec
 ## [2026-11-28] query | Final XYZ visualization
 
 Added orange 2017 / light-blue 2026 waterfall SVG to draft 002; supersedes Bloch visualization, preserves independent hypothetical scores and distinguishes media visibility from cumulative impact. Refined longitudinal scientific/commercial relevance takeaway.
+
+## [2026-11-28] query | Six-axis impact refinement
+
+Added six-axis percentage waterfall and proposed reference events; separated financial attractiveness from corporate adoption; retained subjective status and original three-axis historical figure.
