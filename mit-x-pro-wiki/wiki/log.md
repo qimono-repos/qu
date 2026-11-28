@@ -301,3 +301,7 @@ Reopened canonical chemistry transcript, recorded timestamps and lecture caveats
 ## [2026-11-28] ingest | Humanitarian motivation
 
 Ingested Borlaug Nobel lecture, SOFI and UNICEF Argentina source excerpts; linked draft 003. No mortality claim or visualization change.
+
+## [2026-11-28] ingest | DMRG first-class concept
+
+Promoted existing course and external DMRG material to a dedicated concept, indexed it and added reciprocal links from simulation, chemistry, Zhai, benchmark and draft 003. No raw edits.
