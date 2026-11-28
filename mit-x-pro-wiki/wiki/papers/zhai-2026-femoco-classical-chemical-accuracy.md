@@ -34,3 +34,5 @@ A direct counterpoint to the chemistry motivation in Reiher. For Qimono, compare
 ## Reading status
 
 arXiv v2 abstract inspected 2026-11-28; full methods/page-by-page review not completed during this ingest. Full PDF available upstream; no local PDF claimed.
+
+Related concept: [[concepts/dmrg|DMRG — density matrix renormalization group]].
