@@ -34,3 +34,8 @@ Two pathways: [[concepts/phase-estimation]] (deep circuits, precise eigenvalues)
 
 - [Simulation of chemistry problems](../sources/week-4-04-simulation-of-chemistry-problems.md)
 - [Phase estimation](../sources/week-4-05-phase-estimation.md), [VQE](../sources/week-4-06-variational-quantum-eigensolver.md)
+
+## Related research papers (ingested 2026-11-28)
+
+- [[papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms]] — quantum resource estimates for nitrogenase reaction mechanisms.
+- [[papers/zhai-2026-femoco-classical-chemical-accuracy]] — classical FeMo-cofactor ground-state benchmark.
