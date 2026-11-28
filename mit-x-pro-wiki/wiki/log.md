@@ -261,3 +261,7 @@ Sent SpinQ RFQ for commercial offline 3-qubit POC system, $25k ceiling, operatio
 ## [2026-11-24] query | Separate investor and client funnels
 
 Documented $275k funding versus client assessment funnel, agriculture and fintech tracks, regional research hooks, single-signer convention. Fintech outreach drafted, not sent.
+
+## [2026-11-28] query | Final XYZ visualization
+
+Added orange 2017 / light-blue 2026 waterfall SVG to draft 002; supersedes Bloch visualization, preserves independent hypothetical scores and distinguishes media visibility from cumulative impact. Refined longitudinal scientific/commercial relevance takeaway.
