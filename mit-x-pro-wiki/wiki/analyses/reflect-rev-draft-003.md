@@ -258,3 +258,17 @@ We'll start with paid assessments and reproducible benchmarks, then turn those w
 ### Reflect & Review Q3 teaser
 
 Professor Isaac Chuang's lecture on nitrogen fixation inspired my decision to pursue industrial quantum simulation. I would invest in Zhang's research direction by identifying applications that justify improved hardware, starting with nitrogenase-inspired catalyst research for food production. Reiher's quantum resource estimates and Zhai's classical FeMoco benchmark define a concrete challenge: establish which reaction-energy calculations could benefit from quantum computation at chemical accuracy and economically meaningful cost. Through Qimono, I am pursuing seed capital and industrial discovery in parallel, with Profertil as an initial prospect. My objective is to connect scientific research, industrial demand and hardware development through reproducible benchmarks.
+
+## Humanitarian motivation — why food (2026-11-28)
+
+Founder position: Hunger should not be an accepted feature of an age of extraordinary technological capability. Argentina's food insecurity makes this motivation personal. Profitability and humanitarian value can be compatible, but cheaper ammonia alone does not guarantee food access; poverty, distribution and affordability matter. Do not equate food insecurity with deaths from starvation without cause-of-death evidence.
+
+Norman Borlaug, Nobel Peace Prize lecture (1970): “Food is the moral right of all who are born into this world.” [Primary source](https://www.nobelprize.org/prizes/peace/1970/borlaug/lecture/).
+
+SOFI 2026 estimates 645 million people faced hunger in 2025 and 2.1 billion experienced moderate/severe food insecurity. [UNICEF data](https://data.unicef.org/resources/sofi-2026/). UNICEF Argentina, June 9 2026, reports 42.3% of children and adolescents in poverty and 9.4% below the indigence line in second half of 2025. [Primary release](https://www.unicef.org/argentina/comunicados-prensa/informe-pobreza-monetaria-2026). These are not mortality statistics.
+
+Proposed original founder line: “The measure of technological progress is not only what our machines can do, but whose lives they can improve.”
+
+YC hook: We live in an age of AI and quantum computers, yet hundreds of millions of people still face hunger. I want the next technological revolution to help solve problems that matter to human survival. Professor Isaac Chuang's MIT xPRO lecture on nitrogen fixation showed me a concrete place to start: ammonia production and the search for more efficient catalysts.
+
+[[sources/food-security-humanitarian-motivation]]
