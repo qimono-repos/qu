@@ -35,6 +35,7 @@ Research papers, one note each, with a page-by-page guide and links into the con
 | [Photon polarization qubits](concepts/photon-polarization-qubits.md) | H/V ↔ 0/1, polarizers as measurements, entangled-pair measurements, half-wave plate as Z/H/X. |
 | [Quantum repeaters](concepts/quantum-repeaters.md) | No-cloning forbids amplifiers; fiber loss in dB ∝ distance; entanglement distributed by segments. |
 | [Quantum simulation](concepts/quantum-simulation.md) | Digital, analog (deformation, time-averaged), hybrid; Chuang's ideas & issues; DMRG/PEPS/MERA. |
+| [DMRG](concepts/dmrg.md) | Classical tensor-network ground-state method; FeMoco benchmark and course context. |
 | [Quantum chemistry](concepts/quantum-chemistry.md) | Molecular Hamiltonian; known-but-unsolved; Haber–Bosch vs nitrogenase; QPE vs VQE. |
 | [OpenQASM](concepts/openqasm.md) | Composer code: include, qreg, creg, measure; every statement ends in ';'. |
 | [Exactly-1 3-SAT](concepts/exactly-1-3-sat.md) | 3-CNF search problem with exactly one true literal per clause; the course's Grover oracle example (solution 101). |
