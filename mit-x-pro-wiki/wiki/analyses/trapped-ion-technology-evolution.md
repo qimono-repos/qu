@@ -22,6 +22,8 @@ Qubits are previously reported experimental counts; all five other columns are s
 
 ## Progressive sequence
 
+Each frame labels only the newest visible layer's six numerical values. Earlier layers retain their profiles and year labels without numerical clutter.
+
 ### Frame 1 — through 2017
 
 ![Cumulative frame 1](trapped-ion-waterfall/frame-2017.svg)
