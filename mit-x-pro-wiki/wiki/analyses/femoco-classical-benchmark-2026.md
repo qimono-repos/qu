@@ -16,3 +16,5 @@ Classical advantage: structured states, proven HPC workflow; drawbacks expensive
 
 - [[papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms]] — quantum resource estimates for nitrogenase reaction mechanisms.
 - [[papers/zhai-2026-femoco-classical-chemical-accuracy]] — classical FeMo-cofactor ground-state benchmark.
+
+Related concept: [[concepts/dmrg|DMRG — density matrix renormalization group]].
