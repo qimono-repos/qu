@@ -21,6 +21,8 @@ Research papers, one note each, with a page-by-page guide and links into the con
 | [Zhang et al. 2017](papers/zhang-2017-53-ion-dynamical-phase-transition.md) | 53 trapped ions: long-range Ising, dynamical phase transition. Chosen Reflect & Review paper. |
 | [O'Malley et al. 2016](papers/omalley-2016-h2-molecular-energies.md) | Google/UCSB: H₂ via VQE and Trotterized phase estimation. |
 | [Kandala et al. 2017](papers/kandala-2017-hardware-efficient-vqe.md) | IBM: hardware-efficient VQE up to BeH₂, plus a quantum magnet. |
+| [Reiher et al. 2017](papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms.md) | Fault-tolerant quantum resource estimates for nitrogenase reaction mechanisms. |
+| [Zhai et al. 2026](papers/zhai-2026-femoco-classical-chemical-accuracy.md) | Classical FeMoco ground-state benchmark; chemical accuracy and limits. |
 
 ## Concepts
 
