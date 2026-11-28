@@ -135,6 +135,76 @@ I am pursuing two complementary initiatives through Qimono: preparing a $275,000
 
 My investment philosophy is to create a feedback loop between scientific research, industrial demand and hardware development. I would fund a staged program that establishes chemical accuracy, evaluates computational cost and identifies the hardware capabilities needed for practical quantum advantage.
 
+## 7. Implementation ecosystem: Argentina's emerging quantum valley
+
+“Quantum Valley” is Qimono's proposed positioning, not an official designation or a claim of Silicon Valley-scale investment. [UNAHUR](https://unahur.edu.ar/la-unahur-incorpora-la-primera-computadora-cuantica-del-sistema-universitario-argentino/) has made desktop quantum hardware available to its university network. [UNLP](https://unlp.edu.ar/institucional/computacion-cuantica-130746/) has acquired a three-qubit SpinQ Triangulum II and established a multidisciplinary quantum computing initiative. [UNAHUR and UNRN](https://unahur.edu.ar/se-realiza-por-primera-vez-la-escuela-de-computacion-cuantica-para-informaticos/) coorganized the Bariloche quantum computing school in 2026, with cloud hardware and desktop NMR practice. [The national university initiative](https://unahur.edu.ar/unahur-impulsa-una-iniciativa-conjunta-para-el-desarrollo-de-tecnologias-cuanticas/) includes UNICEN, UNLP, UNRN, UBA–CONICET and other institutions. Potential collaboration and talent pipeline, not established partnerships. Local NMR machines complement trapped-ion and superconducting cloud access; they cannot solve industrial FeMoco-scale models.
+
+## 8. Enterprise pragmatism — consulting and implementation stack
+
+| Ecosystem | Proposed tools and role |
+|---|---|
+| Microsoft | Dynamics 365, Power Apps, Power Automate, Teams, Entra ID, Azure, Planner premium |
+| SAP | SAP Business Network / Ariba, ERP and procurement integration as required by clients |
+| Independent infrastructure | Guix/Linux, Ubuntu/Debian, local servers, DigitalOcean VPS, Docker, Ansible; portable Git and CI |
+| Quantum and scientific | Qiskit, PennyLane, Q#, SpinQit, IBM Quantum, Amazon Braket (trapped-ion route), classical HPC |
+| Application | PROXORA CLI/Python/Kotlin MCP; React Native/Expo mobile; Amazon Vega TV kiosk |
+| Quality and security | ISO 9001 process quality, ISO/IEC 27001 ISMS readiness, post-quantum crypto inventory, signed Debian packages and audit evidence |
+
+Two alternative live project management routes: [OpenProject](https://www.openproject.org/docs/user-guide/gantt-chart/) on Qimono-controlled infrastructure, or [Microsoft Planner premium](https://support.microsoft.com/en-au/planner/teams/advanced-capabilities-with-premium-plans-in-planner) for stakeholders using Teams and Microsoft 365. Planner premium provides Timeline/Gantt and sprints; verify licensing and OpenProject advanced board/edition limits. One authoritative backlog, export sanitized stakeholder views rather than duplicate project truth. No deployment yet. Allocate any six-month VPS and premium-license costs explicitly within the existing budget or seek approval for a revised allocation; no extra funding assumed.
+
+### Twelve Scrum iterations — January–June 2027, conditional on funding
+
+Days 1–14 and 15–month end; sprint planning, daily coordination, review/demo and retrospective. Founder product owner; four proposed specialist roles; ISO evidence and acceptance criteria on each work item. Full acceptance targets in [[analyses/qimono-live-delivery]].
+
+| Sprint | Delivery objective |
+|---|---|
+| JAN-1 | Team, scope, ISMS and live backlog |
+| JAN-2 | Discovery interviews, chemistry model and risks |
+| FEB-1 | Intake MVP, crypto inventory, first classical baseline |
+| FEB-2 | Second baseline and QPU spending gate |
+| MAR-1 | Benchmark preregistration and conditional lab acceptance by March 7 |
+| MAR-2 | Beta testing and supplier review |
+| APR-1 | Repeated QPU trials and package threat model |
+| APR-2 | Accuracy/cost comparison and restore test |
+| MAY-1 | Client assessment and incident exercise |
+| MAY-2 | Second assessment target, SoA and benchmark gate |
+| JUN-1 | Internal audit and independent scientific review |
+| JUN-2 | Management review, two paid pilots target and go/no-go |
+
+```mermaid
+gantt
+    title Six-month proposed delivery roadmap
+    dateFormat YYYY-MM-DD
+    axisFormat %b
+    section Scrum
+    JAN-1 :2027-01-01, 14d
+    JAN-2 :2027-01-15, 17d
+    FEB-1 :2027-02-01, 14d
+    FEB-2 :2027-02-15, 14d
+    MAR-1 :2027-03-01, 14d
+    MAR-2 :2027-03-15, 17d
+    APR-1 :2027-04-01, 14d
+    APR-2 :2027-04-15, 16d
+    MAY-1 :2027-05-01, 14d
+    MAY-2 :2027-05-15, 17d
+    JUN-1 :2027-06-01, 14d
+    JUN-2 :2027-06-15, 16d
+    section Chemistry
+    Classical baseline :2027-01-01, 59d
+    Quantum benchmarks :2027-03-01, 92d
+    Independent review :2027-06-01, 30d
+    section Delivery
+    Intake and kiosk MVP :2027-01-01, 59d
+    Client validation :2027-03-01, 122d
+    ISO evidence and review :2027-01-01, 181d
+```
+
+## 9. Customer-facing demo kiosk
+
+![Qimono kiosk cover](qimono-kiosk-cover.svg)
+
+**We help you find your quantum advantage.** Customer acquisition asset, separate from the investor pitch. QR goes directly to the verified Android store listing once published; no fabricated QR or web landing page. Slide cover recreated as portable SVG from the founder's reference. Source project: [PROXORA frontend/vega/demo-kiosk](https://github.com/qimono-repos/proxora/tree/trunk/frontend/vega/demo-kiosk), with [mobile assessment scaffold](https://github.com/qimono-repos/proxora/tree/trunk/frontend/react-native). Native source overlays committed; SDK build, remote-control validation, backend and store publication pending. No private contact details or client data in public demo.
+
 ## Open work
 
 Question 3 remains in development. Confirm chemistry model and industrial R&D contacts; refine founder speech and investor deck; merge with questions 1–2 only when requested. Keep draft 002 and all visualization assets intact.
