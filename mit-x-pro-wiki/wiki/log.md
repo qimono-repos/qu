@@ -269,3 +269,7 @@ Added orange 2017 / light-blue 2026 waterfall SVG to draft 002; supersedes Bloch
 ## [2026-11-28] query | Six-axis impact refinement
 
 Added six-axis percentage waterfall and proposed reference events; separated financial attractiveness from corporate adoption; retained subjective status and original three-axis historical figure.
+
+## [2026-11-28] query | Approved four-generation waterfall
+
+Added final six-axis CSV dataset, four cumulative SVG frames and linked analysis note; 2017 rear to 2026 foreground, solid lines, fixed projection. Embedded final frame in draft 002 and indexed note. Removed connectivity and unavailable comparable metrics from final design; retained earlier figures as historical alternatives. No new empirical impact measurements or raw course edits.
