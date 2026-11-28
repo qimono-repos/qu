@@ -44,6 +44,18 @@ Obsidian vault root is this directory. Image embeds use vault-absolute paths: `!
 5. Update `wiki/index.md`.
 6. Append an ingest entry to `wiki/log.md`.
 
+### Automatic external research ingestion (standing project rule)
+
+When researching this project, ingest every newly identified paper or other substantive source used to support a retained conclusion, comparison, graph, or draft. Do not wait for the founder to request a separate ingest. This applies to all agents and models working in this vault. Respect explicit no-write instructions; defer and report pending ingestion when writes are paused.
+
+1. Read the index and search for DOI/arXiv ID before creating a record; deduplicate versions of the same work.
+2. Inspect the authoritative source. Record title, authors, publication date, DOI, versioned arXiv link, full abstract link, PDF link, access date, and license when verified. Distinguish preprint from journal version.
+3. Create a provenance record under `mit-raw/external/` and a linked synthesis under `wiki/papers/`. For other external sources use `wiki/sources/` as appropriate. Preserve raw records; add new version records for material changes.
+4. Preserve verbatim material only where permitted by copyright and applicable source/tool limits; otherwise link the complete original abstract and PDF, use short permitted excerpts and original paraphrase. Never claim a full-text capture that was not made. Local PDFs remain gitignored unless redistribution rights and project policy explicitly permit publication.
+5. Label reading status (abstract-reviewed, methods-reviewed, full-text-reviewed), limitations, measured results versus estimates and open questions. Do not invent page references or results.
+6. Link the source from all actually affected concept/analysis notes, add an index entry and append an ingest log entry. Keep existing raw course content and unrelated agents' work intact. Verify writes and links before claiming completion.
+7. If a source cannot be accessed, record the verified metadata and blocker, mark it pending review, and never substitute an invented abstract.
+
 ### Query
 
 1. Read `wiki/index.md`.
