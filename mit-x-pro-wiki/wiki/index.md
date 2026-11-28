@@ -161,3 +161,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/reflect-rev-draft-003]] — question 3 working draft: career commitment, nitrogenase chemistry, classical benchmarks, 2026 quantum funding, two commercial campaigns and seed pitch.
 
 - [[analyses/femoco-visualization]] — experimental structure source and interactive/offline visualization options.
+
+- [[sources/food-security-humanitarian-motivation]] — Borlaug, SOFI 2026 and UNICEF Argentina evidence for founder motivation.
