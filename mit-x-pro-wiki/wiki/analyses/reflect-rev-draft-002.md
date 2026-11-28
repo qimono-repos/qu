@@ -87,6 +87,7 @@ The founder approved this final visual design. It supersedes the earlier visuali
 - 2017 orange at the rear, 2020 yellow, 2023 green, 2026 light blue at the front; fixed camera and solid lines.
 - Six axes: physical qubits, Academia & R&D, Industry, Corporate adoption, Financial impact, News press mentions. Qubits use a 100-qubit plotting reference; other scores are illustrative independent percentages, not measured statistics. News press mentions is an estimated visibility proxy rather than actual counts.
 - Connectivity removed because its simplified constant encoding does not distinguish these experiments; measurement fidelity, Hamiltonian complexity and citations excluded pending comparable evidence.
+- Label policy: show numerical values only on the newest layer in each cumulative frame; retain earlier profiles and year labels as context.
 - Progressive frames: [2017](trapped-ion-waterfall/frame-2017.svg), [2017–2020](trapped-ion-waterfall/frame-2020.svg), [2017–2023](trapped-ion-waterfall/frame-2023.svg), [2017–2026](trapped-ion-waterfall/frame-2026.svg).
 
 The central interpretation remains that the technological lineage of Zhang's work appears to have aged well scientifically and commercially, despite modest news press visibility. This is a qualitative interpretation, not a demonstrated trend in paper-level impact scores.
