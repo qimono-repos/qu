@@ -289,3 +289,7 @@ Extended draft 003 with sourced Argentine quantum network, enterprise-neutral st
 ## [2026-11-28] ingest | Nitrogenase chemistry papers and automatic external ingestion
 
 Added versioned source records and linked paper notes for Reiher 2017 and Zhai 2026; inspected arXiv v2 abstracts, recorded links and short excerpts, no full-text review or PDF redistribution. Linked chemistry concept, FeMoco analysis and draft 003; indexed both. Updated AGENTS.md with standing automatic research ingestion workflow. Journal PMC access challenged by browser verification; arXiv abstracts accessible. No visualization edits.
+
+## [2026-11-28] ingest | FeMoco visualization and campaign pitch
+
+Indexed RCSB 3U7Q and visualization documentation; linked draft 003, revised YC speech and PROXORA kiosk campaign/budget source. Coordinates and native build not yet tested.
