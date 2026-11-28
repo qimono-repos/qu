@@ -297,3 +297,7 @@ Indexed RCSB 3U7Q and visualization documentation; linked draft 003, revised YC 
 ## [2026-11-28] query | Founder chemistry motivation and YC diligence
 
 Reopened canonical chemistry transcript, recorded timestamps and lecture caveats; expanded draft 003 with founder video, application fields, investor Q&A and Q3 teaser. Reused existing Reiher, Zhai and IEA references; no new paper or visualization changes.
+
+## [2026-11-28] ingest | Humanitarian motivation
+
+Ingested Borlaug Nobel lecture, SOFI and UNICEF Argentina source excerpts; linked draft 003. No mortality claim or visualization change.
