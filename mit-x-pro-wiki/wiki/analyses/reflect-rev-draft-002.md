@@ -76,6 +76,21 @@ The two assignment questions motivate three conceptual clusters with six indepen
 
 All scores subjective hypotheses. The reference events are qualitative exemplars, not measured denominators. Keep fixed definitions and compare current visibility rather than cumulative press totals; retrospective 2017 scoring against later references is intentional. Financial score is potential economic relevance, not realized paper-attributable revenue. Corporate adoption is platform lineage, not direct adoption of the experiment. Zhang paper [Nature](https://www.nature.com/articles/nature24654) identifies Monroe as IonQ founding scientist; commercial link existed in 2017. [Helios](https://www.nature.com/articles/s41586-026-10676-4) uses trapped ions, laser control and QCCD, while [D-Wave](https://docs.dwavequantum.com/en/latest/quantum_research/annealing.html) uses superconducting annealing below 20 mK. Avoid inferring lower total cost from absence of dilution refrigeration; optics, vacuum, cooling and controls matter. Later platform advances support relevance, not proof that Zhang's protocol is widely deployed.
 
+### Approved final visualization: four-paper, six-axis waterfall (2026-11-28)
+
+The founder approved this final visual design. It supersedes the earlier visualization designs above, which are preserved as research history. Unlike the original two-snapshot chart of Zhang alone, this comparison uses four different trapped-ion experimental papers from 2017, 2020, 2023 and 2026.
+
+![Final trapped-ion technology evolution](trapped-ion-waterfall/frame-2026.svg)
+
+- [[analyses/trapped-ion-technology-evolution]] — full data, paper links, interpretation and four progressive frames.
+- [CSV dataset](trapped-ion-waterfall/data.csv).
+- 2017 orange at the rear, 2020 yellow, 2023 green, 2026 light blue at the front; fixed camera and solid lines.
+- Six axes: physical qubits, Academia & R&D, Industry, Corporate adoption, Financial impact, News press mentions. Qubits use a 100-qubit plotting reference; other scores are illustrative independent percentages, not measured statistics. News press mentions is an estimated visibility proxy rather than actual counts.
+- Connectivity removed because its simplified constant encoding does not distinguish these experiments; measurement fidelity, Hamiltonian complexity and citations excluded pending comparable evidence.
+- Progressive frames: [2017](trapped-ion-waterfall/frame-2017.svg), [2017–2020](trapped-ion-waterfall/frame-2020.svg), [2017–2023](trapped-ion-waterfall/frame-2023.svg), [2017–2026](trapped-ion-waterfall/frame-2026.svg).
+
+The central interpretation remains that the technological lineage of Zhang's work appears to have aged well scientifically and commercially, despite modest news press visibility. This is a qualitative interpretation, not a demonstrated trend in paper-level impact scores.
+
 ## 0B. Hardware race: 2017 versus November 2026
 
 **[external evidence, checked 2026-11-24]** IBM uses superconducting circuit qubits (artificial atoms controlled by electrical/microwave signals at cryogenic temperatures). Zhang used trapped ytterbium ions. The other two assigned papers used superconducting hardware. Bernien's neutral Rydberg atoms are a third modality.
