@@ -3,7 +3,7 @@ title: "Reflect & Review: draft 002 (brainstorm, no word limit)"
 type: analysis
 status: brainstorm
 created: 2026-11-23
-updated: 2026-11-24
+updated: 2026-11-28
 revision_contributor: ChatGPT (XYZ framework, external research, consulting brainstorm)
 authors: Albert Gruning (opinions, framing), Claude Opus 5.5 (research, fact-check, structure)
 assignment: "[[sources/week-4-08-reflect-and-review]]"
@@ -43,6 +43,21 @@ Time is a parameter, not another score. The axes are conceptually distinct, not 
 ### Bloch-inspired representation (user proposal)
 
 Reuse Bloch/Poincaré sphere geometry as a visualization, not quantum-state physics: raw I=(X,Y,Z), r=||I||₂, unit direction I/r for r>0. Benchmarks independently equal 1; raw coordinates may exceed 1 and r may exceed 1 even when every coordinate is below 1. Distinguish axis overflow from radial overflow; retain magnitude and original coordinates when normalizing. Zero vector has no direction. No quantum density matrix or probability interpretation. OOP design: reusable sphere renderer with domain-specific axis labels, raw/unit modes, overflow indicator and time trajectories. See [[analyses/qimono-live-delivery]] for operationalization.
+
+### Final visualization choice: 3D temporal waterfall (2026-11-28)
+
+The Bloch-inspired model was an exploratory design, now superseded by a waterfall chart. Unit normalization would obscure absolute impact growth. Each independent category retains its own benchmark; time separates the two snapshots, and height represents the score.
+
+![Zhang impact waterfall: 2017 orange foreground, 2026 light-blue background](zhang-impact-waterfall.svg)
+
+| Snapshot | X scientific | Y media | Z business |
+|---|---:|---:|---:|
+| 2017 | 0.35 | 0.15 | 0.10 |
+| 2026 | 0.70 | 0.12 | 0.35 |
+
+**[opinion / illustrative hypotheses]** These are subjective retrospective scores, not measured citations, press reach or economic returns. Media means ongoing visibility, not cumulative coverage. Connecting lines link discrete categories; no intermediate observations are implied.
+
+**Refined takeaway:** Zhang's work appears to have aged especially well scientifically: its trapped-ion many-body simulation approach remains relevant to later quantum magnetism experiments and the maturation of trapped-ion platforms. Its potential commercial relevance has grown alongside that ecosystem, without implying that the paper directly caused subsequent investments. Its media visibility may have faded modestly, as one might expect of a specialist scientific contribution, particularly in an era when generative AI commands much public technology attention. This is a hypothesis about relative attention, not a measured media trend. A paper can become more scientifically and commercially meaningful while becoming less prominent in the headlines. The three dimensions need not move together.
 
 ## 0B. Hardware race: 2017 versus November 2026
 
