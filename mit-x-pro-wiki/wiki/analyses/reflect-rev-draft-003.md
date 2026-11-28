@@ -219,3 +219,42 @@ Question 3 remains in development. Confirm chemistry model and industrial R&D co
 Hi, I'm Albert Running, founder of Qimono. After ten years in software engineering and professional training in quantum computing at MIT xPRO, I've made a career decision to bring quantum technologies into industrial applications. Our first research focus is nitrogen fixation, connecting molecular simulation with food production. We are pursuing two parallel campaigns. First, we are seeking seed capital to assemble a multidisciplinary team and develop our quantum-classical benchmarking platform. Second, we have contacted nine prospective customers across agriculture, fintech and logistics, and completed supplier registration with fertilizer producer Profertil. We will generate revenue through enterprise assessments, technical pilots and eventually recurring software subscriptions. Our approach is vendor-neutral: we compare classical and quantum technologies to identify measurable opportunities for competitive advantage. Qimono. We help you find your quantum advantage.
 
 Kiosk now includes dedicated campaign and budget slides: [source](https://github.com/qimono-repos/proxora/blob/trunk/frontend/vega/demo-kiosk/slides/InvestmentSlides.tsx). See [[analyses/femoco-visualization]] for molecular rotation plan.
+
+## Founder origin story and YC chemistry diligence (2026-11-28)
+
+Canonical source: [MIT chemistry lecture](../../mit-raw/week4.md), Simulation of chemistry problems, official Week 3. Chuang at 00:47–00:56 connects nitrogen fixation to food production; at 03:32–03:53 estimates roughly 40% of population sustained and 1–2% of world energy; at 04:14–04:31 contrasts biological ambient conditions with industrial synthesis; at 07:21–08:54 motivates synthetic catalysts and the difficulty of calculating rates and ground-state energies. The Learn text gives ~200 atm; the lecture says 200 MPa, a discrepancy already noted in the chemistry concept. The lecture's 400 kJ/mol barrier is illustrative, not a reactor-specific measurement. Its spoken endothermic label conflicts with the descending energy diagram and exothermic ammonia synthesis; do not propagate that label. [IEA 2021 roadmap](https://www.iea.org/reports/ammonia-technology-roadmap) corroborates ~70% ammonia for fertilizer and ~2% global final energy use. These are historical estimates.
+
+### YC one-minute founder video (supersedes previous rehearsal wording)
+
+Hi, I'm Albert Running, founder of Qimono. After ten years in software engineering, a lecture at MIT xPRO changed my career direction. Professor Isaac Chuang explained how nitrogen fixation sustains food production, yet industrial ammonia synthesis consumes enormous amounts of energy. Nature performs the reaction under mild conditions, but its molecular mechanisms remain difficult to model.
+
+Qimono is building software to help industrial researchers compare classical and quantum simulations and identify where better computational hardware could unlock useful discoveries, starting with nitrogenase-inspired catalysts.
+
+We're pursuing two campaigns: raising seed capital and validating industrial demand. We've contacted nine prospects across agriculture, fintech and logistics and completed Profertil's supplier registration.
+
+We'll start with paid assessments and reproducible benchmarks, then turn those workflows into enterprise software. Our goal is to make quantum advantage an evidence-based industrial decision.
+
+### YC application field revisions
+
+**Product:** Qimono builds vendor-neutral software for evaluating industrial computational bottlenecks. Our first use case is nitrogenase-inspired catalyst research for ammonia production. We compare identical molecular models on classical and quantum systems, reporting accuracy, runtime, cost and hardware requirements. Paid assessments and pilots inform reusable benchmarking workflows and recurring software.
+
+**Why this idea:** Chuang's MIT lecture inspired the founder's career decision; fertilizer dependence and ammonia energy use establish the problem's significance. Prior enterprise and ML consulting experience supports discovery and implementation. Profertil registration is initial procurement engagement, not evidence of validated demand. Seek R&D interviews to select a paid problem.
+
+**Competition:** Existing computational chemistry software, HPC, hardware vendors and consultancies. Zhai 2026 is a strong baseline, not an inconvenient result. Differentiate through reproducible cross-platform cost/accuracy benchmarking and useful go/no-go recommendations; differentiation remains to be validated.
+
+**Revenue:** Initial $5k assessment and $25k pilot pricing hypotheses. Six months: reduced-model benchmark, customer discovery, two paid pilots target. Recurring software only after repeated workflows are identified. Independent $275k ask separate from YC terms.
+
+### Investor follow-up rehearsal
+
+- Why food? Fertilizer supports agricultural productivity; ammonia is an energy-intensive upstream input. IEA 2021 estimates ~70% of ammonia goes to fertilizer and ~2% global final energy use.
+- Why QC? Correlated electronic states can challenge classical approximations. Quantum algorithms could estimate selected molecular energies; not an automatic speedup. Use VQE on reduced models and fault-tolerant QPE resource estimates for larger cases.
+- Has classical computing solved it? [Zhai 2026](https://arxiv.org/abs/2601.04621) estimates a resting-state model energy near chemical accuracy with correlated classical methods and extrapolation, not the whole catalytic cycle. [Reiher 2017](https://doi.org/10.1073/pnas.1619152114) motivates reaction-energy calculations with future quantum accelerators. Both already ingested.
+- What do you actually deliver? A reproducible reduced Hamiltonian benchmark, error bars, end-to-end cost/runtime, and hardware requirements or no-go recommendation. No industrial catalyst promise in six months.
+- Who buys? Industrial R&D or technology leadership, initially fertilizer and biosolutions producers. Validate budget owner and actual simulation bottleneck in discovery interviews.
+- Why now? Existing classical reference data, accessible QPUs and growing research ecosystem make testing feasible; full-scale fault-tolerant chemistry is a longer-term proposition.
+- If classical wins? Deliver the classical recommendation and retain a reusable benchmark; customer value is avoiding wasted capital.
+- Why local lab? Small physical demonstrations and integration testing, not FeMoco-scale computation; acquisition conditional on budget and measurable need.
+
+### Reflect & Review Q3 teaser
+
+Professor Isaac Chuang's lecture on nitrogen fixation inspired my decision to pursue industrial quantum simulation. I would invest in Zhang's research direction by identifying applications that justify improved hardware, starting with nitrogenase-inspired catalyst research for food production. Reiher's quantum resource estimates and Zhai's classical FeMoco benchmark define a concrete challenge: establish which reaction-energy calculations could benefit from quantum computation at chemical accuracy and economically meaningful cost. Through Qimono, I am pursuing seed capital and industrial discovery in parallel, with Profertil as an initial prospect. My objective is to connect scientific research, industrial demand and hardware development through reproducible benchmarks.
