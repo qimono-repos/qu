@@ -213,3 +213,9 @@ Question 3 remains in development. Confirm chemistry model and industrial R&D co
 
 - [[papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms]] — quantum resource estimates for nitrogenase reaction mechanisms.
 - [[papers/zhai-2026-femoco-classical-chemical-accuracy]] — classical FeMo-cofactor ground-state benchmark.
+
+## YC founder video — two campaigns revision
+
+Hi, I'm Albert Running, founder of Qimono. After ten years in software engineering and professional training in quantum computing at MIT xPRO, I've made a career decision to bring quantum technologies into industrial applications. Our first research focus is nitrogen fixation, connecting molecular simulation with food production. We are pursuing two parallel campaigns. First, we are seeking seed capital to assemble a multidisciplinary team and develop our quantum-classical benchmarking platform. Second, we have contacted nine prospective customers across agriculture, fintech and logistics, and completed supplier registration with fertilizer producer Profertil. We will generate revenue through enterprise assessments, technical pilots and eventually recurring software subscriptions. Our approach is vendor-neutral: we compare classical and quantum technologies to identify measurable opportunities for competitive advantage. Qimono. We help you find your quantum advantage.
+
+Kiosk now includes dedicated campaign and budget slides: [source](https://github.com/qimono-repos/proxora/blob/trunk/frontend/vega/demo-kiosk/slides/InvestmentSlides.tsx). See [[analyses/femoco-visualization]] for molecular rotation plan.
