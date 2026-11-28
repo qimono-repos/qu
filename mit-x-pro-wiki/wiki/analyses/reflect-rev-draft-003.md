@@ -272,3 +272,5 @@ Proposed original founder line: “The measure of technological progress is not 
 YC hook: We live in an age of AI and quantum computers, yet hundreds of millions of people still face hunger. I want the next technological revolution to help solve problems that matter to human survival. Professor Isaac Chuang's MIT xPRO lecture on nitrogen fixation showed me a concrete place to start: ammonia production and the search for more efficient catalysts.
 
 [[sources/food-security-humanitarian-motivation]]
+
+Related concept: [[concepts/dmrg|DMRG — density matrix renormalization group]].
