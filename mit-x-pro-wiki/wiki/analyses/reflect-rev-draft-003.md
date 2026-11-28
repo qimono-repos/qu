@@ -208,3 +208,8 @@ gantt
 ## Open work
 
 Question 3 remains in development. Confirm chemistry model and industrial R&D contacts; refine founder speech and investor deck; merge with questions 1–2 only when requested. Keep draft 002 and all visualization assets intact.
+
+## Related research papers (ingested 2026-11-28)
+
+- [[papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms]] — quantum resource estimates for nitrogenase reaction mechanisms.
+- [[papers/zhai-2026-femoco-classical-chemical-accuracy]] — classical FeMo-cofactor ground-state benchmark.
