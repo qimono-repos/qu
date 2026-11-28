@@ -285,3 +285,7 @@ Created [[analyses/reflect-rev-draft-003]] with question 3 only, chemical implem
 ## [2026-11-28] query | Investment implementation ecosystem and kiosk
 
 Extended draft 003 with sourced Argentine quantum network, enterprise-neutral stack, OpenProject/Planner alternatives, twelve Scrum iterations and kiosk cover; PROXORA frontend source scaffolds created separately. No native build, deployment or store publication. Prior visualization untouched.
+
+## [2026-11-28] ingest | Nitrogenase chemistry papers and automatic external ingestion
+
+Added versioned source records and linked paper notes for Reiher 2017 and Zhai 2026; inspected arXiv v2 abstracts, recorded links and short excerpts, no full-text review or PDF redistribution. Linked chemistry concept, FeMoco analysis and draft 003; indexed both. Updated AGENTS.md with standing automatic research ingestion workflow. Journal PMC access challenged by browser verification; arXiv abstracts accessible. No visualization edits.
