@@ -59,6 +59,23 @@ The Bloch-inspired model was an exploratory design, now superseded by a waterfal
 
 **Refined takeaway:** Zhang's work appears to have aged especially well scientifically: its trapped-ion many-body simulation approach remains relevant to later quantum magnetism experiments and the maturation of trapped-ion platforms. Its potential commercial relevance has grown alongside that ecosystem, without implying that the paper directly caused subsequent investments. Its media visibility may have faded modestly, as one might expect of a specialist scientific contribution, particularly in an era when generative AI commands much public technology attention. This is a hypothesis about relative attention, not a measured media trend. A paper can become more scientifically and commercially meaningful while becoming less prominent in the headlines. The three dimensions need not move together.
 
+### Six-axis refinement (2026-11-28)
+
+The two assignment questions motivate three conceptual clusters with six independently scaled criteria. Industry and business are combined as application; academia and present R&D are combined as research adoption, with academic and corporate research evidence tracked separately. Financial returns/capital are distinct from corporate technology adoption. Each reference is 100%, not a mathematical maximum or probability; no sum or vector normalization.
+
+![Six-axis temporal waterfall](zhang-impact-waterfall-six.svg)
+
+| Cluster | Axis | 2017 | 2026 | Proposed 100% reference |
+|---|---|---:|---:|---|
+| Scientific | Original scientific contribution | 35% | 70% | Attention Is All You Need (Transformer) |
+| Scientific | Academic and R&D adoption | 30% | 75% | CRISPR-Cas9 programmable DNA cleavage (Jinek et al., 2012) |
+| Commercial | Industry and business application | 10% | 35% | AlexNet (2012), industrial computer vision lineage |
+| Commercial | Corporate technology adoption | 15% | 65% | Transformer architecture in commercial generative AI |
+| Commercial | Financial impact | 10% | 30% | DeepSeek V3/R1 cost and capital-market disruption |
+| Public | Media visibility | 15% | 12% | Attention Is All You Need / subsequent public Transformer and generative AI visibility (user revised anchor; AlphaZero alternative launch-press anchor) |
+
+All scores subjective hypotheses. The reference events are qualitative exemplars, not measured denominators. Keep fixed definitions and compare current visibility rather than cumulative press totals; retrospective 2017 scoring against later references is intentional. Financial score is potential economic relevance, not realized paper-attributable revenue. Corporate adoption is platform lineage, not direct adoption of the experiment. Zhang paper [Nature](https://www.nature.com/articles/nature24654) identifies Monroe as IonQ founding scientist; commercial link existed in 2017. [Helios](https://www.nature.com/articles/s41586-026-10676-4) uses trapped ions, laser control and QCCD, while [D-Wave](https://docs.dwavequantum.com/en/latest/quantum_research/annealing.html) uses superconducting annealing below 20 mK. Avoid inferring lower total cost from absence of dilution refrigeration; optics, vacuum, cooling and controls matter. Later platform advances support relevance, not proof that Zhang's protocol is widely deployed.
+
 ## 0B. Hardware race: 2017 versus November 2026
 
 **[external evidence, checked 2026-11-24]** IBM uses superconducting circuit qubits (artificial atoms controlled by electrical/microwave signals at cryogenic temperatures). Zhang used trapped ytterbium ions. The other two assigned papers used superconducting hardware. Bernien's neutral Rydberg atoms are a third modality.
