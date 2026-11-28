@@ -159,3 +159,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/plot-waterfall/README]] — perspective waterfall using the reference layer colors (#1B365D 2017, #2E6B9E 2020, #4A90E2 2023, #87CEEB 2026). Stdlib plot.py writes the SVG.
 
 - [[analyses/reflect-rev-draft-003]] — question 3 working draft: career commitment, nitrogenase chemistry, classical benchmarks, 2026 quantum funding, two commercial campaigns and seed pitch.
+
+- [[analyses/femoco-visualization]] — experimental structure source and interactive/offline visualization options.
