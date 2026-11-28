@@ -1,0 +1,5 @@
+year,paper,physical_qubits,academia_rd_pct,industry_pct,corporate_adoption_pct,financial_impact_pct,news_press_mentions_pct,impact_score_status,source
+2017,Zhang,53,30,10,15,10,15,illustrative_not_measured,https://doi.org/10.1038/nature24654
+2020,Pagano,40,40,25,25,20,13,illustrative_not_measured,https://arxiv.org/abs/1906.02700
+2023,Joshi,51,65,30,45,25,12,illustrative_not_measured,https://doi.org/10.1038/s41586-023-06768-0
+2026,Haghshenas,56,80,40,75,40,12,illustrative_not_measured,https://doi.org/10.1038/s41586-026-10445-3
