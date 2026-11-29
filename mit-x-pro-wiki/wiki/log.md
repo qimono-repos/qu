@@ -317,3 +317,7 @@ Rewrote questions 1–2 around five strengths and news press exception, using ex
 ## [2026-11-28] query | Draft 004 affirmative waterfall argument
 
 Revised Q1–Q2 to lead with the founder's affirmative choice and explicitly interpret all six axes, including experimental qubit counts and the four rising illustrative impact scores. News press is the contrasting dimension. Preserved caveat that the graph compares research milestones rather than measuring comparative paper rankings. Q3 and plot files unchanged.
+
+## [2026-11-28] query | Reflect & Review draft 005 unified forum candidate
+
+Created [[analyses/reflect-rev-draft-005]] (486 words) integrating all three questions. Food security and Borlaug now anchor the industry argument; six-axis waterfall retained; news press expectations interpreted as distinct commercialization and discovery horizons, with discretion a hypothesis rather than an attributed intention. Investment combines 2026 financing evidence, Qimono's dual campaigns and chemistry benchmarking. Prior drafts and visualization untouched. Forum submission, two peer replies and final journal compression remain open.
