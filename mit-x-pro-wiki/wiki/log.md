@@ -305,3 +305,7 @@ Ingested Borlaug Nobel lecture, SOFI and UNICEF Argentina source excerpts; linke
 ## [2026-11-28] ingest | DMRG first-class concept
 
 Promoted existing course and external DMRG material to a dedicated concept, indexed it and added reciprocal links from simulation, chemistry, Zhai, benchmark and draft 003. No raw edits.
+
+## [2026-11-28] query | Reflect & Review draft 004
+
+Added [[analyses/reflect-rev-draft-004]] using the previously delivered Markdown, replacing the local image path with the existing final plot-waterfall SVG and qualifying the illustrative comparison. Linked supporting research and kiosk source; slides binary not committed. Prior drafts and Grok's visualization assets preserved.
