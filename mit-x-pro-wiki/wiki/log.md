@@ -325,3 +325,7 @@ Created [[analyses/reflect-rev-draft-005]] (486 words) integrating all three que
 ## [2026-11-28] query | Reflect & Review draft 006 (journal) and forum post 001
 
 Created [[analyses/reflect-rev-draft-006]] (286 words): cut of draft 005 for the journal box. Reframed the waterfall as the trapped-ion trajectory rather than a three-paper ranking, labelled Zhang an analog simulation, replaced the "scientific discretion" hypothesis with the documented UMD/IonQ link, and restored the FeMoco coupled-spin bridge and staged investment from drafts 002–004. Created [[analyses/reflect-rev-forum-001]]: informal Share post with live graph link, "Qubits +3" hook, 2017 press timeline, then-vs-now bullets, Profertil as a public-news prospect (not a client), twelve-sprint ISO 9001/27001 delivery and an open collaboration invitation. Open: Google Scholar citation check before "most influential"; journal submission, forum post and two peer replies. Prior drafts and visualization untouched.
+
+## [2026-11-28] query | Waterfall with the three papers side by side
+
+Following Albert's sketch, added `plot-waterfall/index.html`: an animated, self-contained page with Kandala (left) and O'Malley (right) on the 2017 plane beside Zhang, while the trapped-ion line still steps forward to 2026. Added `compare.csv` (experimental qubit counts; percent scores proposed, pending Albert's values) and `?phase=N` still frames. The live grok.me page's source was not in the repo; it needs a redeploy. `plot.py`, `data.csv` and `waterfall.svg` unchanged.

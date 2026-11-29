@@ -1,0 +1,13 @@
+paper,year,category,unit,value,status
+Kandala et al. (IBM),2017,Qubits,count,6,experimental
+Kandala et al. (IBM),2017,Academia,percent,35,proposed
+Kandala et al. (IBM),2017,Industry,percent,15,proposed
+Kandala et al. (IBM),2017,Corporate,percent,30,proposed
+Kandala et al. (IBM),2017,Financial,percent,10,proposed
+Kandala et al. (IBM),2017,News press,percent,20,proposed
+O'Malley et al. (Google),2016,Qubits,count,3,experimental
+O'Malley et al. (Google),2016,Academia,percent,30,proposed
+O'Malley et al. (Google),2016,Industry,percent,10,proposed
+O'Malley et al. (Google),2016,Corporate,percent,25,proposed
+O'Malley et al. (Google),2016,Financial,percent,10,proposed
+O'Malley et al. (Google),2016,News press,percent,15,proposed
