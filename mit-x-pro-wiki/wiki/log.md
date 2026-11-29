@@ -309,3 +309,7 @@ Promoted existing course and external DMRG material to a dedicated concept, inde
 ## [2026-11-28] query | Reflect & Review draft 004
 
 Added [[analyses/reflect-rev-draft-004]] using the previously delivered Markdown, replacing the local image path with the existing final plot-waterfall SVG and qualifying the illustrative comparison. Linked supporting research and kiosk source; slides binary not committed. Prior drafts and Grok's visualization assets preserved.
+
+## [2026-11-28] query | Draft 004 affirmative waterfall argument
+
+Rewrote questions 1–2 around five strengths and news press exception, using exact existing plot CSV values, original experiment scale and contemporary press timing. Explicitly distinguished subjective trajectory scores from cross-paper measured rankings. Question 3, prior drafts and graph unchanged; reused existing paper and press sources.
