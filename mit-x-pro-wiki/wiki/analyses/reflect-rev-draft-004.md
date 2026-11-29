@@ -14,17 +14,21 @@ previous: "[[analyses/reflect-rev-draft-003]]"
 
 *Four distinct experimental milestones, 2017–2026; the present is in the foreground. Physical qubit counts are experimental; the remaining five axes are illustrative hypotheses, including news press visibility, not measured mention counts. See [[analyses/plot-waterfall/README]] and [[analyses/trapped-ion-technology-evolution]].*
 
-Yes. I consider Zhang et al. the most influential of the three for the research direction I would invest in, and five of the six dimensions in my waterfall plot explain why.
+Do I think Zhang et al. had the largest influence of the three papers? **Yes, in my assessment, five of the six dimensions of the waterfall support my choice.**
 
-First, experimental scale: published in November 2017, Zhang demonstrated quantum magnetism with **53 trapped-ion qubits**, compared with three qubits in O'Malley's phase-estimation experiment (2016) and six in Kandala's molecular simulations (September 2017). Different tasks prevent a direct performance comparison, but the scale was remarkable.
+**Qubit count:** Zhang demonstrated many-body quantum simulation with 53 trapped ions in November 2017, compared with three superconducting qubits in O'Malley's 2016 phase-estimation experiment and six in Kandala's September 2017 molecular simulations. Zhang was already operating at a remarkable experimental scale.
 
-The other four dimensions capture the technology's subsequent evolution: my illustrative **Academia and R&D** score rises from 30% to 80%, **Industry** from 10% to 40%, **Corporate adoption** from 15% to 75%, and **Financial relevance** from 10% to 40%. Later experiments demonstrate increasingly sophisticated optimization, entanglement characterization and digital magnetism without a dramatic increase in experimental qubit count. Commercial trapped-ion platforms from IonQ and Quantinuum, and ZuriQ's $25.5 million seed round in 2026, reinforce this trajectory.
+**Academia and R&D (30% → 80%):** subsequent trapped-ion experiments extended this research direction into optimization (2020), entanglement characterization (2023), and digital quantum magnetism (2026), using 40, 51 and 56 qubits respectively. Progress meant increasingly sophisticated experiments rather than simply more qubits.
 
-For fertilizer production, this evolution matters because more capable quantum simulators could eventually help investigate nitrogenase reaction mechanisms and alternative ammonia catalysts. O'Malley and Kandala established more direct chemistry demonstrations; Zhang established a compelling complementary hardware direction.
+**Industry (10% → 40%):** the potential applications now extend toward materials and molecular simulation. For fertilizer research, more capable quantum hardware could eventually help investigate nitrogen fixation and alternative ammonia catalysts.
 
-**News press** is the honorable exception: my estimated visibility declines only slightly, from 15% to 12%. IBM's 50-qubit prototype announcement preceded Zhang's online publication by nineteen days, while Zhang shared coverage with a 51-atom Harvard/MIT experiment. Corporate superconducting research encouraged expectations of commercial products; university atomic-qubit research emphasized scientific discovery.
+**Corporate adoption (15% → 75%) and financial relevance (10% → 40%):** IonQ and Quantinuum demonstrate the commercial maturation of trapped-ion technology, while ZuriQ's $25.5 million seed round in 2026 demonstrates investor interest in improving its scalability.
 
-Nine years later, the distinction is less clear: trapped-ion technology is itself a commercial industry. My waterfall compares four research milestones, not measured rankings of the three original papers. Nevertheless, it explains my preference: **scientific and commercial relevance can compound long after the headlines fade.**
+**News press (15% → 12%) deserves an honorable mention.** IBM's 50-qubit prototype announcement preceded Zhang's publication by nineteen days, and Zhang shared coverage with Harvard/MIT's 51-atom experiment. Corporate superconducting research encouraged expectations of commercialization; university atomic-qubit research emphasized scientific discovery.
+
+O'Malley and Kandala provided more direct molecular-chemistry demonstrations. Nevertheless, Zhang's experimental scale and the subsequent evolution of trapped-ion technology make it my strongest investment choice.
+
+The waterfall represents my assessment of that technological trajectory, rather than a measured ranking of the three papers. **Zhang's research direction aged better scientifically, industrially and commercially than it did in the news press.**
 
 ## Question 3 (~300 words)
 
