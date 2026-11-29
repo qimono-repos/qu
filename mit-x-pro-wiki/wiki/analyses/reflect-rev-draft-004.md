@@ -14,11 +14,17 @@ previous: "[[analyses/reflect-rev-draft-003]]"
 
 *Four distinct experimental milestones, 2017–2026; the present is in the foreground. Physical qubit counts are experimental; the remaining five axes are illustrative hypotheses, including news press visibility, not measured mention counts. See [[analyses/plot-waterfall/README]] and [[analyses/trapped-ion-technology-evolution]].*
 
-I chose Zhang et al. (2017), the trapped-ion experiment that simulated a long-range Ising model with 53 atomic qubits. In a specific business industry, its clearest downstream relevance is industrial chemistry, especially fertilizer research. At the time, the paper did not directly change business practice: no plant adopted a new process because of it, and no revenue line appeared overnight. But relative to its date, the paper aged well. It showed that trapped-ion systems could reach a scale and control level that made quantum simulation look credible as a long-term route toward studying complex many-body and chemical systems.
+Yes. I consider Zhang et al. the most influential of the three for the research direction I would invest in, and five of the six dimensions in my waterfall plot explain why.
 
-Do I think it had the largest influence of the three papers? Not in immediate business visibility or in news press impact. The superconducting-qubit papers from large corporations had a media advantage. They came with recognizable company names, stronger associations with product roadmaps, and a simpler narrative for reporters: a race toward useful quantum computers. A university paper using atomic qubits looked less like a commercial announcement and more like a deep scientific milestone. That difference in institution and technology changed expectations. Corporate superconducting work encouraged short-term speculation. The trapped-ion result encouraged longer-term scientific confidence.
+First, experimental scale: published in November 2017, Zhang demonstrated quantum magnetism with **53 trapped-ion qubits**, compared with three qubits in O'Malley's phase-estimation experiment (2016) and six in Kandala's molecular simulations (September 2017). Different tasks prevent a direct performance comparison, but the scale was remarkable.
 
-Still, I would argue that Zhang et al. had the strongest long-term scientific influence. That is the hypothesis illustrated by the waterfall plot: initial news press impact was more modest, but the research direction's scientific significance grew with time. By 2026, the 53-ion paper looks less like a one-off result and more like an early marker of a durable hardware path for simulation-focused quantum computing. In short, the corporate superconducting papers appear to have won more headlines, but Zhang et al. aged better as a research foundation for future quantum simulation and industry-relevant chemistry applications.
+The other four dimensions capture the technology's subsequent evolution: my illustrative **Academia and R&D** score rises from 30% to 80%, **Industry** from 10% to 40%, **Corporate adoption** from 15% to 75%, and **Financial relevance** from 10% to 40%. Later experiments demonstrate increasingly sophisticated optimization, entanglement characterization and digital magnetism without a dramatic increase in experimental qubit count. Commercial trapped-ion platforms from IonQ and Quantinuum, and ZuriQ's $25.5 million seed round in 2026, reinforce this trajectory.
+
+For fertilizer production, this evolution matters because more capable quantum simulators could eventually help investigate nitrogenase reaction mechanisms and alternative ammonia catalysts. O'Malley and Kandala established more direct chemistry demonstrations; Zhang established a compelling complementary hardware direction.
+
+**News press** is the honorable exception: my estimated visibility declines only slightly, from 15% to 12%. IBM's 50-qubit prototype announcement preceded Zhang's online publication by nineteen days, while Zhang shared coverage with a 51-atom Harvard/MIT experiment. Corporate superconducting research encouraged expectations of commercial products; university atomic-qubit research emphasized scientific discovery.
+
+Nine years later, the distinction is less clear: trapped-ion technology is itself a commercial industry. My waterfall compares four research milestones, not measured rankings of the three original papers. Nevertheless, it explains my preference: **scientific and commercial relevance can compound long after the headlines fade.**
 
 ## Question 3 (~300 words)
 
@@ -33,6 +39,9 @@ At the same time, I would not invest naively. Recent classical work on FeMoco sh
 - [[analyses/reflect-rev-draft-002]] — historical comparison and news press evidence; comparative press claims remain qualitative.
 - [[analyses/reflect-rev-draft-003]] — investment, humanitarian motivation, chemistry, funding, founder speech and campaigns.
 - [[papers/zhang-2017-53-ion-dynamical-phase-transition]]
+- [[papers/omalley-2016-h2-molecular-energies]] — [original publication](https://doi.org/10.1103/PhysRevX.6.031007), phase-estimation circuit uses three qubits.
+- [[papers/kandala-2017-hardware-efficient-vqe]] — six-qubit molecular simulations.
+- Contemporary press: [Science News, IBM prototype, November 10](https://www.sciencenews.org/article/quantum-computing-steps-forward-50-qubit-prototype); [UMD, shared coverage, November 29](https://cmns.umd.edu/news-events/news/quantum-simulators-wield-control-over-more-50-qubits-setting-new-record).
 - [[papers/reiher-2017-nitrogenase-quantum-reaction-mechanisms]]
 - [[papers/zhai-2026-femoco-classical-chemical-accuracy]]
 - [[concepts/dmrg]]
