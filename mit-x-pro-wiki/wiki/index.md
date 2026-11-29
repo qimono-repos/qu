@@ -164,3 +164,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/femoco-visualization]] — experimental structure source and interactive/offline visualization options.
 
 - [[sources/food-security-humanitarian-motivation]] — Borlaug, SOFI 2026 and UNICEF Argentina evidence for founder motivation.
+
+- [[analyses/reflect-rev-draft-004]] — expanded working reflection joining questions 1–2 and summarizing question 3, with final waterfall and supporting research.
