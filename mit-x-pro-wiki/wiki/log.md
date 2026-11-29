@@ -329,3 +329,7 @@ Created [[analyses/reflect-rev-draft-006]] (286 words): cut of draft 005 for the
 ## [2026-11-28] query | Waterfall with the three papers side by side
 
 Following Albert's sketch, added `plot-waterfall/index.html`: an animated, self-contained page with Kandala (left) and O'Malley (right) on the 2017 plane beside Zhang, while the trapped-ion line still steps forward to 2026. Added `compare.csv` (experimental qubit counts; percent scores proposed, pending Albert's values) and `?phase=N` still frames. The live grok.me page's source was not in the repo; it needs a redeploy. `plot.py`, `data.csv` and `waterfall.svg` unchanged.
+
+## [2026-11-28] query | Waterfall page becomes the research landing page
+
+`plot-waterfall/index.html`: the intro is now the 286-word abstract from [[analyses/reflect-rev-draft-006]] (with byline); the color-code legend is replaced by the real paper titles with DOI/arXiv links (Zhang, Pagano, Joshi, Haghshenas, Kandala, O'Malley); a discussion section under the "Since the 2017 paper" chips elaborates each delta (press timeline, then vs now, fertilizer and FeMoco, professional context, collaboration invitation, sources). Convention from now on: this page's abstract = the journal entry; the forum post links to the page once the final draft is set. Kandala/O'Malley scores still proposed.

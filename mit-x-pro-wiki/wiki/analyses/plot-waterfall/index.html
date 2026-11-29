@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research Milestones — three papers side by side</title>
+<title>Research Milestones — Zhang et al. 2017 and the trapped-ion line</title>
 <meta name="description" content="A looping 3D waterfall of trapped-ion research impact from 2017 through 2026, with Kandala et al. and O'Malley et al. side by side on the 2017 plane.">
 <style>
   :root { --bg:#0A1220; --ink:#F7FBFF; --muted:#9AADC4; --grid:#314863; --chip:#3A5A80; }
@@ -40,6 +40,21 @@
   .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:12px; }
   .chips span { border:1px solid var(--chip); border-radius:999px; padding:5px 12px; font:12px ui-monospace,Menlo,Consolas,monospace; color:var(--ink); }
   .chips em { font-style:normal; color:var(--muted); }
+  .abstract { max-width:760px; margin:22px auto 0; text-align:left; color:#C9D7E8; line-height:1.7; font-size:16px; }
+  .abstract p { margin:0 0 14px; }
+  .abstract .byline { color:var(--muted); font-size:13px; margin-top:6px; }
+  .legend { flex-direction:column; align-items:center; gap:10px; }
+  .legend .row { display:grid; grid-template-columns:16px 14px 44px minmax(0,640px); gap:10px; align-items:center; text-align:left; font:13.5px system-ui,sans-serif; color:var(--muted); max-width:780px; width:100%; }
+  .legend .row .yr { font:600 13px ui-monospace,Menlo,Consolas,monospace; color:var(--ink); }
+  .legend a, .discussion a { color:#A9D2F5; text-decoration:none; border-bottom:1px solid #35587d; }
+  .legend a:hover, .discussion a:hover { color:#fff; border-color:#A9D2F5; }
+  .legend .venue { color:#7F92AA; }
+  .discussion { max-width:760px; margin:34px auto 0; text-align:left; color:#C9D7E8; line-height:1.7; font-size:15.5px; }
+  .discussion h2 { font-size:19px; color:#D8E8FA; margin:30px 0 8px; font-weight:600; }
+  .discussion ul { padding-left:20px; margin:8px 0 14px; }
+  .discussion li { margin:4px 0; }
+  .discussion blockquote { margin:14px 0; padding:4px 16px; border-left:3px solid #4A90E2; color:#E6F1FC; font-size:17px; }
+  .sources { font-size:13.5px; }
   .note { max-width:760px; margin:26px auto 0; color:#7F92AA; font-size:12.5px; line-height:1.6; }
 </style>
 </head>
@@ -47,7 +62,13 @@
 <main>
   <div class="kicker">RESEARCH MILESTONES</div>
   <h1>Hardware count + illustrative impact scores</h1>
-  <p class="intro">A 20-second loop, back to front. The three assigned papers start side by side on the 2017 plane. Then the trapped-ion line steps toward you in 2020, 2023 and 2026, each year glowing for one second and taking the numbers. Kandala and O'Malley stay on the 2017 plane for comparison.</p>
+  <section class="abstract" aria-label="Abstract">
+    <p>I chose Zhang et al. (2017). Was it the most influential of the three? Over the long run, yes. Its 53 trapped ions ran an analog simulation, not a universal computer, but at a scale far beyond the three qubits in O'Malley's phase estimation and the six in Kandala's molecules. Later trapped-ion experiments in 2020, 2023 and 2026 used 40, 51 and 56 qubits: progress meant more sophisticated experiments, not simply more qubits. In my illustrative scores, academic, industrial, corporate and financial relevance all grew; only press visibility fell.</p>
+    <p>That press story matters. IBM announced its 50-qubit prototype nineteen days earlier, and Zhang shared headlines with Harvard/MIT's 51-atom simulator. Corporate superconducting work was framed as a product race, university atomic work as physics. Yet even UMD's release named Monroe as IonQ's co-founder, and trapped ions became a public-market industry through IonQ and Quantinuum. The press measured who announced; the market rewarded what scaled.</p>
+    <p>Would I invest? Yes, and I already have, with a career decision. Professor Chuang's lecture on nitrogen fixation showed me why: ammonia sustains modern agriculture while consuming about 2% of global final energy, yet nitrogenase works under mild conditions. Its FeMoco cofactor is hard to model because many coupled metal spins interact, the kind of correlated many-body physics Zhang's simulator explored. Zhai's 2026 classical benchmark shows how formidable classical methods remain.</p>
+    <p>So I would invest in stages: a classical baseline first, then benchmarks of reaction energies, cost and hardware requirements, scaling only on evidence. Through Qimono, I am preparing a pre-seed proposal and approaching agricultural clients. As Norman Borlaug said, &ldquo;Food is the moral right of all who are born into this world.&rdquo; Humanity's most advanced technologies should address its most basic needs.</p>
+    <p class="byline">Albert Gruning · Qimono (TM) · MIT xPRO QCFx2, Reflect &amp; Review · November 2026</p>
+  </section>
 
   <svg id="chart" viewBox="20 70 1600 490" role="img" aria-label="Three papers side by side on the 2017 plane; trapped-ion layers 2020 to 2026 step forward in the centre.">
     <defs>
@@ -66,6 +87,50 @@
   <div class="since">Since the 2017 paper (trapped-ion line)</div>
   <div class="chips" id="chips"></div>
 
+  <article class="discussion">
+    <h2>Qubits +3: nine years, three more qubits</h2>
+    <p>The chip row above is the whole argument in one line. From Zhang's 53 ions in 2017 to Haghshenas's 56 qubits in 2026, the trapped-ion line added three qubits. Everything else changed: analog quench dynamics in 2017, variational optimization of the same long-range Ising model in 2020, large-scale entanglement characterization in 2023, and in 2026 gate-based digital quantum magnetism on a commercial machine, in a regime where classical methods begin to struggle. Progress meant more sophisticated experiments, not more qubits.</p>
+    <p>Side by side on the 2017 plane, Kandala and O'Malley hold their own at launch: the chemistry papers had the clearer industrial story, and VQE became an algorithm family the whole field uses. Zhang's case is not that it won 2017. It is that its line kept compounding.</p>
+
+    <h2>Academia +50, Corporate +60: the press measured who announced</h2>
+    <ul>
+      <li><strong>10 Nov 2017.</strong> IBM announces a 50-qubit prototype and a 20-qubit cloud system. The business press frames it as IBM versus Google.</li>
+      <li><strong>29 Nov 2017.</strong> Zhang publishes, sharing the Nature issue and most headlines with Lukin's 51-atom Rydberg simulator from Harvard/MIT.</li>
+      <li>Physics World quoted a researcher calling both simulators &ldquo;textbook examples of not being quantum computers.&rdquo;</li>
+    </ul>
+    <p>Corporate superconducting work got a product story; university atomic work got a physics story. But UMD's own release introduced Chris Monroe as co-founder of the startup IonQ and pitched the simulator as part of a blueprint for a general-purpose quantum computer. Nine years later IonQ trades on the NYSE, and Quantinuum, also trapped ions, went public in 2026 with its 98-qubit, all-to-all Helios published in Nature.</p>
+    <blockquote>The press measured who announced; the market rewarded what scaled.</blockquote>
+
+    <h2>News press −3: then versus now</h2>
+    <ul>
+      <li><strong>Chemistry.</strong> 2016–17: H₂ (O'Malley) and up to BeH₂ on six qubits (Kandala). 2026: IBM describes protein–ligand &ldquo;quantum-centric&rdquo; simulations with Cleveland Clinic and RIKEN.</li>
+      <li><strong>Unchanged.</strong> The hybrid loop. VQE in 2017 was quantum state preparation plus classical optimization; IBM's 2026 quantum-centric supercomputing is still QPU plus HPC.</li>
+      <li><strong>What changed</strong> is the size of the promise. An investor's job is to discount the promises and price the results. Specialist results like Zhang's age quietly: more relevant, less visible.</li>
+    </ul>
+
+    <h2>Industry +30, Financial +30: why fertilizer</h2>
+    <p>Ammonia feeds modern agriculture and uses about 2% of global final energy (IEA), while the enzyme nitrogenase does the same chemistry under mild conditions. Its FeMoco cofactor is hard to model because many coupled metal spins interact. That is correlated many-body physics, the family Zhang's simulator explored. It is a conceptual bridge, not a lineage: the 2017 Ising experiment never touched chemistry.</p>
+    <p>The honest catch: Zhai et al. (2026) reached a FeMoco model near chemical accuracy with classical DMRG and coupled cluster. So the investment is staged: classical baseline first, then classical and quantum methods side by side on the same reduced model, reporting accuracy, cost and hardware requirements, scaling only on evidence. A negative result still has value if it stops a company buying hype.</p>
+
+    <h2>From the professional side</h2>
+    <p>This is what I am building with <a href="https://www.qimono.vip" target="_blank" rel="noopener">Qimono</a>: vendor-neutral benchmarking that helps industrial R&amp;D teams find out whether and where quantum computing could give them an advantage. In October 2026, Profertil, the Bahía Blanca ammonia and urea producer, announced a planned expansion estimated at US$1.7 billion, with a final decision expected in 2027. I have completed its supplier registration and proposed an exploratory conversation with its technology team: a prospect, not a client. The plan is a six-month program in twelve two-week sprints, with process quality (ISO 9001) and information security (ISO/IEC 27001) built into every sprint.</p>
+    <p>If you bring computational chemistry, ISO 27001 or security, or agri-industry experience, I would like to hear from you: reply in the course forum or find Qimono (TM) on LinkedIn.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://www.sciencenews.org/article/quantum-computing-steps-forward-50-qubit-prototype" target="_blank" rel="noopener">IBM 50-qubit prototype, Science News (Nov 2017)</a></li>
+      <li><a href="https://physicsworld.com/a/quantum-simulators-shed-new-light-on-magnetic-phase-transitions/" target="_blank" rel="noopener">Physics World on the 53-ion and 51-atom simulators (Nov 2017)</a></li>
+      <li><a href="https://cmns.umd.edu/news-events/news/quantum-simulators-wield-control-over-more-50-qubits-setting-new-record" target="_blank" rel="noopener">UMD press release (Nov 2017)</a></li>
+      <li><a href="https://doi.org/10.1038/s41586-026-10676-4" target="_blank" rel="noopener">Helios, 98-qubit trapped-ion computer, Nature (2026)</a></li>
+      <li><a href="https://doi.org/10.1073/pnas.1619152114" target="_blank" rel="noopener">Reiher et al., reaction mechanisms on quantum computers, PNAS (2017)</a></li>
+      <li><a href="https://arxiv.org/abs/2601.04621" target="_blank" rel="noopener">Zhai et al., classical FeMoco benchmark (2026)</a></li>
+      <li><a href="https://www.iea.org/reports/ammonia-technology-roadmap" target="_blank" rel="noopener">IEA Ammonia Technology Roadmap</a></li>
+      <li><a href="https://www.nobelprize.org/prizes/peace/1970/borlaug/lecture/" target="_blank" rel="noopener">Norman Borlaug, Nobel lecture (1970)</a></li>
+      <li><a href="https://www.profertil.com.ar/index.php/noticias-recientes/profertil-da-un-nuevo-paso-hacia-la-expansion-de-su-capacidad-productiva" target="_blank" rel="noopener">Profertil expansion announcement (Oct 2026)</a></li>
+      <li><a href="https://github.com/qimono-repos/mit-x-pro-wiki/tree/trunk/wiki/analyses/plot-waterfall" target="_blank" rel="noopener">Data and source for this page</a></li>
+    </ul>
+  </article>
+
   <p class="note">Qubit counts are experimental (Zhang 53, Pagano 40, Joshi 51, Haghshenas 56; Kandala up to 6; O'Malley 3 in phase estimation). Counts and percents share one 0–100 axis. The five percent scores are illustrative, independent judgements, not measured statistics. O'Malley was published in 2016 and is drawn on the 2017 plane as a contemporary. Data: <code>data.csv</code> and <code>compare.csv</code>.</p>
 </main>
 
@@ -74,15 +139,15 @@
   const CATS = ["Qubits", "Academia", "Industry", "Corporate", "Financial", "News press"];
   // Trapped-ion line, from data.csv. Back (2017) to front (2026).
   const LINE = [
-    { year: 2017, hex: "#1B365D", paper: "Zhang", v: [53, 30, 10, 15, 10, 15] },
-    { year: 2020, hex: "#2E6B9E", paper: "Pagano", v: [40, 40, 25, 25, 20, 13] },
-    { year: 2023, hex: "#4A90E2", paper: "Joshi", v: [51, 65, 30, 45, 25, 12] },
-    { year: 2026, hex: "#87CEEB", paper: "Haghshenas", v: [56, 80, 40, 75, 40, 12] },
+    { year: 2017, hex: "#1B365D", paper: "Zhang", title: "Observation of a many-body dynamical phase transition with a 53-qubit quantum simulator", authors: "Zhang et al.", venue: "Nature 551 (2017)", url: "https://doi.org/10.1038/nature24654", v: [53, 30, 10, 15, 10, 15] },
+    { year: 2020, hex: "#2E6B9E", paper: "Pagano", title: "Quantum approximate optimization of the long-range Ising model with a trapped-ion quantum simulator", authors: "Pagano et al.", venue: "PNAS (2020)", url: "https://arxiv.org/abs/1906.02700", v: [40, 40, 25, 25, 20, 13] },
+    { year: 2023, hex: "#4A90E2", paper: "Joshi", title: "Exploring large-scale entanglement in quantum simulation", authors: "Joshi et al.", venue: "Nature (2023)", url: "https://doi.org/10.1038/s41586-023-06768-0", v: [51, 65, 30, 45, 25, 12] },
+    { year: 2026, hex: "#87CEEB", paper: "Haghshenas", title: "Digital quantum magnetism on a trapped-ion quantum computer", authors: "Haghshenas et al.", venue: "Nature (2026)", url: "https://doi.org/10.1038/s41586-026-10445-3", v: [56, 80, 40, 75, 40, 12] },
   ];
   // Side papers, from compare.csv. Both sit on the 2017 plane.
   const SIDES = [
-    { key: "kandala", title: "Kandala et al. 2017", sub: "IBM · superconducting · Nature", hex: "#C2762E", v: [6, 35, 15, 30, 10, 20], x0: 90 },
-    { key: "omalley", title: "O'Malley et al. 2016", sub: "Google · superconducting · PRX", hex: "#B9534E", v: [3, 30, 10, 25, 10, 15], x0: 1140 },
+    { key: "kandala", year: 2017, paperTitle: "Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets", authors: "Kandala et al.", venue: "Nature 549 (2017)", url: "https://doi.org/10.1038/nature23879", title: "Kandala et al. 2017", sub: "IBM · superconducting · Nature", hex: "#C2762E", v: [6, 35, 15, 30, 10, 20], x0: 90 },
+    { key: "omalley", year: 2016, paperTitle: "Scalable quantum simulation of molecular energies", authors: "O'Malley et al.", venue: "Phys. Rev. X 6 (2016)", url: "https://doi.org/10.1103/PhysRevX.6.031007", title: "O'Malley et al. 2016", sub: "Google · superconducting · PRX", hex: "#B9534E", v: [3, 30, 10, 25, 10, 15], x0: 1140 },
   ];
   const CENTER_X0 = 635;
   const GAP = 72, SCALE = 2.5, FLOOR = 520;
@@ -164,13 +229,15 @@
   // Legend and chips
   const legend = document.getElementById("legend");
   LINE.forEach((L, idx) => {
-    const s = document.createElement("span");
-    s.innerHTML = `<span class="on" data-i="${idx}"></span><i style="background:${L.hex}"></i><b>${L.hex}</b> ${L.year} ${L.paper}`;
+    const s = document.createElement("div");
+    s.className = "row";
+    s.innerHTML = `<span class="on" data-i="${idx}"></span><i style="background:${L.hex}"></i><span class="yr">${L.year}</span><span><a href="${L.url}" target="_blank" rel="noopener">${L.title}</a> <span class="venue">· ${L.authors}, ${L.venue}</span></span>`;
     legend.appendChild(s);
   });
   SIDES.forEach(S => {
-    const s = document.createElement("span");
-    s.innerHTML = `<i style="background:${S.hex}"></i>${S.title}`;
+    const s = document.createElement("div");
+    s.className = "row";
+    s.innerHTML = `<span></span><i style="background:${S.hex}"></i><span class="yr">${S.year}</span><span><a href="${S.url}" target="_blank" rel="noopener">${S.paperTitle}</a> <span class="venue">· ${S.authors}, ${S.venue}</span></span>`;
     legend.appendChild(s);
   });
   const chips = document.getElementById("chips");
