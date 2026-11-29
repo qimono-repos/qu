@@ -166,3 +166,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[sources/food-security-humanitarian-motivation]] — Borlaug, SOFI 2026 and UNICEF Argentina evidence for founder motivation.
 
 - [[analyses/reflect-rev-draft-004]] — expanded working reflection joining questions 1–2 and summarizing question 3, with final waterfall and supporting research.
+
+- [[analyses/reflect-rev-draft-005]] — unified 486-word forum candidate: trapped-ion evolution, food security and Borlaug, news press expectations rather than publicity rankings, and personal investment commitment.
