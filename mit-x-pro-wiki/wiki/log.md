@@ -313,3 +313,7 @@ Added [[analyses/reflect-rev-draft-004]] using the previously delivered Markdown
 ## [2026-11-28] query | Draft 004 affirmative waterfall argument
 
 Rewrote questions 1–2 around five strengths and news press exception, using exact existing plot CSV values, original experiment scale and contemporary press timing. Explicitly distinguished subjective trajectory scores from cross-paper measured rankings. Question 3, prior drafts and graph unchanged; reused existing paper and press sources.
+
+## [2026-11-28] query | Draft 004 affirmative waterfall argument
+
+Revised Q1–Q2 to lead with the founder's affirmative choice and explicitly interpret all six axes, including experimental qubit counts and the four rising illustrative impact scores. News press is the contrasting dimension. Preserved caveat that the graph compares research milestones rather than measuring comparative paper rankings. Q3 and plot files unchanged.
