@@ -168,3 +168,7 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/reflect-rev-draft-004]] — expanded working reflection joining questions 1–2 and summarizing question 3, with final waterfall and supporting research.
 
 - [[analyses/reflect-rev-draft-005]] — unified 486-word forum candidate: trapped-ion evolution, food security and Borlaug, news press expectations rather than publicity rankings, and personal investment commitment.
+
+- [[analyses/reflect-rev-draft-006]] — 286-word journal candidate cut from draft 005: trajectory framing, press-vs-market lesson, FeMoco spin bridge, staged investment, Borlaug.
+
+- [[analyses/reflect-rev-forum-001]] — forum Share post: live waterfall, Qubits +3, 2017 press timeline, then vs now, Profertil prospect, collaboration invitation.
