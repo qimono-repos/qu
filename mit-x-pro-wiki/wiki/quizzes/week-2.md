@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 9/12 ✅ CHECKED in eDX · 3 ⏳ pending
+**Progress:** 10/12 ✅ CHECKED in eDX · 2 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -59,7 +59,7 @@ Which of the following phrases is valid?
 
 ### Q1: The BB84 Protocol I
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Raw:** [week3.md:3539](/mit-raw/week3.md) · **Concepts:** [[concepts/bb84|BB84]]
 
 The figure below shows an example of the BB84 protocol. The horizontal and vertical arrows refer to the horizontal and vertical photon polarization, $|H\rangle$ and $|V\rangle$, respectively. The arrows in 45° counter-clockwise and 45° clockwise with respect to the horizontal arrow refer to the right-diagonal and left-diagonal photon polarization, $|+45\rangle$ and $|-45\rangle$, respectively.
