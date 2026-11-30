@@ -389,3 +389,7 @@ Learner screenshot confirms PQC graded 1/1 on first attempt. All 12 captured Wee
 ## [2026-11-30] ingest | Shor demonstrations and PQC primary sources
 
 Reviewed raw Week 1 case study, original Vandersypen and Monz preprint methods and NIST 2024 announcement. Created provenance and synthesis records; linked Shor and PQC concepts. Recovered missing Week 1 Q2 from learner screenshot without storing selected answers. Updated live counts to 46/56 reviewed, 10 pending, two uncaptured. Week 2 final quiz deferred per learner; existing grade/review records retained pending platform reconciliation. Raw course captures unchanged.
+
+## [2026-11-30] status | Week 1 Shor case study graded
+
+All three learner screenshots confirm 1/1 on first attempt (3/3). Week 1 review 3/10; aggregate 49/56 reviewed, seven pending, two uncaptured. Reverified existing Vandersypen and Monz paper and provenance nodes; canonical arXiv records each list only v1, so no duplicate ingestion needed. No selected answers stored. Week 2 final quiz platform reconciliation remains open.
