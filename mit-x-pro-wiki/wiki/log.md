@@ -381,3 +381,7 @@ Compared Learn screenshot and CYU with raw week 3. Expanded photon sources conce
 ## [2026-11-30] status | Beam Splitters graded
 
 Screenshot confirms correct on first attempt. Updated Week 2 and aggregate review counts; five consecutive first-attempt successes. No selected answer stored.
+
+## [2026-11-30] status | Week 2 quiz review complete
+
+Learner screenshot confirms PQC graded 1/1 on first attempt. All 12 captured Week 2 questions checked; six consecutive first-attempt successes today. Aggregate review 46/55; nine captured Week 1 questions remain. No selected answer stored.
