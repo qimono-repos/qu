@@ -70,3 +70,7 @@ The pairing of the Grover/Lab rows is inferred from page order. The Exactly-1 3-
 3. Week 4 Adiabatic QC, third CYU
 4. Week 4 Quantum Annealing & Polynomial-Speedup page (whole page + 2 CYUs)
 5. Post-Assessment (at course end)
+
+## Recapture update · 2026-11-30
+
+Week 1 Case Study Q2 (Nuclear Magnetic Resonance) recovered from the learner's eDX screenshot and transcribed in [[quizzes/week-1]]. Week 1 now has all ten questions captured. Historical counts above describe the original capture; see [[quizzes/index]] for current counts.
