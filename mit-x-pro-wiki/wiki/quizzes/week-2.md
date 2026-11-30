@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 11/12 ✅ CHECKED in eDX · 1 ⏳ pending
+**Progress:** 12/12 ✅ CHECKED in eDX · 0 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -17,7 +17,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 
 ### Q1: Post-Quantum Cryptography
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Raw:** [week3.md:447](/mit-raw/week3.md) · **Concepts:** [[concepts/post-quantum-cryptography|Post-quantum cryptography]]
 
 Although there is currently no quantum computer available that is able to decrypt our encrypted communications, what is the primary reason one should care about developing post-quantum cryptography schemes today?
