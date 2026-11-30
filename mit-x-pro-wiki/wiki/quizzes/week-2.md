@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 10/12 ✅ CHECKED in eDX · 2 ⏳ pending
+**Progress:** 11/12 ✅ CHECKED in eDX · 1 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -36,7 +36,7 @@ Although there is currently no quantum computer available that is able to decryp
 
 ### Q1: Beam Splitters
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Raw:** [week3.md:1590](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]]
 
 When a single photon enters an ideal, lossless 50:50 spatial beam splitter at port 1 - shown in Figure 1 - it is partially transmitted to port 3 and partially reflected to port 4. Therefore, a single photon leaves the beamsplitter in a superposition state of being in both the tranmission and reflection arms. A detection event then randomly collapses the photon into one of those arms, with a 50% chance of detecting the photon in the transmission arm, and a 50% chance of detecting it in the reflection arm. On the other hand, if the beam splitter is a polarizing beam splitter - illustrated in Figure 2 - then the horizontal component of the photon is transmitted and detected at port 3, whereas the vertical component gets reflected and detected at port 4.
