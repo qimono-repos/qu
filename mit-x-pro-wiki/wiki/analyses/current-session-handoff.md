@@ -28,3 +28,7 @@ Certificate follow-up: check dashboard Friday December 18 (assuming December 14 
 ## [2026-11-30] Academic checkpoint — approximately 20:05 UTC−03 (23:05 UTC)
 
 Learner progress screenshot confirms weighted grade 97%, post-assessment 9/9, all non-quiz grade categories 100%, quizzes 93.33% with lowest dropped. Week 1 5/5, Week 2 3/4, Week 3 4/4, Week 4 4/5. Two remaining questions for second-opinion verification; either correct may yield 100% weighted grade under drop rule. Survey already completed. Certificate status panel schedules final grades and earned certificates three business days after December 14, i.e. December 17 assuming ordinary business days; Friday December 18 is a follow-up check, not official release date. Time inferred from learner's 55-minute countdown to 21:00; battery/network readings not refreshed. No selected answers stored.
+
+## [2026-11-30] status | Quantum Entanglement II confirmed
+
+Learner screenshot confirms correct on sole attempt. Official explanation confirms conditional transmission and H/V probabilities. Apparent sign typo in revealed explanation: under standard course convention D=(H+V)/sqrt(2), A=(H−V)/sqrt(2); displayed D formula has minus sign. Probabilities unaffected. Week 2 final quiz now expected 4/4; weighted grade expected 100% under lowest-quiz drop, pending fresh dashboard verification. Week 4 remaining question not yet confirmed. Battery telemetry not refreshed. No selected answers stored.
