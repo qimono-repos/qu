@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 8/12 ✅ CHECKED in eDX · 4 ⏳ pending
+**Progress:** 9/12 ✅ CHECKED in eDX · 3 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -98,7 +98,7 @@ Which is the key to be used by Alice and Bob?
 
 ### Q1: Spontaneous Parametric Down-Conversion
 
-> **Status:** ⏳ pending · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
 > **Raw:** [week3.md:5132](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]] · [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 According to the figure below, which phrase is **not valid**?
