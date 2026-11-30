@@ -413,3 +413,7 @@ Graded 1/1 on the single attempt, cross-checked in Wolfram Alpha (binary-fractio
 ## [2026-11-30] status | Week 1 complete; eDX progress reconciled at 92%
 
 QFT III and Period Finding graded 1/1; Week 1 quiz 5/5 and all Week 1 items full marks. QFT III feedback confirms the textbook drawing (R2 on the first qubit, controlled by the second), resolving the symmetric-gate ambiguity logged 2026-11-22. eDX progress page (2026-11-30 18:28): weighted grade 92%. Pre-Assessment, Case Study, Reflect/Review, Lab, CYU all 100%. Quizzes 93.33% (lowest dropped): Week 1 5/5, Week 2 3/4, Week 3 4/4, Week 4 4/5. Post-Assessment 0% (5% weight), unlocked today. Remaining: Post-Assessment, the unsubmitted Week 2 quiz question, the unsubmitted Week 4 quiz question, course survey. No selected answers stored.
+
+## [2026-11-30] ops | 18:38 UTC−03 / 21:38 UTC handoff checkpoint
+
+Created [[analyses/current-session-handoff]] after cross-agent context failures; latest user telemetry at 18:33: 67% unplugged, estimated 5h57, 0% loss in four pings. Latest academic audit 92% at 18:28; Week 1 ten graded lines conflict with stale aggregate header. Remaining platform work recorded in checkpoint. Added mandatory recovery protocol to AGENTS.
