@@ -82,3 +82,7 @@ Open this folder as a vault. Graph view should show concepts linking to source n
 ## Professional tool interoperability
 
 Respect the founder's preference to learn established professional ecosystems alongside open alternatives. Explicit academic tool targets: Mathematica, Wolfram Language and Wolfram Alpha; Python/SymPy/Jupyter complement them. See `wiki/analyses/professional-tool-interoperability.md`. When licensing is unaffordable, favor legal free tutorials and interface literacy rather than insisting experts change tools.
+
+## Operational handoff (mandatory)
+
+At session start and agent handoff read `wiki/analyses/current-session-handoff.md`, latest log and relevant quiz status lines. Refresh checkpoint before transfer with timestamp/timezone, mission, grades versus review, next tasks, hardware/power/network, human constraints, source freshness and uncertainties. Never assume live telemetry or cross-chat recall. Record meaningful timestamped checkpoints; do not manufacture activity solely to infer current time. If sources conflict, flag and reconcile from platform evidence.
