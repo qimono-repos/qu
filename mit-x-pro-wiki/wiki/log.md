@@ -421,3 +421,7 @@ Created [[analyses/current-session-handoff]] after cross-agent context failures;
 ## [2026-11-30] status | 19:54 UTC−03 exit survey completed
 
 User-provided Gemini handoff confirms survey and testimonial submitted, marketing consent granted. Exact testimonial preserved in [[analyses/current-session-handoff]]. Certificate issuance not yet verified; proposed dashboard check Dec 18. No new grade or battery observation supplied.
+
+## [2026-11-30] status | Post-Assessment 9/9; eDX at 97%
+
+Post-Assessment submitted, 9/9 (same nine items as the pre-assessment; Q1 wording changed "solely" → "primarily" for the e-commerce distractor, intended answer unchanged). eDX weighted grade 97%: every assignment type at 100% except Quizzes 93.33% (Week 2 quiz 3/4, Week 4 quiz 4/5, lowest dropped). Remaining upside: the unsubmitted Week 2 quiz question would take Quizzes to 100% and the course to 100%. No selected answers stored.
