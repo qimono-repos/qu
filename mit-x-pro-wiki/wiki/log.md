@@ -377,3 +377,7 @@ Learner screenshot confirms 1/1 on first attempt, with official explanation cons
 ## [2026-11-30] study | Beam splitter sanity check
 
 Compared Learn screenshot and CYU with raw week 3. Expanded photon sources concept with MIT's unitary matrix, relative phase and path versus polarization encoding; clarified degenerate SPDC and BBO phase matching. No grade or selected answer recorded for beam splitters.
+
+## [2026-11-30] status | Beam Splitters graded
+
+Screenshot confirms correct on first attempt. Updated Week 2 and aggregate review counts; five consecutive first-attempt successes. No selected answer stored.
