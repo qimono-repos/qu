@@ -433,3 +433,7 @@ Learner progress screenshot confirms weighted grade 97%, post-assessment 9/9, al
 ## [2026-11-30] status | Week 2 quiz complete: Entanglement II graded
 
 Graded 1/1 on the single select-all attempt after a three-way check (Claude, ChatGPT/SymPy, learner's Wolfram Alpha). Feedback confirms the polarizer rule; recorded its sign slip on |D⟩ in [[concepts/photon-polarization-qubits]] (^course-sign-slip), probabilities unaffected. Week 2 quiz 4/4, so the dropped lowest quiz is now Week 4 (4/5) and Quizzes reach 100%. Remaining: Week 4 Q1 (Adiabatic Evolution), which cannot lower the grade. No selected answers stored.
+
+## [2026-11-30] status | Quantum Entanglement II confirmed
+
+Learner screenshot confirms correct on sole attempt. Official explanation confirms conditional transmission and H/V probabilities. Apparent sign typo in revealed explanation: under standard course convention D=(H+V)/sqrt(2), A=(H−V)/sqrt(2); displayed D formula has minus sign. Probabilities unaffected. Week 2 final quiz now expected 4/4; weighted grade expected 100% under lowest-quiz drop, pending fresh dashboard verification. Week 4 remaining question not yet confirmed. Battery telemetry not refreshed. No selected answers stored.
