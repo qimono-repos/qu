@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 0/10 ✅ CHECKED in eDX · 10 ⏳ pending · 0 ⚠️ not captured
+**Progress:** 3/10 ✅ CHECKED in eDX · 7 ⏳ pending · 0 ⚠️ not captured
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -75,7 +75,7 @@ In the RSA protocol described in the video and the text unit, Alice follows five
 
 ### Q1: Reduction of the Factorization Problem
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Raw:** [week1.md:10109](/mit-raw/week1.md) · **Concepts:** [[concepts/shors-algorithm|Shor's algorithm]]
 
 Although the application that leverages Shor's algorithm is prime factorization, Shor's algorithm itself does not actually factor numbers. Rather, it solves a different problem on a quantum computer, the results of which can then be used by a classical computer to solve the factorization problem. The name of the problem solved by Shor's algorithm on a quantum computer is called ________.
@@ -91,7 +91,7 @@ Although the application that leverages Shor's algorithm is prime factorization,
 
 ### Q2: Nuclear Magnetic Resonance
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Source:** Learner eDX screenshot supplied 2026-11-30 (recapture; original raw week 1 omitted Q2). · **Concepts:** [[concepts/shor-demonstrations|Experimental demonstrations of Shor's algorithm]]
 
 In 2001 Lieven M.K. Vandersypen et al., implemented Shor's algorithm using nuclear magnetic resonance. In this modality, the qubits are represented by nuclear spins in the atoms of a molecule. However not any molecule can be used for experimental NMR quantum computation. It took more than a year to synthesize a molecule that would satisfy the requirements to factor 15. This molecule was composed of carbon, fluorine, and iron. Which elements and numbers of atoms were used to represent the seven qubits?
@@ -103,7 +103,7 @@ In 2001 Lieven M.K. Vandersypen et al., implemented Shor's algorithm using nucle
 
 ### Q3: Trapped Ions
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
 > **Raw:** [week1.md:10124](/mit-raw/week1.md) · **Concepts:** [[concepts/shor-demonstrations|Experimental demonstrations of Shor's algorithm]]
 
 In 2016 Thomas Monz, Isaac Chuang, Rainer Blatt, and their team implemented Shor's algorithm using trapped ions. In principle, the protocol requires twelve qubits. However, by using "qubit recycling" based on Kitaev's implementation of Shor's algorithm, they were able to reuse certain qubits and thereby reduce the total number of physical qubits. They factored the number 15 by using how many physical (not cache) qubits?
