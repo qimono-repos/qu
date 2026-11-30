@@ -178,3 +178,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[sources/nist-pqc-2024]] — first finalized NIST post-quantum standards.
 
 - [[analyses/professional-tool-interoperability]] — founder engineering principle and Wolfram toolset roadmap.
+
+- [[analyses/current-session-handoff]] — live-session recovery checkpoint, academic state and operational telemetry (timestamped observations, not live).
