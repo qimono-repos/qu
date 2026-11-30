@@ -243,7 +243,7 @@ Which is the key to be used by Alice and Bob?
 
 ### Q2: Quantum Entanglement II
 
-> **Status:** ✅ CHECKED in eDX · **Type:** Select all that apply · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
 > **Raw:** [week3.md:11179](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 Alice and Bob shared polarization entangled photons prepared in the Bell state,
