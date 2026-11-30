@@ -417,3 +417,7 @@ QFT III and Period Finding graded 1/1; Week 1 quiz 5/5 and all Week 1 items full
 ## [2026-11-30] ops | 18:38 UTC−03 / 21:38 UTC handoff checkpoint
 
 Created [[analyses/current-session-handoff]] after cross-agent context failures; latest user telemetry at 18:33: 67% unplugged, estimated 5h57, 0% loss in four pings. Latest academic audit 92% at 18:28; Week 1 ten graded lines conflict with stale aggregate header. Remaining platform work recorded in checkpoint. Added mandatory recovery protocol to AGENTS.
+
+## [2026-11-30] status | 19:54 UTC−03 exit survey completed
+
+User-provided Gemini handoff confirms survey and testimonial submitted, marketing consent granted. Exact testimonial preserved in [[analyses/current-session-handoff]]. Certificate issuance not yet verified; proposed dashboard check Dec 18. No new grade or battery observation supplied.
