@@ -5,13 +5,13 @@ type: quiz-index
 
 # Quizzes: progress
 
-**Overall:** 45/55 ✅ CHECKED in eDX · 10 ⏳ pending · 3 ⚠️ not captured. Due **Dec 14, 2026, 8:30 PM GMT-3**.
+**Overall:** 46/55 ✅ CHECKED in eDX · 9 ⏳ pending · 3 ⚠️ not captured. Due **Dec 14, 2026, 8:30 PM GMT-3**.
 
 | Section | Page | Checked | Pending | Not captured |
 |---|---|---|---|---|
 | Pre-Assessment | [[quizzes/pre-assessment]] | 9 | 0 | 0 |
 | Week 1 | [[quizzes/week-1]] | 0 | 9 | 1 |
-| Week 2 | [[quizzes/week-2]] | 11 | 1 | 0 |
+| Week 2 | [[quizzes/week-2]] | 12 | 0 | 0 |
 | Week 3 | [[quizzes/week-3]] | 11 | 0 | 1 |
 | Week 4 | [[quizzes/week-4]] | 14 | 0 | 1 |
 
