@@ -349,3 +349,7 @@ Journal entry from [[analyses/reflect-rev-draft-006]] (299 words) submitted on e
 ## [2026-11-30] update | Rotating FeMoco on the research page
 
 Added a 3Dmol.js FeMoco viewer block (`plot-waterfall/femoco-block.html`, standalone `femoco.html`, coordinates `femoco-ics.sdf` from RCSB ligand ICS) and inserted it in the landing page under the chart controls. Composition and bond lengths verified; see [[analyses/femoco-visualization]]. Grok deploys the block on qimono-qc-wiki.grok.me.
+
+## [2026-11-30] query | Reflect & Review: forum posted; peer reply drafts
+
+Share part done (forum post published with the research page link). Drafted two peer replies in [[analyses/reflect-rev-peer-replies]] (no learner names in the public repo). Todoist: forum and redeploy tasks completed; peer-assessment task remains (due Dec 8).
