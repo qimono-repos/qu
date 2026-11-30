@@ -333,3 +333,7 @@ Following Albert's sketch, added `plot-waterfall/index.html`: an animated, self-
 ## [2026-11-28] query | Waterfall page becomes the research landing page
 
 `plot-waterfall/index.html`: the intro is now the 286-word abstract from [[analyses/reflect-rev-draft-006]] (with byline); the color-code legend is replaced by the real paper titles with DOI/arXiv links (Zhang, Pagano, Joshi, Haghshenas, Kandala, O'Malley); a discussion section under the "Since the 2017 paper" chips elaborates each delta (press timeline, then vs now, fertilizer and FeMoco, professional context, collaboration invitation, sources). Convention from now on: this page's abstract = the journal entry; the forum post links to the page once the final draft is set. Kandala/O'Malley scores still proposed.
+
+## [2026-11-29] query | Draft 006 revision 2 from Albert's final review
+
+Albert's review draft (462 words) tightened to 299 words in his structure and replaced the journal text in [[analyses/reflect-rev-draft-006]]. Corrected counts (three later papers, six aspects), IBM timing, Monroe/IonQ wording, Zhai as classical counterpoint, proposals not delivered engagements. Landing-page abstract not yet updated, pending sign-off.
