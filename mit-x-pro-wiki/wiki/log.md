@@ -345,3 +345,7 @@ Albert's own rewrite (339 words) trimmed to 298 in [[analyses/reflect-rev-draft-
 ## [2026-11-29] status | Reflect & Review: Reflect part submitted (1.0/1.0); forum next
 
 Journal entry from [[analyses/reflect-rev-draft-006]] (299 words) submitted on eDX and graded 1.0/1.0. Landing page `plot-waterfall/index.html` abstract updated to the submitted text (needs redeploy to grok.me). Remaining: Share (forum post, suggested Dec 6) and Review (two peer replies, suggested Dec 8); hard cutoff Dec 14. Todoist MIT project updated.
+
+## [2026-11-30] update | Rotating FeMoco on the research page
+
+Added a 3Dmol.js FeMoco viewer block (`plot-waterfall/femoco-block.html`, standalone `femoco.html`, coordinates `femoco-ics.sdf` from RCSB ligand ICS) and inserted it in the landing page under the chart controls. Composition and bond lengths verified; see [[analyses/femoco-visualization]]. Grok deploys the block on qimono-qc-wiki.grok.me.

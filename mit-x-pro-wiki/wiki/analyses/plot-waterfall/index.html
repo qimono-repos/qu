@@ -89,6 +89,128 @@
   <div class="since">Since the 2017 paper (trapped-ion line)</div>
   <div class="chips" id="chips"></div>
 
+<!-- FeMoco viewer block. Drop-in for the research page: needs 3Dmol.js (BSD-3) from the CDN below. -->
+<section class="mol" id="femoco" aria-label="FeMoco, the nitrogenase active site, rotating in 3D">
+  <style>
+    .mol { max-width:760px; margin:40px auto 0; text-align:left; color:#C9D7E8; }
+    .mol h2 { font-size:19px; color:#D8E8FA; margin:0 0 6px; font-weight:600; }
+    .mol .sub { color:#9AADC4; font-size:14px; margin:0 0 14px; line-height:1.6; }
+    .mol .stage { position:relative; width:100%; height:420px; border:1px solid #314863; border-radius:10px; background:#0A1220; overflow:hidden; }
+    .mol .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:12px 0 0; }
+    .mol button { margin:0; padding:7px 16px; border-radius:999px; border:1px solid #5A7699; background:transparent; color:#F7FBFF; font-size:13px; cursor:pointer; }
+    .mol button:hover { background:#13223A; }
+    .mol .key { display:flex; flex-wrap:wrap; gap:14px; font:12.5px ui-monospace,Menlo,Consolas,monospace; color:#9AADC4; margin-left:auto; }
+    .mol .key i { display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:6px; vertical-align:-1px; }
+    .mol .cap { color:#7F92AA; font-size:12.5px; line-height:1.6; margin-top:12px; }
+    .mol .cap a { color:#A9D2F5; }
+    .mol .fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#7F92AA; font-size:13px; text-align:center; padding:20px; }
+  </style>
+  <h2>FeMoco: the nitrogenase active site</h2>
+  <p class="sub">Seven iron, one molybdenum, nine sulfur and one carbon at the centre: Fe<sub>7</sub>MoS<sub>9</sub>C. This is the cluster where bacteria turn N<sub>2</sub> into ammonia at room temperature, and the benchmark that quantum, classical and AI chemistry keep competing on. Drag to rotate, scroll to zoom.</p>
+  <div class="stage" id="femoco-stage"><div class="fallback" id="femoco-fallback">Loading the 3D viewer…</div></div>
+  <div class="controls">
+    <button type="button" id="femoco-spin" aria-pressed="false">❚❚ Pause rotation</button>
+    <button type="button" id="femoco-labels" aria-pressed="true">Hide labels</button>
+    <div class="key"><span><i style="background:#E06633"></i>Fe</span><span><i style="background:#54B5B5"></i>Mo</span><span><i style="background:#FFD12E"></i>S</span><span><i style="background:#B8C2CC"></i>C (carbide)</span></div>
+  </div>
+  <p class="cap">Coordinates: RCSB Chemical Component <a href="https://www.rcsb.org/ligand/ICS" target="_blank" rel="noopener">ICS</a>, the iron-sulfur-molybdenum cluster with interstitial carbon, as found in nitrogenase MoFe protein structures such as <a href="https://www.rcsb.org/structure/3U7Q" target="_blank" rel="noopener">PDB 3U7Q</a> (Spatzal et al., Science 2011, the structure that identified the central carbon). Distances in this model: Fe–C 1.98 Å, Fe–S 2.25–2.30 Å, Mo–S 2.51 Å. In the enzyme, homocitrate and a histidine also bind the Mo, and a cysteine binds the terminal Fe; they are left out here so the cluster itself is readable. Rendered with <a href="https://3dmol.csb.pitt.edu/" target="_blank" rel="noopener">3Dmol.js</a>.</p>
+  <script type="text/plain" id="femoco-sdf">ICS
+  CCTOOLS-0925261352
+
+ 18 30  0  0  0  0  0  0  0  0999 V2000
+   -3.4285    0.0021    0.0004 Fe  0  0  0  0  0
+    3.8237    0.0021    0.0004 Mo  0  0  0  0  0
+   -1.3279    0.6346    1.3414 Fe  0  0  0  0  0
+   -1.3278    0.8425   -1.2215 Fe  0  0  0  0  0
+   -1.3270   -1.4800   -0.1195 Fe  0  0  0  0  0
+    1.2845   -1.4765   -0.1199 Fe  0  0  0  0  0
+    1.2837    0.6356    1.3391 Fe  0  0  0  0  0
+    1.2838    0.8434   -1.2197 Fe  0  0  0  0  0
+   -0.0226   -0.0002   -0.0001 C   0  0  0  0  0
+   -2.5565   -1.2094    1.7476 S   0  0  0  0  0
+    2.4987   -1.2128    1.7579 S   0  0  0  0  0
+   -2.5610    2.1118    0.1714 S   0  0  0  0  0
+   -0.0207    1.4221    3.0001 S   0  0  0  0  0
+   -0.0188   -3.3094   -0.2687 S   0  0  0  0  0
+    2.4973    2.1309    0.1728 S   0  0  0  0  0
+   -2.5572   -0.9111   -1.9196 S   0  0  0  0  0
+    2.4978   -0.9138   -1.9306 S   0  0  0  0  0
+   -0.0214    1.8882   -2.7315 S   0  0  0  0  0
+  1 10  1  0  0  0
+  1 12  1  0  0  0
+  1 16  1  0  0  0
+  2 11  1  0  0  0
+  2 15  1  0  0  0
+  2 17  1  0  0  0
+  3  9  1  0  0  0
+  3 10  1  0  0  0
+  3 12  1  0  0  0
+  3 13  1  0  0  0
+  4  9  1  0  0  0
+  4 12  1  0  0  0
+  4 16  1  0  0  0
+  4 18  1  0  0  0
+  5  9  1  0  0  0
+  5 10  1  0  0  0
+  5 14  1  0  0  0
+  5 16  1  0  0  0
+  6  9  1  0  0  0
+  6 11  1  0  0  0
+  6 14  1  0  0  0
+  6 17  1  0  0  0
+  7  9  1  0  0  0
+  7 11  1  0  0  0
+  7 13  1  0  0  0
+  7 15  1  0  0  0
+  8  9  1  0  0  0
+  8 15  1  0  0  0
+  8 17  1  0  0  0
+  8 18  1  0  0  0
+M  END
+$$$$
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js"></script>
+  <script>
+  (() => {
+    const stage = document.getElementById("femoco-stage");
+    const fallback = document.getElementById("femoco-fallback");
+    if (!window.$3Dmol) { fallback.textContent = "The 3D viewer could not load. Coordinates: RCSB ligand ICS (PDB 3U7Q)."; return; }
+    fallback.remove();
+    const v = $3Dmol.createViewer(stage, { backgroundColor: "#0A1220", antialias: true });
+    v.addModel(document.getElementById("femoco-sdf").textContent.trim(), "sdf");
+    const COLORS = { Fe: "#E06633", Mo: "#54B5B5", S: "#FFD12E", C: "#B8C2CC" };
+    const SIZES  = { Fe: 0.30, Mo: 0.36, S: 0.27, C: 0.30 };
+    for (const el of Object.keys(COLORS)) {
+      v.setStyle({ elem: el }, { sphere: { color: COLORS[el], scale: SIZES[el] }, stick: { color: COLORS[el], radius: 0.11 } });
+    }
+    let labels = [];
+    const addLabels = () => {
+      const opts = { fontSize: 13, fontColor: "#F7FBFF", backgroundColor: "#0A1220", backgroundOpacity: 0.75, borderThickness: 0, inFront: true, showBackground: true };
+      labels.push(v.addLabel("Mo", opts, { elem: "Mo" }));
+      labels.push(v.addLabel("C", opts, { elem: "C" }));
+      labels.push(v.addLabel("terminal Fe", opts, { elem: "Fe", index: 0 }));
+    };
+    addLabels();
+    v.zoomTo(); v.zoom(1.25);
+    v.render();
+    let spinning = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (spinning) v.spin("x", 0.5);
+    const spinBtn = document.getElementById("femoco-spin");
+    const setSpinLabel = () => { spinBtn.textContent = spinning ? "❚❚ Pause rotation" : "▶ Rotate"; spinBtn.setAttribute("aria-pressed", String(!spinning)); };
+    setSpinLabel();
+    spinBtn.addEventListener("click", () => { spinning = !spinning; v.spin(spinning ? "x" : false, 0.5); setSpinLabel(); });
+    const labBtn = document.getElementById("femoco-labels");
+    labBtn.addEventListener("click", () => {
+      if (labels.length) { v.removeAllLabels(); labels = []; labBtn.textContent = "Show labels"; labBtn.setAttribute("aria-pressed", "false"); }
+      else { addLabels(); labBtn.textContent = "Hide labels"; labBtn.setAttribute("aria-pressed", "true"); }
+      v.render();
+    });
+    addEventListener("resize", () => v.resize());
+  })();
+  </script>
+</section>
+
+
   <article class="discussion">
     <h2>Qubits +3: nine years, three more qubits</h2>
     <p>The chip row above is the whole argument in one line. From Zhang's 53 ions in 2017 to Haghshenas's 56 qubits in 2026, the trapped-ion line added three qubits. Everything else changed: analog quench dynamics in 2017, variational optimization of the same long-range Ising model in 2020, large-scale entanglement characterization in 2023, and in 2026 gate-based digital quantum magnetism on a commercial machine, in a regime where classical methods begin to struggle. Progress meant more sophisticated experiments, not more qubits.</p>
