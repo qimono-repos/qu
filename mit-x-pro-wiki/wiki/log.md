@@ -393,3 +393,7 @@ Reviewed raw Week 1 case study, original Vandersypen and Monz preprint methods a
 ## [2026-11-30] status | Week 1 Shor case study graded
 
 All three learner screenshots confirm 1/1 on first attempt (3/3). Week 1 review 3/10; aggregate 49/56 reviewed, seven pending, two uncaptured. Reverified existing Vandersypen and Monz paper and provenance nodes; canonical arXiv records each list only v1, so no duplicate ingestion needed. No selected answers stored. Week 2 final quiz platform reconciliation remains open.
+
+## [2026-11-30] status | RSA key generation and professional tool interoperability
+
+Learner screenshots confirm all four RSA inputs correct on first attempt, independently cross-checked in Wolfram Alpha. No graded answer values stored. Added [[analyses/professional-tool-interoperability]] and standing AGENTS guidance; Todoist licensing/tutorial research task requested. Week 2 final quiz reconciliation remains open.
