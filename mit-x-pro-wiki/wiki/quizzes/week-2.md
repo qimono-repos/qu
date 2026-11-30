@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 7/12 ✅ CHECKED in eDX · 5 ⏳ pending
+**Progress:** 8/12 ✅ CHECKED in eDX · 4 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -118,7 +118,7 @@ According to the figure below, which phrase is **not valid**?
 
 ### Q1: The Ekert91 Protocol
 
-> **Status:** ⏳ pending · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
 > **Raw:** [week3.md:6549](/mit-raw/week3.md) · **Concepts:** [[concepts/ekert91|Ekert 91 and BBM92]] · [[concepts/bell-inequality|Bell inequality]]
 
 In the Ekert91 quantum key distribution protocol, an entangled photon source emits photon pairs in one of the four maximally entangled polarization states such as $(|HH\rangle + |VV\rangle)/\sqrt{2}$, where $|H\rangle$ and $|V\rangle$ refer to the horizontal and vertical polarization directions. Alice and Bob receive one photon each and measure their polarization in a measurement basis that each chooses at random from a predetermined set. They then coordinate on a public channel to determine which of their measurements had been made using the same basis; they use these results to communicate securely. In cases where they did not choose the same basis, the photon measurements are used to detect the presence/absence of an eavesdropper.
