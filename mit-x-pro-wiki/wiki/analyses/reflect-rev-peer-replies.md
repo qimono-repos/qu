@@ -1,7 +1,7 @@
 ---
 title: "Reflect & Review — peer reply drafts (Review part)"
 type: analysis
-status: draft
+status: posted
 created: 2026-11-30
 related: "[[analyses/reflect-rev-draft-006]] · [[sources/week-4-08-reflect-and-review]]"
 ---
@@ -32,4 +32,4 @@ One question for you: the hardware-efficient ansatz trades chemical intuition fo
 
 ## Status
 
-Not yet posted. After posting, mark the Review part done in [[sources/week-4-08-reflect-and-review]] and complete the Todoist task "Complete MIT Week 3 peer assessments".
+Both replies posted 2026-11-30; each target post now shows two responses. Reflect & Review complete.
