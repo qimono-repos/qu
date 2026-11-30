@@ -341,3 +341,7 @@ Albert's review draft (462 words) tightened to 299 words in his structure and re
 ## [2026-11-29] query | Draft 006 revision 3
 
 Albert's own rewrite (339 words) trimmed to 298 in [[analyses/reflect-rev-draft-006]], preserving his articulations and cutting Claude-written phrases instead.
+
+## [2026-11-29] status | Reflect & Review: Reflect part submitted (1.0/1.0); forum next
+
+Journal entry from [[analyses/reflect-rev-draft-006]] (299 words) submitted on eDX and graded 1.0/1.0. Landing page `plot-waterfall/index.html` abstract updated to the submitted text (needs redeploy to grok.me). Remaining: Share (forum post, suggested Dec 6) and Review (two peer replies, suggested Dec 8); hard cutoff Dec 14. Todoist MIT project updated.

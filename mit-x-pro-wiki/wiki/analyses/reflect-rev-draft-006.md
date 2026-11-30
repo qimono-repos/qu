@@ -1,7 +1,7 @@
 ---
 title: "Reflect & Review Draft 006 — Journal entry (299 words)"
 type: analysis
-status: final
+status: submitted
 created: 2026-11-28
 previous: "[[analyses/reflect-rev-draft-005]]"
 forum: "[[analyses/reflect-rev-forum-001]]"
@@ -35,4 +35,4 @@ As Norman Borlaug said, "Food is the moral right of all who are born into this w
 
 ## Submission status
 
-299 words (whitespace count, journal text only). Not submitted. Open check before keeping "most influential": compare Google Scholar citations of the three papers (Kandala's hardware-efficient ansatz may lead). Forum version: [[analyses/reflect-rev-forum-001]].
+**Submitted on eDX 2026-11-29, graded 1.0/1.0 (Reflect part done).** Next: Share (forum post, suggested by Dec 6) and Review (two peer replies, by Dec 8). Hard cutoff Dec 14, 20:30 GMT-3. Forum draft: [[analyses/reflect-rev-forum-001]]; polished version in progress in Albert's Google Doc.
