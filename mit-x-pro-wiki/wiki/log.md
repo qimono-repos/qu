@@ -385,3 +385,7 @@ Screenshot confirms correct on first attempt. Updated Week 2 and aggregate revie
 ## [2026-11-30] status | Week 2 quiz review complete
 
 Learner screenshot confirms PQC graded 1/1 on first attempt. All 12 captured Week 2 questions checked; six consecutive first-attempt successes today. Aggregate review 46/55; nine captured Week 1 questions remain. No selected answer stored.
+
+## [2026-11-30] ingest | Shor demonstrations and PQC primary sources
+
+Reviewed raw Week 1 case study, original Vandersypen and Monz preprint methods and NIST 2024 announcement. Created provenance and synthesis records; linked Shor and PQC concepts. Recovered missing Week 1 Q2 from learner screenshot without storing selected answers. Updated live counts to 46/56 reviewed, 10 pending, two uncaptured. Week 2 final quiz deferred per learner; existing grade/review records retained pending platform reconciliation. Raw course captures unchanged.
