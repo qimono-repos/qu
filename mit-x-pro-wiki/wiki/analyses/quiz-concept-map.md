@@ -31,7 +31,7 @@ Coverage: **52 captured questions, all mapped**; 4 rows are missing from the cap
 | CYU · Q1 Encryption/Decryption Process | [week2.md:714](/mit-raw/week2.md) | [[concepts/modern-cryptography#^cipher-terms\|cipher terms]] · [[concepts/modern-cryptography#^hybrid-in-practice\|what e-commerce uses]] · [[concepts/modern-cryptography#^qkd-role\|what QKD is for]] | Modern Cryptography page |
 | CYU · Q1 RSA Key Generation (4 pts) | [week2.md:1981](/mit-raw/week2.md) | [[concepts/rsa-cryptosystem#^key-generation\|five key-generation steps]] · [[concepts/rsa-cryptosystem#^modular-inverse\|e⁻¹ mod r]] · [[concepts/rsa-cryptosystem\|worked example (own numbers)]] | RSA page |
 | Case Study · Q1 Reduction of the Factorization Problem | [week1.md:10109](/mit-raw/week1.md) | [[concepts/shors-algorithm#^reduction-summary\|factoring → order finding]] |  |
-| Case Study · Q2 (not captured) | — | — | Re-capture from the platform. |
+| Case Study · Q2 Nuclear Magnetic Resonance | [[quizzes/week-1]] | [[concepts/shor-demonstrations]] · [[papers/vandersypen-2001-nmr-shor]] | Recovered from learner screenshot, 2026-11-30. |
 | Case Study · Q3 Trapped Ions | [week1.md:10124](/mit-raw/week1.md) | [[concepts/shor-demonstrations#^trapped-ions-2016\|Kitaev QFT, recycling, ion count]] |  |
 | Quiz · Q1 RSA Encryption | [week1.md:10153](/mit-raw/week1.md) | [[concepts/rsa-cryptosystem#^encrypt-decrypt\|c = mᵉ mod N]] |  |
 | Quiz · Q2 RSA Decryption | [week1.md:10170](/mit-raw/week1.md) | [[concepts/rsa-cryptosystem#^key-generation\|compute r, then d]] · [[concepts/rsa-cryptosystem#^modular-inverse\|e⁻¹ mod r]] · [[concepts/rsa-cryptosystem#^encrypt-decrypt\|m = cᵈ mod N]] |  |
