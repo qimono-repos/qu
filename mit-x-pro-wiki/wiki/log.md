@@ -425,3 +425,7 @@ User-provided Gemini handoff confirms survey and testimonial submitted, marketin
 ## [2026-11-30] status | Post-Assessment 9/9; eDX at 97%
 
 Post-Assessment submitted, 9/9 (same nine items as the pre-assessment; Q1 wording changed "solely" → "primarily" for the e-commerce distractor, intended answer unchanged). eDX weighted grade 97%: every assignment type at 100% except Quizzes 93.33% (Week 2 quiz 3/4, Week 4 quiz 4/5, lowest dropped). Remaining upside: the unsubmitted Week 2 quiz question would take Quizzes to 100% and the course to 100%. No selected answers stored.
+
+## [2026-11-30] Academic checkpoint — approximately 20:05 UTC−03 (23:05 UTC)
+
+Learner progress screenshot confirms weighted grade 97%, post-assessment 9/9, all non-quiz grade categories 100%, quizzes 93.33% with lowest dropped. Week 1 5/5, Week 2 3/4, Week 3 4/4, Week 4 4/5. Two remaining questions for second-opinion verification; either correct may yield 100% weighted grade under drop rule. Survey already completed. Certificate status panel schedules final grades and earned certificates three business days after December 14, i.e. December 17 assuming ordinary business days; Friday December 18 is a follow-up check, not official release date. Time inferred from learner's 55-minute countdown to 21:00; battery/network readings not refreshed. No selected answers stored.
