@@ -397,3 +397,7 @@ All three learner screenshots confirm 1/1 on first attempt (3/3). Week 1 review 
 ## [2026-11-30] status | RSA key generation and professional tool interoperability
 
 Learner screenshots confirm all four RSA inputs correct on first attempt, independently cross-checked in Wolfram Alpha. No graded answer values stored. Added [[analyses/professional-tool-interoperability]] and standing AGENTS guidance; Todoist licensing/tutorial research task requested. Week 2 final quiz reconciliation remains open.
+
+## [2026-11-30] status | Encryption/Decryption Process graded
+
+Learner screenshot confirms 1/1 on first attempt (select all that apply). Every option traced to [[concepts/modern-cryptography]] (^cipher-terms, ^hybrid-in-practice, ^qkd-role). Week 1: 5/10 reviewed. No selected answer stored.

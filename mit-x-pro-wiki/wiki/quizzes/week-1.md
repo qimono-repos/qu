@@ -17,7 +17,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 
 ### Q1: Encryption/Decryption Process
 
-> **Status:** ⏳ pending · **Type:** Select all that apply · **Attempts:** 3  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select all that apply · **Attempts:** 3  
 > **Raw:** [week2.md:714](/mit-raw/week2.md) · **Concepts:** [[concepts/modern-cryptography|Modern cryptography]]
 
 Concerning modern encryption/decryption schemes, ________.
