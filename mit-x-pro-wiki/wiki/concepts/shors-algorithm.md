@@ -87,3 +87,5 @@ Simulated readout: `0000`, `0100`, `1000`, `1100` with probability $0.25$ each, 
 - [RSA cryptosystem](../sources/week-2-05-rsa-cryptosystem.md): why factoring matters
 - [Demonstrations: introduction](../sources/week-1-07-demonstrations-of-shor-s-algorithm-introduction.md), [NMR](../sources/week-1-08-demonstrations-of-shor-s-algorithm-shor-s-algorithm-with-nmr.md), [trapped ions: results](../sources/week-1-12-demonstrations-of-shor-s-algorithm-quantum-factoring-with-trapped-ions-experimen.md), [pretending to factor](../sources/week-1-13-demonstrations-of-shor-s-algorithm-pretending-to-factor.md)
 - See also [[concepts/period-finding]], [[concepts/quantum-fourier-transform]], [[concepts/shor-demonstrations]] (hardware runs: NMR 2001, trapped ions 2016)
+
+Primary experimental references: [[papers/vandersypen-2001-nmr-shor]], [[papers/monz-2016-scalable-shor]]. See [[concepts/post-quantum-cryptography]] for the security motivation.
