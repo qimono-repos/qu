@@ -20,11 +20,21 @@ An ideal, lossless **50:50 beam splitter** puts a single photon into a superposi
 
 ## Entangled pairs: spontaneous parametric down-conversion (SPDC)
 
-A strong pump beam through a **non-linear crystal** (BBO, beta barium borate) has a *small probability* that one pump photon converts into two, signal and idler. A linear system cannot convert frequencies; that is why the crystal must be non-linear. Energy conservation makes each half the pump frequency; momentum conservation makes their directions correlated ([raw week 3](/mit-raw/week3.md), entangled sources transcript, ~3:06–4:04). ^spdc-basics
+A strong pump beam through a **non-linear crystal** (BBO, beta barium borate) has a *small probability* that one pump photon converts into two, signal and idler. A linear system cannot convert frequencies; that is why the crystal must be non-linear. Energy conservation requires the signal and idler frequencies to sum to the pump frequency; in degenerate SPDC each is half the pump frequency; momentum conservation makes their directions correlated ([raw week 3](/mit-raw/week3.md), entangled sources transcript, ~3:06–4:04). ^spdc-basics
 
-**Type I vs. Type II.** In a **type-I** crystal the two down-converted photons have the *same* polarization. In a **type-II** crystal (BBO) they have *opposite* polarizations and leave on two cones. Keeping only the photons where the cones cross erases the which-polarization information, giving the entangled state $|HV\rangle + e^{i\phi}|VH\rangle$. The phase is tuned to 0 by phase-matching, crystal thickness or a phase shifter (same transcript, ~4:08–5:31). ^spdc-types
+**Type I vs. Type II.** In a **type-I** crystal the two down-converted photons have the *same* polarization. In a **type-II** phase-matched configuration (including the BBO setup in the lecture) they have *opposite* polarizations and leave on two cones. Keeping only the photons where the cones cross erases the which-polarization information, giving the normalized entangled state $(|HV\rangle + e^{i\phi}|VH\rangle)/\sqrt{2}$. The phase is tuned to 0 by phase-matching, crystal thickness or a phase shifter (same transcript, ~4:08–5:31). ^spdc-types
 
 Correlation alone doesn't prove entanglement: a source that randomly emits classical $|HV\rangle$ or $|VH\rangle$ gives the same results in one basis. You need measurements in other bases too (same transcript, ~7:32). ^correlation-not-proof
+
+
+## Spatial beam splitter: amplitude and phase (2026-11-30 sanity check)
+
+Verified against the learner's Learn screenshot and the original raw week 3 spatial beamsplitter section. The symmetric, lossless convention used by MIT is
+
+$U_{\mathrm{BS}}=\begin{pmatrix}t&r\\r&t\end{pmatrix},\quad U_{\mathrm{BS}}^\dagger U_{\mathrm{BS}}=I.$
+
+Thus $|t|^2+|r|^2=1$ and $t^*r+r^*t=0$. For a balanced splitter $t=1/\sqrt2$, $r=i/\sqrt2$. In the single-photon path encoding, input port 1 maps to $(|3\rangle+i|4\rangle)/\sqrt2$; the relative phase matters for later interference. The photon is not divided into two half-energy photons. A PBS instead maps an arbitrary polarization $\alpha|H\rangle+\beta|V\rangle$ at input 1 into $\alpha|H,3\rangle+\beta|V,4\rangle$ (up to optical phases); the detection probabilities are $|\alpha|^2$ and $|\beta|^2$. A path qubit and a polarization qubit are distinct encodings. See [[concepts/photon-polarization-qubits]], [[concepts/bb84]], [[concepts/quantum-teleportation]]. The CYU transcription agrees with the screenshot; grade pending.
+
 
 ## Sources
 
