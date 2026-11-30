@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 6/12 ✅ CHECKED in eDX · 6 ⏳ pending
+**Progress:** 7/12 ✅ CHECKED in eDX · 5 ⏳ pending
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -139,7 +139,7 @@ Regarding the Ekert91 protocol, which of the following is **not true**?
 
 ### Q1: Bell's Inequality
 
-> **Status:** ⏳ pending · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
 > **Raw:** [week3.md:8482](/mit-raw/week3.md) · **Concepts:** [[concepts/bell-inequality|Bell inequality]]
 
 In the context of Bell's Inequality, which of the following statements is **not true**?
