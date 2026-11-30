@@ -409,3 +409,7 @@ Both single-attempt inputs graded 1/1, computed in Python and cross-checked in W
 ## [2026-11-30] status | Week 1 quiz: QFT II graded
 
 Graded 1/1 on the single attempt, cross-checked in Wolfram Alpha (binary-fraction phase). Course explanation labels the phase φ₁ although the question asks for the second qubit's φ₂: a notation slip in the feedback, not a content conflict. Week 1: 8/10. No selected answer stored.
+
+## [2026-11-30] status | Week 1 complete; eDX progress reconciled at 92%
+
+QFT III and Period Finding graded 1/1; Week 1 quiz 5/5 and all Week 1 items full marks. QFT III feedback confirms the textbook drawing (R2 on the first qubit, controlled by the second), resolving the symmetric-gate ambiguity logged 2026-11-22. eDX progress page (2026-11-30 18:28): weighted grade 92%. Pre-Assessment, Case Study, Reflect/Review, Lab, CYU all 100%. Quizzes 93.33% (lowest dropped): Week 1 5/5, Week 2 3/4, Week 3 4/4, Week 4 4/5. Post-Assessment 0% (5% weight), unlocked today. Remaining: Post-Assessment, the unsubmitted Week 2 quiz question, the unsubmitted Week 4 quiz question, course survey. No selected answers stored.

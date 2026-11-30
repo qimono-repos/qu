@@ -183,7 +183,7 @@ When $j_1 = 1$ and $j_2 = 0$, which is the value of the second qubit's relative 
 
 ### Q4: Quantum Fourier Transform III
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 1  
 > **Raw:** [week1.md:10212](/mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 Which of the following quantum circuits implements the Quantum Fourier Transform for a two-qubit system?
@@ -202,7 +202,7 @@ Which of the following quantum circuits implements the Quantum Fourier Transform
 
 ### Q5: Period Finding Algorithm
 
-> **Status:** ⏳ pending · **Type:** Select one (which is NOT valid) · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 1  
 > **Raw:** [week1.md:10228](/mit-raw/week1.md) · **Concepts:** [[concepts/period-finding|Period finding]] · [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 Shor's quantum algorithm finds the period of a modular exponentiation function $f(x)$. The figure below shows the generic diagram of the period finding algorithm. The quantum circuit reads as follows:
