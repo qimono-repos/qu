@@ -219,7 +219,7 @@ Identify in which line there is an error:
 
 ### Q1: Adiabatic Evolution
 
-> **Status:** ✅ CHECKED in eDX · **Type:** Select all that apply · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
 > **Raw:** [week5.md:5076](/mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Adiabatic evolution is difficult to implement in a realistic quantum computer because ______.

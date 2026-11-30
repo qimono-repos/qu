@@ -437,3 +437,7 @@ Graded 1/1 on the single select-all attempt after a three-way check (Claude, Cha
 ## [2026-11-30] status | Quantum Entanglement II confirmed
 
 Learner screenshot confirms correct on sole attempt. Official explanation confirms conditional transmission and H/V probabilities. Apparent sign typo in revealed explanation: under standard course convention D=(H+V)/sqrt(2), A=(H−V)/sqrt(2); displayed D formula has minus sign. Probabilities unaffected. Week 2 final quiz now expected 4/4; weighted grade expected 100% under lowest-quiz drop, pending fresh dashboard verification. Week 4 remaining question not yet confirmed. Battery telemetry not refreshed. No selected answers stored.
+
+## [2026-11-30] status | COURSE COMPLETE: eDX weighted grade 100%
+
+Week 4 quiz Adiabatic Evolution graded 1/1 (Claude and ChatGPT independently agreed; learner's corrected Wolfram Landau–Zener check 0.043). eDX progress 2026-11-30 20:25 UTC−03: 100% weighted, every assignment type 100%; Week 1–4 quizzes 5/5, 4/4, 4/4, 5/5; Pre- and Post-Assessment 9/9; exit survey done. Completed before the 21:00 target. Drafted the learner's own Welcome-thread introduction and an optional reply in [[analyses/forum-introduction]]. Certificate expected three business days after Dec 14.
