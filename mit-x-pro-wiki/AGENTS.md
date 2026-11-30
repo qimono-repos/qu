@@ -78,3 +78,7 @@ Record the lint pass in the log. Suggest the next source or question. Do not mas
 ## Obsidian
 
 Open this folder as a vault. Graph view should show concepts linking to source notes. The raw week files are long; browse them from the source notes rather than scrolling a week from the top.
+
+## Professional tool interoperability
+
+Respect the founder's preference to learn established professional ecosystems alongside open alternatives. Explicit academic tool targets: Mathematica, Wolfram Language and Wolfram Alpha; Python/SymPy/Jupyter complement them. See `wiki/analyses/professional-tool-interoperability.md`. When licensing is unaffordable, favor legal free tutorials and interface literacy rather than insisting experts change tools.
