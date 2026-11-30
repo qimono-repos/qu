@@ -369,3 +369,7 @@ Learner screenshot confirms Ekert91 CYU graded 1/1 on first attempt. Updated Wee
 ## [2026-11-30] status | SPDC graded and BB84 sanity check
 
 Screenshot confirms SPDC 1/1 first attempt. Compared BB84 Learn screenshot and eight-photon table to raw capture and concept; documented missing inline math and clarified parity leakage, authentication and ideal intercept-resend QBER. No graded answers stored; BB84 remains pending.
+
+## [2026-11-30] status | BB84 Protocol I graded
+
+Learner screenshot confirms 1/1 on first attempt, with official explanation consistent with basis sifting. Four consecutive first-attempt successes in reverse Week 2 traversal. Updated review counts; no selected answers stored.
