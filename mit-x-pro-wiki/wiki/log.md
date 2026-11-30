@@ -361,3 +361,7 @@ All three parts done: Reflect (1.0/1.0), Share (forum post with research page), 
 ## [2026-11-30] status | Week 2 Bell inequality graded
 
 Learner screenshot confirms Bell's inequality CYU graded 1/1 on first attempt. Updated Week 2 and aggregate review counts; no selected answers stored. Resumed reverse-order review at Ekert91 and BBM92.
+
+## [2026-11-30] status | Week 2 Ekert91 graded
+
+Learner screenshot confirms Ekert91 CYU graded 1/1 on first attempt. Updated Week 2 and aggregate counts, no selected answers stored. Continued reverse review at entangled photon sources and SPDC.
