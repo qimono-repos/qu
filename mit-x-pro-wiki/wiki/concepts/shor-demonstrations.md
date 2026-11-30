@@ -6,7 +6,7 @@ aliases: [Shor demonstrations, factoring 15, NMR Shor, trapped-ion Shor, pretend
 
 # Experimental demonstrations of Shor's algorithm
 
-Every hardware demonstration of Shor's algorithm so far factors tiny numbers, mostly 15. What makes one demonstration meaningful rather than theatre is how much of the order-finding circuit it actually runs. The Week 1 case study walks through NMR (2001), trapped ions (2016) and the "pretending to factor" critique (2013).
+The historical hardware demonstrations covered in this lesson factor small integers, especially 15. What makes one demonstration meaningful rather than theatre is how much of the order-finding circuit it actually runs. The Week 1 case study walks through NMR (2001), trapped ions (2016) and the "pretending to factor" critique (2013).
 
 ## NMR, IBM, 2001: seven qubits for N = 15
 
@@ -19,6 +19,12 @@ Monz, Chuang, Blatt et al. replaced the multi-qubit QFT with **Kitaev's serial, 
 ## "Pretending to factor": the compilation trap
 
 If you already know the answer, you can choose the base $a$ so that $r = 2$ (the "easy case") and compile the circuit down to almost nothing. The lecture's slide lists photonic $N = 21$ (2011), superconducting $N = 15$ with 3 qubits and 2 CNOTs (2012), and "compiled factoring with one qubit". Smolin, Smith and Vargo (*Nature* 499, 2013) made the point explicitly: over-compiled demonstrations prove very little ([raw week 1](/mit-raw/week1.md), "pretending to factor", ~line 9440). ^pretending-to-factor
+
+## Primary-paper verification (2026-11-30)
+
+The 2001 molecule contains five fluorine-19 and two carbon-13 spin-1/2 nuclei. Its iron-containing structure is not an iron-spin qubit register. Three period-register and four work-register spins were used with ensemble NMR readout. See [[papers/vandersypen-2001-nmr-shor]].
+
+The Monz experiment uses five physical calcium ions, seven effective circuit qubits (four work plus three sequential uses of one recycled ion) and four auxiliary cache subspaces in existing ions. Cache levels are not extra particles. The journal abstract's seven effective qubits are therefore consistent with the lecture's five physical ions. See [[papers/monz-2016-scalable-shor]].
 
 ## Sources
 
