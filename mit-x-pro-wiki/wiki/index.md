@@ -176,3 +176,5 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[papers/vandersypen-2001-nmr-shor]] — seven-spin NMR experiment, molecular encoding and scalability limitations.
 - [[papers/monz-2016-scalable-shor]] — semiclassical QFT, physical versus effective qubit count and cache levels.
 - [[sources/nist-pqc-2024]] — first finalized NIST post-quantum standards.
+
+- [[analyses/professional-tool-interoperability]] — founder engineering principle and Wolfram toolset roadmap.
