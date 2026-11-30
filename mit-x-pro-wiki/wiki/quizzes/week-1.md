@@ -158,7 +158,7 @@ $m =$ [empty text box]
 
 ### Q3: Quantum Fourier Transform II
 
-> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 1  
 > **Raw:** [week1.md:10187](/mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 For a two qubit system, the quantum Fourier transform maps the input state $|j\rangle = |j_1 j_2\rangle$ to the output state

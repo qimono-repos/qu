@@ -405,3 +405,7 @@ Learner screenshot confirms 1/1 on first attempt (select all that apply). Every 
 ## [2026-11-30] status | Week 1 quiz: RSA Encryption and Decryption graded
 
 Both single-attempt inputs graded 1/1, computed in Python and cross-checked in Wolfram Alpha (PowerMod round trips) before submitting. Week 1: 7/10. No answer values stored.
+
+## [2026-11-30] status | Week 1 quiz: QFT II graded
+
+Graded 1/1 on the single attempt, cross-checked in Wolfram Alpha (binary-fraction phase). Course explanation labels the phase φ₁ although the question asks for the second qubit's φ₂: a notation slip in the feedback, not a content conflict. Week 1: 8/10. No selected answer stored.
