@@ -24,3 +24,7 @@ NIST and the NSA advocated acting now. In 2016 NIST began requesting nominations
 
 - [Post-quantum cryptography](../sources/week-3-01a-post-quantum-cryptography.md)
 - See [[concepts/rsa-cryptosystem]], [[concepts/shors-algorithm]], [[concepts/modern-cryptography]]
+
+## Historical standardization update (2026-11-30)
+
+NIST finalized FIPS 203 (ML-KEM key encapsulation), 204 (ML-DSA signatures), and 205 (SLH-DSA signatures) on 13 August 2024. These are classical PQC algorithms, not QKD. See [[sources/nist-pqc-2024]]. This is a verified milestone, not an exhaustive current standards inventory; retain the course's original historical wording.
