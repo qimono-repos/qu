@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 3/10 ✅ CHECKED in eDX · 7 ⏳ pending · 0 ⚠️ not captured
+**Progress:** 4/10 ✅ CHECKED in eDX · 6 ⏳ pending · 0 ⚠️ not captured
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -36,7 +36,7 @@ Concerning modern encryption/decryption schemes, ________.
 
 ### Q1: RSA Key Generation
 
-> **Status:** ⏳ pending · **Type:** Enter a value · **Attempts:** 5  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 4/4 (1st try) · **Type:** Enter a value · **Attempts:** 5  
 > **Raw:** [week2.md:1981](/mit-raw/week2.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 In the RSA protocol described in the video and the text unit, Alice follows five steps to generate the public and private keys:
