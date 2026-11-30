@@ -401,3 +401,7 @@ Learner screenshots confirm all four RSA inputs correct on first attempt, indepe
 ## [2026-11-30] status | Encryption/Decryption Process graded
 
 Learner screenshot confirms 1/1 on first attempt (select all that apply). Every option traced to [[concepts/modern-cryptography]] (^cipher-terms, ^hybrid-in-practice, ^qkd-role). Week 1: 5/10 reviewed. No selected answer stored.
+
+## [2026-11-30] status | Week 1 quiz: RSA Encryption and Decryption graded
+
+Both single-attempt inputs graded 1/1, computed in Python and cross-checked in Wolfram Alpha (PowerMod round trips) before submitting. Week 1: 7/10. No answer values stored.

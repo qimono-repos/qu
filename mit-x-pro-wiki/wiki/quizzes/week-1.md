@@ -122,7 +122,7 @@ In 2016 Thomas Monz, Isaac Chuang, Rainer Blatt, and their team implemented Shor
 
 ### Q1: RSA Encryption
 
-> **Status:** ⏳ pending · **Type:** Enter a value · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Enter a value · **Attempts:** 1  
 > **Raw:** [week1.md:10153](/mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 Suppose Bob wants to communicate the plaintext message m = 9726 to Alice using the RSA public-key cryptosystem. Assume that the modulus is N = 11413, the public exponent is e = 3533 and the private d = 6597.
@@ -141,7 +141,7 @@ c = [empty text box]
 
 ### Q2: RSA Decryption
 
-> **Status:** ⏳ pending · **Type:** Enter a value · **Attempts:** 1  
+> **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Enter a value · **Attempts:** 1  
 > **Raw:** [week1.md:10170](/mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 Bob encrypted a plaintext message as the ciphertext $c = 9167$ and sent it to Alice. She decrypted the ciphertext to recover the message $m$ by using her private key $d$. Assume that Alice generated $N$ using the prime numbers $p = 101$ and $q = 113$, and also assume that her public exponent was $e = 13$. What was the plaintext message $m$ sent by Bob? You can use a modular calculator such as this. To compute the modulus of $A^B \bmod N$ write $A^B \bmod N$.
