@@ -7,7 +7,7 @@ type: quiz
 
 Every graded question of this week, transcribed from the eDX screenshots. Options are lettered **A, B, C, …**; the letters are *not* on the platform, they're added to match the Anki deck. **No answers here** (public repo). Status only tracks progress.
 
-**Progress:** 0/9 ✅ CHECKED in eDX · 9 ⏳ pending · 1 ⚠️ not captured
+**Progress:** 0/10 ✅ CHECKED in eDX · 10 ⏳ pending · 0 ⚠️ not captured
 
 Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → concept map]]
 
@@ -89,10 +89,17 @@ Although the application that leverages Shor's algorithm is prime factorization,
 > ![](/mit-raw/week1/media/media/image44.png)
 
 
-### ⚠️ Q2 — NOT CAPTURED
+### Q2: Nuclear Magnetic Resonance
 
-> **Status:** ⚠️ not captured, re-capture from eDX. Q2 of the Case Study Concept Questions is missing from the capture (the screenshots jump from Q1 to Q3).
+> **Status:** ⏳ pending · **Type:** Select one · **Attempts:** 2  
+> **Source:** Learner eDX screenshot supplied 2026-11-30 (recapture; original raw week 1 omitted Q2). · **Concepts:** [[concepts/shor-demonstrations|Experimental demonstrations of Shor's algorithm]]
 
+In 2001 Lieven M.K. Vandersypen et al., implemented Shor's algorithm using nuclear magnetic resonance. In this modality, the qubits are represented by nuclear spins in the atoms of a molecule. However not any molecule can be used for experimental NMR quantum computation. It took more than a year to synthesize a molecule that would satisfy the requirements to factor 15. This molecule was composed of carbon, fluorine, and iron. Which elements and numbers of atoms were used to represent the seven qubits?
+
+- [ ] **A.** Five iron and two carbon atoms
+- [ ] **B.** Five fluorine and two carbon atoms
+- [ ] **C.** Five carbon and two iron atoms
+- [ ] **D.** Five carbon and two fluorine atoms
 
 ### Q3: Trapped Ions
 
