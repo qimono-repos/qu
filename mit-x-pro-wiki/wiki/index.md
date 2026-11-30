@@ -172,3 +172,7 @@ Research papers, one note each, with a page-by-page guide and links into the con
 - [[analyses/reflect-rev-draft-006]] — 286-word journal candidate cut from draft 005: trajectory framing, press-vs-market lesson, FeMoco spin bridge, staged investment, Borlaug.
 
 - [[analyses/reflect-rev-forum-001]] — forum Share post: live waterfall, Qubits +3, 2017 press timeline, then vs now, Profertil prospect, collaboration invitation.
+
+- [[papers/vandersypen-2001-nmr-shor]] — seven-spin NMR experiment, molecular encoding and scalability limitations.
+- [[papers/monz-2016-scalable-shor]] — semiclassical QFT, physical versus effective qubit count and cache levels.
+- [[sources/nist-pqc-2024]] — first finalized NIST post-quantum standards.
