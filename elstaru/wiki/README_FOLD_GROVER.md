@@ -48,8 +48,8 @@ Custom renderers implemented in `BildigoVisualizations.kt`:
 *   `ui/components/BildigoVisualizations.kt`: Custom Canvas renderers.
 *   `ui/components/GroverInstrumentReport.kt`: Scientific readout panel.
 *   `ui/layouts/ElstaruPosturedLayouts.kt`: Posture-specific compositions.
-*   `docs/ELSTARU_POSTURE_SPEC.md`: Engineering triggers and UX specs.
-*   `docs/README_FOLD_GROVER.md`: This journal.
+*   `wiki/ELSTARU_POSTURE_SPEC.md`: Engineering triggers and UX specs.
+*   `wiki/README_FOLD_GROVER.md`: This journal.
 
 ### Modified Files
 *   `MainActivity.kt`: Root orchestration.

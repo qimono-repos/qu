@@ -2,8 +2,15 @@
 
 This document provides context and rules for AI agents working on the Elstaru project.
 
+## Qimono (TM) rules
+
+This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
+the policies of Qimono (TM). Read its `AGENTS.md` first.
+If the human says "TS" or "troubleshooting", follow policy P10 at once.
+Project knowledge: [wiki/index.md](wiki/index.md).
+
 ## Project Vision
-Elstaru is not a generic phone app; it is a **foldable-first** application. All UI/UX decisions should account for dual-screen states, hinge postures, and screen continuity. Functional requirements are tracked in [SPECS.md](file:///C:/Users/qi/StudioProjects/elstaru/SPECS.md).
+Elstaru is not a generic phone app; it is a **foldable-first** application. All UI/UX decisions should account for dual-screen states, hinge postures, and screen continuity. Functional requirements are tracked in [SPECS.md](SPECS.md).
 
 ## Technical Standards
 
