@@ -2,6 +2,13 @@
 
 > Machine learning with PyTorch on AMD Radeon Vega 8 iGPU (gfx90c).
 
+## Qimono (TM) rules
+
+This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
+the policies of Qimono (TM). Read its `AGENTS.md` first.
+If the human says "TS" or "troubleshooting", follow policy P10 at once.
+Project knowledge: [wiki/index.md](wiki/index.md).
+
 ## Project Overview
 
 torcxo is a PyTorch ML project targeting the **AMD Radeon Vega 8** integrated GPU (Barcelo/Ryzen 7 7730U) on `qi-mini-pc-ubu-rr`. The iGPU uses GFX architecture `gfx90c` which is **not officially supported** by modern ROCm — a community workaround (`HSA_OVERRIDE_GFX_VERSION=9.0.0`) is required.
