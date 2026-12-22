@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Milestones — Zhang et al. 2017 and the trapped-ion line</title>
+<meta name="description" content="A looping 3D waterfall of trapped-ion research impact from 2017 through 2026, with Kandala et al. and O'Malley et al. side by side on the 2017 plane.">
+<style>
+  :root { --bg:#0A1220; --ink:#F7FBFF; --muted:#9AADC4; --grid:#314863; --chip:#3A5A80; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1280px; margin:0 auto; padding:56px 20px 48px; text-align:center; }
+  .kicker { font:500 12px/1 ui-monospace,Menlo,Consolas,monospace; letter-spacing:.14em; color:#7FA7D6; }
+  h1 { font-weight:600; font-size:clamp(22px,3vw,30px); margin:14px 0 12px; color:#D8E8FA; }
+  .intro { max-width:640px; margin:0 auto; color:var(--muted); line-height:1.6; font-size:15px; }
+  svg { width:100%; height:auto; margin-top:20px; overflow:visible; }
+  .grid line, .grid polyline { stroke:var(--grid); stroke-width:1; fill:none; }
+  .axis { fill:var(--muted); font:italic 11px ui-monospace,Menlo,Consolas,monospace; }
+  .cat { fill:var(--muted); font-size:11.5px; }
+  .title { fill:#D8E8FA; font-weight:600; font-size:15px; }
+  .sub { fill:var(--muted); font-size:12px; }
+  .layer { transition:opacity .6s ease; }
+  .layer.hidden { opacity:0; }
+  .num { font:600 12px ui-monospace,Menlo,Consolas,monospace; fill:var(--ink); paint-order:stroke; stroke:var(--bg); stroke-width:4px; stroke-linejoin:round; transition:opacity .4s ease; }
+  .off .num { opacity:0; }
+  .ridge { fill:none; stroke:#CFE6FB; stroke-width:2.4; stroke-linejoin:round; }
+  .dot { fill:#DCEEFF; stroke-width:2; }
+  .glow .ridge { filter:url(#glow); stroke:#FFFFFF; }
+  .yearlbl { font:600 13px ui-monospace,Menlo,Consolas,monospace; fill:var(--ink); }
+  .caption { color:var(--muted); font-size:14px; min-height:1.4em; margin:6px 0 22px; }
+  .legend { display:flex; flex-wrap:wrap; justify-content:center; gap:22px; font:13px ui-monospace,Menlo,Consolas,monospace; color:var(--muted); }
+  .legend span { display:inline-flex; align-items:center; gap:8px; }
+  .legend i { width:14px; height:14px; border-radius:3px; display:inline-block; }
+  .legend b { color:var(--ink); font-weight:600; }
+  .legend .on { width:14px; height:14px; border-radius:50%; border:1.5px solid var(--muted); display:inline-block; }
+  .legend .on.active { background:#BFDCF7; border-color:#BFDCF7; }
+  button { margin:22px auto 0; display:inline-flex; gap:8px; align-items:center; padding:10px 24px; border-radius:999px; border:1px solid #5A7699; background:transparent; color:var(--ink); font-size:14px; cursor:pointer; }
+  button:hover { background:#13223A; }
+  .since { margin-top:22px; font:12.5px ui-monospace,Menlo,Consolas,monospace; color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:12px; }
+  .chips span { border:1px solid var(--chip); border-radius:999px; padding:5px 12px; font:12px ui-monospace,Menlo,Consolas,monospace; color:var(--ink); }
+  .chips em { font-style:normal; color:var(--muted); }
+  .abstract { max-width:760px; margin:22px auto 0; text-align:left; color:#C9D7E8; line-height:1.7; font-size:16px; }
+  .abstract p { margin:0 0 14px; }
+  .abstract .byline { color:var(--muted); font-size:13px; margin-top:6px; }
+  .legend { flex-direction:column; align-items:center; gap:10px; }
+  .legend .row { display:grid; grid-template-columns:16px 14px 44px minmax(0,640px); gap:10px; align-items:center; text-align:left; font:13.5px system-ui,sans-serif; color:var(--muted); max-width:780px; width:100%; }
+  .legend .row .yr { font:600 13px ui-monospace,Menlo,Consolas,monospace; color:var(--ink); }
+  .legend a, .discussion a { color:#A9D2F5; text-decoration:none; border-bottom:1px solid #35587d; }
+  .legend a:hover, .discussion a:hover { color:#fff; border-color:#A9D2F5; }
+  .legend .venue { color:#7F92AA; }
+  .discussion { max-width:760px; margin:34px auto 0; text-align:left; color:#C9D7E8; line-height:1.7; font-size:15.5px; }
+  .discussion h2 { font-size:19px; color:#D8E8FA; margin:30px 0 8px; font-weight:600; }
+  .discussion ul { padding-left:20px; margin:8px 0 14px; }
+  .discussion li { margin:4px 0; }
+  .discussion blockquote { margin:14px 0; padding:4px 16px; border-left:3px solid #4A90E2; color:#E6F1FC; font-size:17px; }
+  .sources { font-size:13.5px; }
+  .note { max-width:760px; margin:26px auto 0; color:#7F92AA; font-size:12.5px; line-height:1.6; }
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">RESEARCH MILESTONES</div>
+  <h1>Humanity's top technologies should address world's most basic needs</h1>
+  <section class="abstract" aria-label="Abstract">
+    <p>I chose Zhang et al. (2017), and I consider that it was the most influential of the three, over the long run.</p>
+    <p>Its 53-ion analog simulation far exceeded O'Malley's three qubits and Kandala's six. I treat it as a kickoff for three later trapped-ion papers: Pagano et al. (2020), Joshi et al. (2023) and Haghshenas et al. (2026). Progress meant more sophisticated experiments, not just more qubits.</p>
+    <p>I scored six aspects: qubit count, academia, industry, corporate, financial and news press. All grew except the latter. In 2017, three weeks before this paper, IBM announced a 50-qubit prototype. Corporate superconducting work was considered a product race, while university atomic work was seen only as physics. Yet, industry-wise, Monroe (a co-author) co-founded IonQ. The takeaway is that the press measured who announced, but the market rewarded what scaled.</p>
+    <p>Would I invest? Yes, not hypothetically: I made a career decision. Professor Chuang's nitrogen-fixation lecture was insightful because nitrogenase does at mild conditions what industrial ammonia synthesis does with about 2% of global energy, and its FeMoco cofactor is hard to model because many coupled metal spins interact: exactly the correlated many-body physics Zhang's simulator explored. But I also reviewed the classical side: Zhai et al. (2026) reached chemical accuracy on a FeMoco model classically, which I take into consideration for a precise landscape.</p>
+    <p>So my startup Qimono (TM) proposes hybrid assessments: classical baseline first, then benchmarks of reaction energies, cost and hardware, to scale on evidence. I am also preparing a pre-seed proposal starting with agriculture, because I want my contribution to society to start where food insecurity persists, including in my country, Argentina.</p>
+    <p>As Norman Borlaug said, &ldquo;Food is the moral right of all who are born into this world.&rdquo; Humanity's most advanced technologies should address the world's most basic needs.</p>
+    <p class="byline">Albert Gruning · Qimono (TM) · MIT xPRO QCFx2, Reflect &amp; Review · November 2026</p>
+  </section>
+
+  <svg id="chart" viewBox="20 70 1600 490" role="img" aria-label="Three papers side by side on the 2017 plane; trapped-ion layers 2020 to 2026 step forward in the centre.">
+    <defs>
+      <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+        <feGaussianBlur stdDeviation="4" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="caption" id="caption"></div>
+
+  <div class="legend" id="legend"></div>
+  <button id="toggle" type="button" aria-pressed="false">❚❚ Pause</button>
+
+  <div class="since">Since the 2017 paper (trapped-ion line)</div>
+  <div class="chips" id="chips"></div>
+
+<!-- FeMoco viewer block. Drop-in for the research page: needs 3Dmol.js (BSD-3) from the CDN below. -->
+<section class="mol" id="femoco" aria-label="FeMoco, the nitrogenase active site, rotating in 3D">
+  <style>
+    .mol { max-width:760px; margin:40px auto 0; text-align:left; color:#C9D7E8; }
+    .mol h2 { font-size:19px; color:#D8E8FA; margin:0 0 6px; font-weight:600; }
+    .mol .sub { color:#9AADC4; font-size:14px; margin:0 0 14px; line-height:1.6; }
+    .mol .stage { position:relative; width:100%; height:420px; border:1px solid #314863; border-radius:10px; background:#0A1220; overflow:hidden; }
+    .mol .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:12px 0 0; }
+    .mol button { margin:0; padding:7px 16px; border-radius:999px; border:1px solid #5A7699; background:transparent; color:#F7FBFF; font-size:13px; cursor:pointer; }
+    .mol button:hover { background:#13223A; }
+    .mol .key { display:flex; flex-wrap:wrap; gap:14px; font:12.5px ui-monospace,Menlo,Consolas,monospace; color:#9AADC4; margin-left:auto; }
+    .mol .key i { display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:6px; vertical-align:-1px; }
+    .mol .cap { color:#7F92AA; font-size:12.5px; line-height:1.6; margin-top:12px; }
+    .mol .cap a { color:#A9D2F5; }
+    .mol .fallback { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#7F92AA; font-size:13px; text-align:center; padding:20px; }
+  </style>
+  <h2>FeMoco: the nitrogenase active site</h2>
+  <p class="sub">Seven iron, one molybdenum, nine sulfur and one carbon at the centre: Fe<sub>7</sub>MoS<sub>9</sub>C. This is the cluster where bacteria turn N<sub>2</sub> into ammonia at room temperature, and the benchmark that quantum, classical and AI chemistry keep competing on. Drag to rotate, scroll to zoom.</p>
+  <div class="stage" id="femoco-stage"><div class="fallback" id="femoco-fallback">Loading the 3D viewer…</div></div>
+  <div class="controls">
+    <button type="button" id="femoco-spin" aria-pressed="false">❚❚ Pause rotation</button>
+    <button type="button" id="femoco-labels" aria-pressed="true">Hide labels</button>
+    <div class="key"><span><i style="background:#E06633"></i>Fe</span><span><i style="background:#54B5B5"></i>Mo</span><span><i style="background:#FFD12E"></i>S</span><span><i style="background:#B8C2CC"></i>C (carbide)</span></div>
+  </div>
+  <p class="cap">Coordinates: RCSB Chemical Component <a href="https://www.rcsb.org/ligand/ICS" target="_blank" rel="noopener">ICS</a>, the iron-sulfur-molybdenum cluster with interstitial carbon, as found in nitrogenase MoFe protein structures such as <a href="https://www.rcsb.org/structure/3U7Q" target="_blank" rel="noopener">PDB 3U7Q</a> (Spatzal et al., Science 2011, the structure that identified the central carbon). Distances in this model: Fe–C 1.98 Å, Fe–S 2.25–2.30 Å, Mo–S 2.51 Å. In the enzyme, homocitrate and a histidine also bind the Mo, and a cysteine binds the terminal Fe; they are left out here so the cluster itself is readable. Rendered with <a href="https://3dmol.csb.pitt.edu/" target="_blank" rel="noopener">3Dmol.js</a>.</p>
+  <script type="text/plain" id="femoco-sdf">ICS
+  CCTOOLS-0925261352
+
+ 18 30  0  0  0  0  0  0  0  0999 V2000
+   -3.4285    0.0021    0.0004 Fe  0  0  0  0  0
+    3.8237    0.0021    0.0004 Mo  0  0  0  0  0
+   -1.3279    0.6346    1.3414 Fe  0  0  0  0  0
+   -1.3278    0.8425   -1.2215 Fe  0  0  0  0  0
+   -1.3270   -1.4800   -0.1195 Fe  0  0  0  0  0
+    1.2845   -1.4765   -0.1199 Fe  0  0  0  0  0
+    1.2837    0.6356    1.3391 Fe  0  0  0  0  0
+    1.2838    0.8434   -1.2197 Fe  0  0  0  0  0
+   -0.0226   -0.0002   -0.0001 C   0  0  0  0  0
+   -2.5565   -1.2094    1.7476 S   0  0  0  0  0
+    2.4987   -1.2128    1.7579 S   0  0  0  0  0
+   -2.5610    2.1118    0.1714 S   0  0  0  0  0
+   -0.0207    1.4221    3.0001 S   0  0  0  0  0
+   -0.0188   -3.3094   -0.2687 S   0  0  0  0  0
+    2.4973    2.1309    0.1728 S   0  0  0  0  0
+   -2.5572   -0.9111   -1.9196 S   0  0  0  0  0
+    2.4978   -0.9138   -1.9306 S   0  0  0  0  0
+   -0.0214    1.8882   -2.7315 S   0  0  0  0  0
+  1 10  1  0  0  0
+  1 12  1  0  0  0
+  1 16  1  0  0  0
+  2 11  1  0  0  0
+  2 15  1  0  0  0
+  2 17  1  0  0  0
+  3  9  1  0  0  0
+  3 10  1  0  0  0
+  3 12  1  0  0  0
+  3 13  1  0  0  0
+  4  9  1  0  0  0
+  4 12  1  0  0  0
+  4 16  1  0  0  0
+  4 18  1  0  0  0
+  5  9  1  0  0  0
+  5 10  1  0  0  0
+  5 14  1  0  0  0
+  5 16  1  0  0  0
+  6  9  1  0  0  0
+  6 11  1  0  0  0
+  6 14  1  0  0  0
+  6 17  1  0  0  0
+  7  9  1  0  0  0
+  7 11  1  0  0  0
+  7 13  1  0  0  0
+  7 15  1  0  0  0
+  8  9  1  0  0  0
+  8 15  1  0  0  0
+  8 17  1  0  0  0
+  8 18  1  0  0  0
+M  END
+$$$$
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js"></script>
+  <script>
+  (() => {
+    const stage = document.getElementById("femoco-stage");
+    const fallback = document.getElementById("femoco-fallback");
+    if (!window.$3Dmol) { fallback.textContent = "The 3D viewer could not load. Coordinates: RCSB ligand ICS (PDB 3U7Q)."; return; }
+    fallback.remove();
+    const v = $3Dmol.createViewer(stage, { backgroundColor: "#0A1220", antialias: true });
+    v.addModel(document.getElementById("femoco-sdf").textContent.trim(), "sdf");
+    const COLORS = { Fe: "#E06633", Mo: "#54B5B5", S: "#FFD12E", C: "#B8C2CC" };
+    const SIZES  = { Fe: 0.30, Mo: 0.36, S: 0.27, C: 0.30 };
+    for (const el of Object.keys(COLORS)) {
+      v.setStyle({ elem: el }, { sphere: { color: COLORS[el], scale: SIZES[el] }, stick: { color: COLORS[el], radius: 0.11 } });
+    }
+    let labels = [];
+    const addLabels = () => {
+      const opts = { fontSize: 13, fontColor: "#F7FBFF", backgroundColor: "#0A1220", backgroundOpacity: 0.75, borderThickness: 0, inFront: true, showBackground: true };
+      labels.push(v.addLabel("Mo", opts, { elem: "Mo" }));
+      labels.push(v.addLabel("C", opts, { elem: "C" }));
+      labels.push(v.addLabel("terminal Fe", opts, { elem: "Fe", index: 0 }));
+    };
+    addLabels();
+    v.zoomTo(); v.zoom(1.25);
+    v.render();
+    let spinning = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (spinning) v.spin("x", 0.5);
+    const spinBtn = document.getElementById("femoco-spin");
+    const setSpinLabel = () => { spinBtn.textContent = spinning ? "❚❚ Pause rotation" : "▶ Rotate"; spinBtn.setAttribute("aria-pressed", String(!spinning)); };
+    setSpinLabel();
+    spinBtn.addEventListener("click", () => { spinning = !spinning; v.spin(spinning ? "x" : false, 0.5); setSpinLabel(); });
+    const labBtn = document.getElementById("femoco-labels");
+    labBtn.addEventListener("click", () => {
+      if (labels.length) { v.removeAllLabels(); labels = []; labBtn.textContent = "Show labels"; labBtn.setAttribute("aria-pressed", "false"); }
+      else { addLabels(); labBtn.textContent = "Hide labels"; labBtn.setAttribute("aria-pressed", "true"); }
+      v.render();
+    });
+    addEventListener("resize", () => v.resize());
+  })();
+  </script>
+</section>
+
+
+  <article class="discussion">
+    <h2>Qubits +3: nine years, three more qubits</h2>
+    <p>The chip row above is the whole argument in one line. From Zhang's 53 ions in 2017 to Haghshenas's 56 qubits in 2026, the trapped-ion line added three qubits. Everything else changed: analog quench dynamics in 2017, variational optimization of the same long-range Ising model in 2020, large-scale entanglement characterization in 2023, and in 2026 gate-based digital quantum magnetism on a commercial machine, in a regime where classical methods begin to struggle. Progress meant more sophisticated experiments, not more qubits.</p>
+    <p>Side by side on the 2017 plane, Kandala and O'Malley hold their own at launch: the chemistry papers had the clearer industrial story, and VQE became an algorithm family the whole field uses. Zhang's case is not that it won 2017. It is that its line kept compounding.</p>
+
+    <h2>Academia +50, Corporate +60: the press measured who announced</h2>
+    <ul>
+      <li><strong>10 Nov 2017.</strong> IBM announces a 50-qubit prototype and a 20-qubit cloud system. The business press frames it as IBM versus Google.</li>
+      <li><strong>29 Nov 2017.</strong> Zhang publishes, sharing the Nature issue and most headlines with Lukin's 51-atom Rydberg simulator from Harvard/MIT.</li>
+      <li>Physics World quoted a researcher calling both simulators &ldquo;textbook examples of not being quantum computers.&rdquo;</li>
+    </ul>
+    <p>Corporate superconducting work got a product story; university atomic work got a physics story. But UMD's own release introduced Chris Monroe as co-founder of the startup IonQ and pitched the simulator as part of a blueprint for a general-purpose quantum computer. Nine years later IonQ trades on the NYSE, and Quantinuum, also trapped ions, went public in 2026 with its 98-qubit, all-to-all Helios published in Nature.</p>
+    <blockquote>The press measured who announced; the market rewarded what scaled.</blockquote>
+
+    <h2>News press −3: then versus now</h2>
+    <ul>
+      <li><strong>Chemistry.</strong> 2016–17: H₂ (O'Malley) and up to BeH₂ on six qubits (Kandala). 2026: IBM describes protein–ligand &ldquo;quantum-centric&rdquo; simulations with Cleveland Clinic and RIKEN.</li>
+      <li><strong>Unchanged.</strong> The hybrid loop. VQE in 2017 was quantum state preparation plus classical optimization; IBM's 2026 quantum-centric supercomputing is still QPU plus HPC.</li>
+      <li><strong>What changed</strong> is the size of the promise. An investor's job is to discount the promises and price the results. Specialist results like Zhang's age quietly: more relevant, less visible.</li>
+    </ul>
+
+    <h2>Industry +30, Financial +30: why fertilizer</h2>
+    <p>Ammonia feeds modern agriculture and uses about 2% of global final energy (IEA), while the enzyme nitrogenase does the same chemistry under mild conditions. Its FeMoco cofactor is hard to model because many coupled metal spins interact. That is correlated many-body physics, the family Zhang's simulator explored. It is a conceptual bridge, not a lineage: the 2017 Ising experiment never touched chemistry.</p>
+    <p>The honest catch: Zhai et al. (2026) reached a FeMoco model near chemical accuracy with classical DMRG and coupled cluster. So the investment is staged: classical baseline first, then classical and quantum methods side by side on the same reduced model, reporting accuracy, cost and hardware requirements, scaling only on evidence. A negative result still has value if it stops a company buying hype.</p>
+
+    <h2>From the professional side</h2>
+    <p>This is what I am building with <a href="https://www.qimono.vip" target="_blank" rel="noopener">Qimono</a>: vendor-neutral benchmarking that helps industrial R&amp;D teams find out whether and where quantum computing could give them an advantage. In October 2026, Profertil, the Bahía Blanca ammonia and urea producer, announced a planned expansion estimated at US$1.7 billion, with a final decision expected in 2027. I have completed its supplier registration and proposed an exploratory conversation with its technology team: a prospect, not a client. The plan is a six-month program in twelve two-week sprints, with process quality (ISO 9001) and information security (ISO/IEC 27001) built into every sprint.</p>
+    <p>If you bring computational chemistry, ISO 27001 or security, or agri-industry experience, I would like to hear from you: reply in the course forum or find Qimono (TM) on LinkedIn.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://www.sciencenews.org/article/quantum-computing-steps-forward-50-qubit-prototype" target="_blank" rel="noopener">IBM 50-qubit prototype, Science News (Nov 2017)</a></li>
+      <li><a href="https://physicsworld.com/a/quantum-simulators-shed-new-light-on-magnetic-phase-transitions/" target="_blank" rel="noopener">Physics World on the 53-ion and 51-atom simulators (Nov 2017)</a></li>
+      <li><a href="https://cmns.umd.edu/news-events/news/quantum-simulators-wield-control-over-more-50-qubits-setting-new-record" target="_blank" rel="noopener">UMD press release (Nov 2017)</a></li>
+      <li><a href="https://doi.org/10.1038/s41586-026-10676-4" target="_blank" rel="noopener">Helios, 98-qubit trapped-ion computer, Nature (2026)</a></li>
+      <li><a href="https://doi.org/10.1073/pnas.1619152114" target="_blank" rel="noopener">Reiher et al., reaction mechanisms on quantum computers, PNAS (2017)</a></li>
+      <li><a href="https://arxiv.org/abs/2601.04621" target="_blank" rel="noopener">Zhai et al., classical FeMoco benchmark (2026)</a></li>
+      <li><a href="https://www.iea.org/reports/ammonia-technology-roadmap" target="_blank" rel="noopener">IEA Ammonia Technology Roadmap</a></li>
+      <li><a href="https://www.nobelprize.org/prizes/peace/1970/borlaug/lecture/" target="_blank" rel="noopener">Norman Borlaug, Nobel lecture (1970)</a></li>
+      <li><a href="https://www.profertil.com.ar/index.php/noticias-recientes/profertil-da-un-nuevo-paso-hacia-la-expansion-de-su-capacidad-productiva" target="_blank" rel="noopener">Profertil expansion announcement (Oct 2026)</a></li>
+      <li><a href="https://github.com/qimono-repos/mit-x-pro-wiki/tree/trunk/wiki/analyses/plot-waterfall" target="_blank" rel="noopener">Data and source for this page</a></li>
+    </ul>
+  </article>
+
+  <p class="note">Qubit counts are experimental (Zhang 53, Pagano 40, Joshi 51, Haghshenas 56; Kandala up to 6; O'Malley 3 in phase estimation). Counts and percents share one 0–100 axis. The five percent scores are illustrative, independent judgements, not measured statistics. O'Malley was published in 2016 and is drawn on the 2017 plane as a contemporary. Data: <code>data.csv</code> and <code>compare.csv</code>.</p>
+</main>
+
+<script>
+(() => {
+  const CATS = ["Qubits", "Academia", "Industry", "Corporate", "Financial", "News press"];
+  // Trapped-ion line, from data.csv. Back (2017) to front (2026).
+  const LINE = [
+    { year: 2017, hex: "#1B365D", paper: "Zhang", title: "Observation of a many-body dynamical phase transition with a 53-qubit quantum simulator", authors: "Zhang et al.", venue: "Nature 551 (2017)", url: "https://doi.org/10.1038/nature24654", v: [53, 30, 10, 15, 10, 15] },
+    { year: 2020, hex: "#2E6B9E", paper: "Pagano", title: "Quantum approximate optimization of the long-range Ising model with a trapped-ion quantum simulator", authors: "Pagano et al.", venue: "PNAS (2020)", url: "https://arxiv.org/abs/1906.02700", v: [40, 40, 25, 25, 20, 13] },
+    { year: 2023, hex: "#4A90E2", paper: "Joshi", title: "Exploring large-scale entanglement in quantum simulation", authors: "Joshi et al.", venue: "Nature (2023)", url: "https://doi.org/10.1038/s41586-023-06768-0", v: [51, 65, 30, 45, 25, 12] },
+    { year: 2026, hex: "#87CEEB", paper: "Haghshenas", title: "Digital quantum magnetism on a trapped-ion quantum computer", authors: "Haghshenas et al.", venue: "Nature (2026)", url: "https://doi.org/10.1038/s41586-026-10445-3", v: [56, 80, 40, 75, 40, 12] },
+  ];
+  // Side papers, from compare.csv. Both sit on the 2017 plane.
+  const SIDES = [
+    { key: "kandala", year: 2017, paperTitle: "Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets", authors: "Kandala et al.", venue: "Nature 549 (2017)", url: "https://doi.org/10.1038/nature23879", title: "Kandala et al. 2017", sub: "IBM · superconducting · Nature", hex: "#C2762E", v: [6, 35, 15, 30, 10, 20], x0: 90 },
+    { key: "omalley", year: 2016, paperTitle: "Scalable quantum simulation of molecular energies", authors: "O'Malley et al.", venue: "Phys. Rev. X 6 (2016)", url: "https://doi.org/10.1103/PhysRevX.6.031007", title: "O'Malley et al. 2016", sub: "Google · superconducting · PRX", hex: "#B9534E", v: [3, 30, 10, 25, 10, 15], x0: 1140 },
+  ];
+  const CENTER_X0 = 635;
+  const GAP = 72, SCALE = 2.5, FLOOR = 520;
+  const DX = 28, DY = -36;          // per step toward the back
+  const BACK = 3;                    // 2017 sits three steps back
+  const NS = "http://www.w3.org/2000/svg";
+  const svg = document.getElementById("chart");
+
+  const el = (tag, attrs = {}, parent = svg, text) => {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    if (text !== undefined) n.textContent = text;
+    parent.appendChild(n);
+    return n;
+  };
+  // depth: 0 = front (2026) … 3 = back (2017)
+  const P = (x0, i, value, depth) => [x0 + i * GAP + depth * DX, FLOOR - value * SCALE + depth * DY];
+
+  function grid(x0, withDepth) {
+    const g = el("g", { class: "grid" });
+    const left = P(x0, 0, 0, BACK), right = P(x0, CATS.length - 1, 0, BACK);
+    for (const t of [0, 25, 50, 75, 100]) {
+      const y = left[1] - t * SCALE;
+      el("line", { x1: left[0], y1: y, x2: right[0], y2: y }, g);
+      el("text", { x: left[0] - 8, y: y + 4, "text-anchor": "end", class: "axis" }, g, t + "%");
+    }
+    CATS.forEach((_, i) => {
+      const [x, y] = P(x0, i, 0, BACK);
+      el("line", { x1: x, y1: y, x2: x, y2: y - 100 * SCALE }, g);
+    });
+    if (!withDepth) return;
+    // floor edge from back to front plane
+    const [bx, by] = P(x0, 0, 0, BACK), [fx, fy] = P(x0, 0, 0, 0);
+    el("line", { x1: bx, y1: by, x2: fx, y2: fy }, g);
+    const [bx2, by2] = P(x0, CATS.length - 1, 0, BACK), [fx2, fy2] = P(x0, CATS.length - 1, 0, 0);
+    el("line", { x1: bx2, y1: by2, x2: fx2, y2: fy2 }, g);
+  }
+
+  function layer(x0, values, hex, depth, label, unitFirst = true) {
+    const g = el("g", { class: "layer off" });
+    const pts = values.map((v, i) => P(x0, i, Math.min(v, 100), depth));
+    const floor = [P(x0, values.length - 1, 0, depth), P(x0, 0, 0, depth)];
+    el("polygon", { points: [...pts, ...floor].map(p => p.join(",")).join(" "), fill: hex, "fill-opacity": 0.88 }, g);
+    el("polyline", { class: "ridge", points: pts.map(p => p.join(",")).join(" ") }, g);
+    pts.forEach(([x, y], i) => {
+      el("circle", { class: "dot", cx: x, cy: y, r: 5, stroke: hex }, g);
+      el("text", { class: "num", x, y: y - 11, "text-anchor": "middle" }, g, i === 0 && unitFirst ? String(values[i]) : values[i] + "%");
+    });
+    const [lx, ly] = pts[pts.length - 1];
+    el("text", { class: "yearlbl", x: lx + 14, y: ly + 5 }, g, label);
+    return g;
+  }
+
+  function catLabels(x0, depth) {
+    CATS.forEach((c, i) => {
+      const [x, y] = P(x0, i, 0, depth);
+      el("text", { class: "cat", x, y: y + 22, "text-anchor": "middle" }, svg, c);
+    });
+  }
+
+  // Build: grids, back to front.
+  SIDES.forEach(s => grid(s.x0));
+  grid(CENTER_X0, true);
+  SIDES.forEach(s => {
+    const [tx, ty] = P(s.x0, 2.5, 100, BACK);
+    el("text", { class: "title", x: tx, y: ty - 34, "text-anchor": "middle" }, svg, s.title);
+    el("text", { class: "sub", x: tx, y: ty - 16, "text-anchor": "middle" }, svg, s.sub);
+    s.g = layer(s.x0, s.v, s.hex, BACK, "2017");
+    catLabels(s.x0, BACK);
+  });
+  {
+    const [tx, ty] = P(CENTER_X0, 2.5, 100, BACK);
+    el("text", { class: "title", x: tx, y: ty - 34, "text-anchor": "middle" }, svg, "Zhang et al. 2017 → trapped-ion line");
+    el("text", { class: "sub", x: tx, y: ty - 16, "text-anchor": "middle" }, svg, "UMD/NIST · trapped ions · Nature");
+  }
+  LINE.forEach((L, idx) => { L.g = layer(CENTER_X0, L.v, L.hex, BACK - idx, String(L.year)); });
+  catLabels(CENTER_X0, 0);
+
+  // Legend and chips
+  const legend = document.getElementById("legend");
+  LINE.forEach((L, idx) => {
+    const s = document.createElement("div");
+    s.className = "row";
+    s.innerHTML = `<span class="on" data-i="${idx}"></span><i style="background:${L.hex}"></i><span class="yr">${L.year}</span><span><a href="${L.url}" target="_blank" rel="noopener">${L.title}</a> <span class="venue">· ${L.authors}, ${L.venue}</span></span>`;
+    legend.appendChild(s);
+  });
+  SIDES.forEach(S => {
+    const s = document.createElement("div");
+    s.className = "row";
+    s.innerHTML = `<span></span><i style="background:${S.hex}"></i><span class="yr">${S.year}</span><span><a href="${S.url}" target="_blank" rel="noopener">${S.paperTitle}</a> <span class="venue">· ${S.authors}, ${S.venue}</span></span>`;
+    legend.appendChild(s);
+  });
+  const chips = document.getElementById("chips");
+  CATS.forEach((c, i) => {
+    const d = LINE[3].v[i] - LINE[0].v[i];
+    const s = document.createElement("span");
+    s.innerHTML = `${c} <em>${d >= 0 ? "+" : ""}${d}${i === 0 ? "" : " pts"}</em>`;
+    chips.appendChild(s);
+  });
+
+  // Animation: 4 phases × 5 s = 20 s loop.
+  const CAPTIONS = [
+    "2017: all three papers side by side on the back plane. Their numbers are on.",
+    "2020 steps forward and glows for one second. It takes the trapped-ion numbers.",
+    "2023 steps forward and glows for one second. Only its numbers are on in the centre.",
+    "2026 glows in front. Kandala and O'Malley stay on the 2017 plane for comparison.",
+  ];
+  const cap = document.getElementById("caption");
+  const dots = legend.querySelectorAll(".on");
+  let phase = 0, timer = null, glowTimer = null, playing = true;
+
+  function show(p) {
+    LINE.forEach((L, idx) => {
+      L.g.classList.toggle("hidden", idx > p);
+      L.g.classList.toggle("off", idx !== p);
+      L.g.classList.remove("glow");
+    });
+    SIDES.forEach(S => { S.g.classList.remove("off"); S.g.classList.remove("glow"); });
+    const glowing = [LINE[p].g, ...(p === 0 ? SIDES.map(S => S.g) : [])];
+    glowing.forEach(g => g.classList.add("glow"));
+    clearTimeout(glowTimer);
+    glowTimer = setTimeout(() => glowing.forEach(g => g.classList.remove("glow")), 1000);
+    dots.forEach((d, i) => d.classList.toggle("active", i === p));
+    cap.textContent = CAPTIONS[p];
+  }
+  function tick() { phase = (phase + 1) % LINE.length; show(phase); }
+  function play() { timer = setInterval(tick, 5000); }
+  const q = Number(new URLSearchParams(location.search).get("phase"));
+  if (q >= 1 && q <= 4) { phase = q - 1; show(phase); playing = false; document.getElementById("toggle").textContent = "▶ Play"; }
+  else { show(0); play(); }
+
+  const btn = document.getElementById("toggle");
+  btn.addEventListener("click", () => {
+    playing = !playing;
+    if (playing) { play(); btn.textContent = "❚❚ Pause"; }
+    else { clearInterval(timer); btn.textContent = "▶ Play"; }
+    btn.setAttribute("aria-pressed", String(!playing));
+  });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { clearInterval(timer); phase = 3; show(3); playing = false; btn.textContent = "▶ Play"; }
+})();
+</script>
+</body>
+</html>

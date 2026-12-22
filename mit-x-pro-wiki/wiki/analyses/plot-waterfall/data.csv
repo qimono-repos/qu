@@ -1,0 +1,25 @@
+year,category,unit,value
+2017,Qubits,count,53
+2017,Academia,percent,30
+2017,Industry,percent,10
+2017,Corporate,percent,15
+2017,Financial,percent,10
+2017,News press,percent,15
+2020,Qubits,count,40
+2020,Academia,percent,40
+2020,Industry,percent,25
+2020,Corporate,percent,25
+2020,Financial,percent,20
+2020,News press,percent,13
+2023,Qubits,count,51
+2023,Academia,percent,65
+2023,Industry,percent,30
+2023,Corporate,percent,45
+2023,Financial,percent,25
+2023,News press,percent,12
+2026,Qubits,count,56
+2026,Academia,percent,80
+2026,Industry,percent,40
+2026,Corporate,percent,75
+2026,Financial,percent,40
+2026,News press,percent,12
