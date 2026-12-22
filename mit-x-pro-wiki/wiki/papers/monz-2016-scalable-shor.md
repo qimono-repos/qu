@@ -1,0 +1,5 @@
+# Monz et al. (2016) — scalable Shor architecture
+
+[Provenance](../../mit-raw/external/monz-2016-scalable-shor.md) · [Preprint](https://arxiv.org/abs/1507.08852v1)
+
+Five calcium-40 ions implement four work-register qubits and one recycled period-register qubit. Three sequential uses of the latter yield seven effective circuit qubits. Four cache subspaces on existing ions temporarily shelter information during control operations; they are not four additional physical ions. In-sequence detection, reset and classical feed-forward implement semiclassical QFT. The final journal abstract reports >99% confidence in correct factors; do not confuse that with single-shot success or physical gate fidelity. The preprint reports per-run informative-period outcomes near 50% for the tested bases. The architectural demonstration is not an RSA-scale computation. Methods-reviewed for physical/effective/cache counting, not a full critical review. [[concepts/shor-demonstrations]], [[concepts/shors-algorithm]], [[concepts/quantum-fourier-transform]], [[concepts/phase-estimation]].

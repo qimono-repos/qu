@@ -1,0 +1,49 @@
+[project]
+name = "torcxo"
+version = "0.1.0"
+description = "Machine learning with PyTorch on AMD Radeon Vega 8 iGPU (gfx90c)"
+authors = [
+    { name = "qimono", email = "albert@qimono.vip" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "numpy",
+]
+
+[project.optional-dependencies]
+ml = [
+    "torch",
+    "scikit-learn",
+    "matplotlib",
+    "pandas",
+]
+vision = [
+    "torchvision",
+    "torchaudio",
+]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# PyTorch index configuration — CPU-only by default.
+# For ROCm: pip install torch --index-url https://download.pytorch.org/whl/rocm6.2
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+torchaudio = { index = "pytorch-cpu" }
