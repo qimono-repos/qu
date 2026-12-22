@@ -7,7 +7,7 @@ raw: mit-raw/week1.md
 
 # Demonstrations of Shor's Algorithm: Quantum Factoring With Trapped Ions - Experimental Results
 
-Source page from week 1. [Raw week 1](/mit-raw/week1.md)
+Source page from week 1. [Raw week 1](../../mit-raw/week1.md)
 
 ## Learn
 

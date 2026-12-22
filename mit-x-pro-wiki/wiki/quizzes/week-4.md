@@ -18,7 +18,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 ### Q1: Adiabatic Quantum Computation I
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week5.md:148](/mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5.md:148](../../mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Regarding Adiabatic Quantum Computation, which of the following statements is **not valid**?
 
@@ -31,13 +31,13 @@ Regarding Adiabatic Quantum Computation, which of the following statements is **
 > Write $H(t)$ as the course does. Is it a list of fixed Hamiltonians, or one interpolation?
 
 > [!info]- Original eDX screenshot (shows saved selections)
-> ![](/mit-raw/week5/media/media/image41.png)
+> ![](../../mit-raw/week5/media/media/image41.png)
 
 
 ### Q1: Adiabatic Quantum Computation II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week5.md:953](/mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5.md:953](../../mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Imagine you are running an optimization algorithm on an Adiabatic Quantum Computer. Unfortunately, the coherence time of the system is limited and it is close to the time set by the minimum energy gap of the optimization problem. What should you **not** do in this situation?
 
@@ -50,7 +50,7 @@ Imagine you are running an optimization algorithm on an Adiabatic Quantum Comput
 > The runtime must satisfy $T \gg 1/\Delta_{min}^2$ and fit inside the coherence time. Which options shrink the required $T$, and which just break the condition?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image36.png)
+> ![](../../mit-raw/week5/media/media/image36.png)
 
 
 ### ⚠️ Adiabatic QC 3rd CYU — NOT CAPTURED
@@ -64,7 +64,7 @@ Imagine you are running an optimization algorithm on an Adiabatic Quantum Comput
 ### Q1: Quantum Approximate Optimization Algorithm
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that are NOT valid · **Attempts:** 3  
-> **Raw:** [week5-qaoa.md](/mit-raw/week5-qaoa.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/qaoa|QAOA]]
+> **Raw:** [week5-qaoa.md](../../mit-raw/week5-qaoa.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/qaoa|QAOA]]
 
 Which of the following statements about the Quantum Approximate Optimization Algorithm are **false**?
 
@@ -77,7 +77,7 @@ Which of the following statements about the Quantum Approximate Optimization Alg
 > Two checks against Farhi's video. (1) What state does the algorithm start in: which axis do the spins point along, and what superposition of bit strings is that? (2) What happened after the E3LIN2 result: who is ahead today on provable worst-case guarantees?
 
 > [!info]- Original eDX screenshot
-> ![](/wiki/quizzes/media/w4-qaoa.png)
+> ![](media/w4-qaoa.png)
 
 
 ## CYU · Quantum Annealing
@@ -86,7 +86,7 @@ Which of the following statements about the Quantum Approximate Optimization Alg
 ### Q1: Quantum Annealing I
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that are NOT valid · **Attempts:** 3  
-> **Raw:** [week5-quantum-annealing.md](/mit-raw/week5-quantum-annealing.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5-quantum-annealing.md](../../mit-raw/week5-quantum-annealing.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Regarding Quantum Annealing, which of the following statements are **not valid**?
 
@@ -99,13 +99,13 @@ Regarding Quantum Annealing, which of the following statements are **not valid**
 > This one is about *status*, not math. Two statements are lines lifted from the Quantum Annealing lecture (~4:40 and ~7:15). For the other two ask: do tunneling and relaxation push the energy **up** or **down**? And which of the two paradigms, AQC or annealing, has a universality proof (~9:20)?
 
 > [!info]- Original eDX screenshot
-> ![](/wiki/quizzes/media/w4-quantum-annealing-i.png)
+> ![](media/w4-quantum-annealing-i.png)
 
 
 ### Q1: Quantum Annealing II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week5-quantum-annealing-expert-view.md](/mit-raw/week5-quantum-annealing-expert-view.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5-quantum-annealing-expert-view.md](../../mit-raw/week5-quantum-annealing-expert-view.md) (question text from eDX screenshot, 2026-11-22) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 In quantum annealing, what is the most relevant consequence of the system temperature not being low enough?
 
@@ -118,7 +118,7 @@ In quantum annealing, what is the most relevant consequence of the system temper
 > Compare two energy scales: the minimum gap $\Delta$ between ground and first excited state, and the thermal energy $k_BT$. Which one does temperature actually change? Then ask which options describe a *heat* effect and which describe a *sweep-speed* or *gate-model* effect. Course text: Adiabatic QC concept page, the noise paragraph.
 
 > [!info]- Original eDX screenshot
-> ![](/wiki/quizzes/media/w4-quantum-annealing-ii.png)
+> ![](media/w4-quantum-annealing-ii.png)
 
 
 ## CYU · Grover
@@ -127,7 +127,7 @@ In quantum annealing, what is the most relevant consequence of the system temper
 ### Q1: Grover's Algorithm
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that are NOT valid · **Attempts:** 3  
-> **Raw:** [week5.md:1874](/mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
+> **Raw:** [week5.md:1874](../../mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
 
 Regarding Grover's algorithm, which of the following statements are **not valid**?
 
@@ -140,13 +140,13 @@ Regarding Grover's algorithm, which of the following statements are **not valid*
 > How many qubits index $2^n$ items? And write $G$ as a product of two reflections: about which two states?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image2.png)
+> ![](../../mit-raw/week5/media/media/image2.png)
 
 
 ### Q1: How Many Qubits? N=512
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week5.md:5049](/mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
+> **Raw:** [week5.md:5049](../../mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
 
 For a list of $N=512$ items, how many qubits would you need to implement Grover's algorithm?
 
@@ -159,7 +159,7 @@ For a list of $N=512$ items, how many qubits would you need to implement Grover'
 > Solve $2^n = 512$.
 
 > [!info]- Original eDX screenshot (shows saved selections)
-> ![](/mit-raw/week5/media/media/image1.png)
+> ![](../../mit-raw/week5/media/media/image1.png)
 
 
 ## CYU · Lab
@@ -168,7 +168,7 @@ For a list of $N=512$ items, how many qubits would you need to implement Grover'
 ### Q1: Exactly-1 3-SAT Problem I
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week5.md:3396](/mit-raw/week5.md) · **Concepts:** [[concepts/exactly-1-3-sat|Exactly-1 3-SAT]]
+> **Raw:** [week5.md:3396](../../mit-raw/week5.md) · **Concepts:** [[concepts/exactly-1-3-sat|Exactly-1 3-SAT]]
 
 The Exactly-1 3-SAT problem requires us to find an assignment such that $f=1$ (or, True), and there is exactly one literal that evaluates to True in every clause of $f$.
 
@@ -187,13 +187,13 @@ Recall that $x_1\lor x_2$ means $x_1$ OR $x_2$; $x_1\land x_2$ means $x_1$ AND $
 > A *literal* includes its negation sign. Evaluate each literal of clause 3 at $(x_1,x_2,x_3)=(0,1,0)$ one by one: $\neg x_1 = ?,\ x_2 = ?,\ x_3 = ?$
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image9.png)
+> ![](../../mit-raw/week5/media/media/image9.png)
 
 
 ### Q1: Syntax Error
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week5.md:4904](/mit-raw/week5.md) · **Concepts:** [[concepts/openqasm|OpenQASM]]
+> **Raw:** [week5.md:4904](../../mit-raw/week5.md) · **Concepts:** [[concepts/openqasm|OpenQASM]]
 
 Identify in which line there is an error:
 
@@ -211,7 +211,7 @@ Identify in which line there is an error:
 - [ ] **E.** There is no syntax error in the code
 
 > [!info]- Original eDX screenshot (shows saved selections)
-> ![](/mit-raw/week5/media/media/image27.png)
+> ![](../../mit-raw/week5/media/media/image27.png)
 
 
 ## Quiz
@@ -220,7 +220,7 @@ Identify in which line there is an error:
 ### Q1: Adiabatic Evolution
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week5.md:5076](/mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5.md:5076](../../mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Adiabatic evolution is difficult to implement in a realistic quantum computer because ______.
 
@@ -233,13 +233,13 @@ Adiabatic evolution is difficult to implement in a realistic quantum computer be
 > Start from the adiabatic condition $T \gg 1/\Delta_{min}^2$. Is that runtime finite? Which options describe real obstacles to meeting it?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image33.png)
+> ![](../../mit-raw/week5/media/media/image33.png)
 
 
 ### Q2: Quantum Annealing III
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week5.md:5095](/mit-raw/week5.md) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5.md:5095](../../mit-raw/week5.md) · **Concepts:** [[concepts/quantum-annealing|Quantum annealing]] · [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Regarding Quantum Annealing, which of the following statements are **valid**?
 
@@ -252,13 +252,13 @@ Regarding Quantum Annealing, which of the following statements are **valid**?
 > Use $T \sim 1/\Delta_{min}^2$: if the minimum gap grows, does the required time grow or shrink?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image32.png)
+> ![](../../mit-raw/week5/media/media/image32.png)
 
 
 ### Q3: Adiabatic Quantum Computing: Ising Model
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week5.md:5119](/mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
+> **Raw:** [week5.md:5119](../../mit-raw/week5.md) · **Concepts:** [[concepts/adiabatic-quantum-computing|Adiabatic quantum computing]]
 
 Consider a system comprising a long chain of $N$ spins in the presence of a strong magnetic field in the $x$ direction. The spins are thereby all initialized in the ground state, pointing in the $x$ direction, according to the Hamiltonian
 
@@ -290,13 +290,13 @@ What is the arrangement of spins in an $N$-spin chain if the system evolves to t
 > Compute the total energy $\sum_{\text{bonds}} J\langle Z_j\rangle\langle Z_{j+1}\rangle$ for each configuration on a chain of $N$ spins ($N-1$ bonds), with $J>0$. Which is lowest?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image6.png)
+> ![](../../mit-raw/week5/media/media/image6.png)
 
 
 ### Q4: Grover Operator
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week5.md:5159](/mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
+> **Raw:** [week5.md:5159](../../mit-raw/week5.md) · **Concepts:** [[concepts/grovers-algorithm|Grover's algorithm]]
 
 The $n$-qubit Grover operator may be defined as $G=(2|\psi\rangle\langle\psi|-I)O$. Which of the following statements are **valid**?
 
@@ -309,13 +309,13 @@ The $n$-qubit Grover operator may be defined as $G=(2|\psi\rangle\langle\psi|-I)
 > Expand $G$ in the 2D plane spanned by $|\alpha\rangle$ (non-solutions) and $|\beta\rangle$ (solutions). Two reflections compose to what?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image42.png)
+> ![](../../mit-raw/week5/media/media/image42.png)
 
 
 ### Q5: Exactly-1 3-SAT Problem II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week5.md:5180](/mit-raw/week5.md) · **Concepts:** [[concepts/exactly-1-3-sat|Exactly-1 3-SAT]]
+> **Raw:** [week5.md:5180](../../mit-raw/week5.md) · **Concepts:** [[concepts/exactly-1-3-sat|Exactly-1 3-SAT]]
 
 Which of the following statements are **valid**?
 
@@ -328,5 +328,5 @@ Which of the following statements are **valid**?
 > Check each statement against the formal definitions: CNF, literal, and *satisfiable* ($\exists x: f(x)=1$). See the external SAT source.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week5/media/media/image35.png)
+> ![](../../mit-raw/week5/media/media/image35.png)
 

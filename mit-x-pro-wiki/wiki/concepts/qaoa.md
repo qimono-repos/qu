@@ -10,7 +10,7 @@ The Quantum Approximate Optimization Algorithm is a *gate-model* approximate opt
 
 ## The problem it targets
 
-Combinatorial optimization: bit strings $z$ and clauses on subsets of bits. The cost $C(z)$ is the number of clauses $z$ satisfies. Maximizing it exactly is NP-hard, so QAOA looks for a *good* string, not necessarily the best ([raw transcript](/mit-raw/week5-qaoa.md), ~0:00–2:07). ^problem
+Combinatorial optimization: bit strings $z$ and clauses on subsets of bits. The cost $C(z)$ is the number of clauses $z$ satisfies. Maximizing it exactly is NP-hard, so QAOA looks for a *good* string, not necessarily the best ([raw transcript](../../mit-raw/week5-qaoa.md), ~0:00–2:07). ^problem
 
 ## The circuit
 
@@ -40,7 +40,7 @@ $$
 |\gamma, \beta\rangle = e^{-i\beta_p B} e^{-i\gamma_p C} \cdots e^{-i\beta_1 B} e^{-i\gamma_1 C}\, |s\rangle .
 $$
 
-More layers "can only improve" performance, since a deeper circuit can reproduce a shallower one, but it has proved too hard to analyze beyond the shallowest depth ([raw transcript](/mit-raw/week5-qaoa.md), ~5:51–6:41 and ~9:14–10:07). ^depth
+More layers "can only improve" performance, since a deeper circuit can reproduce a shallower one, but it has proved too hard to analyze beyond the shallowest depth ([raw transcript](../../mit-raw/week5-qaoa.md), ~5:51–6:41 and ~9:14–10:07). ^depth
 
 ## How it compares
 
@@ -56,9 +56,9 @@ More layers "can only improve" performance, since a deeper circuit can reproduce
 
 - **2014, restricted MAX-CUT:** a guaranteed approximation ratio better than random guessing on every instance, of any size, but not better than the best classical algorithm.
 - **E3LIN2** (Max-E3LIN2: satisfy as many 3-variable linear equations mod 2 as possible): the shallow circuit beat the best known classical algorithm, until ten classical computer scientists, prompted by Scott Aaronson's blog post, found a classical algorithm that beat it.
-- **Now:** on provable worst-case guarantees, the classical algorithm is ahead. Farhi is optimistic that running QAOA on near-term devices may reveal parameters that do as well as classical methods, or better ([raw transcript](/mit-raw/week5-qaoa.md), ~6:41–10:58). ^track-record
+- **Now:** on provable worst-case guarantees, the classical algorithm is ahead. Farhi is optimistic that running QAOA on near-term devices may reveal parameters that do as well as classical methods, or better ([raw transcript](../../mit-raw/week5-qaoa.md), ~6:41–10:58). ^track-record
 
 ## Sources
 
 - [Quantum Approximate Optimization Algorithm](../sources/week-5-02a-qaoa-farhi.md)
-- Raw: [QAOA transcript](/mit-raw/week5-qaoa.md) · [week 5](/mit-raw/week5.md) (intro, line 32)
+- Raw: [QAOA transcript](../../mit-raw/week5-qaoa.md) · [week 5](../../mit-raw/week5.md) (intro, line 32)

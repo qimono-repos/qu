@@ -7,7 +7,7 @@ raw: mit-raw/week5.md
 
 # Quantum optimization Qiz
 
-Source page from week 5. [Raw week 5](/mit-raw/week5.md)
+Source page from week 5. [Raw week 5](../../mit-raw/week5.md)
 
 ## Learn
 

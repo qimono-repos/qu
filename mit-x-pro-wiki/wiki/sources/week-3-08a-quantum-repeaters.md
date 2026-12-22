@@ -8,7 +8,7 @@ raw_line: 11062
 
 # Quantum Repeaters
 
-Source page from raw week 3, line 11062. Official Week 2 · "Quantum Makes New Cryptography - Quantum Repeaters (30 min) (2 Questions)". [Raw week 3](/mit-raw/week3.md)
+Source page from raw week 3, line 11062. Official Week 2 · "Quantum Makes New Cryptography - Quantum Repeaters (30 min) (2 Questions)". [Raw week 3](../../mit-raw/week3.md)
 
 This page had a blank or level-2 `Page Title` in the capture, so the first build skipped it. Added by the 2026-11-21 lint pass.
 

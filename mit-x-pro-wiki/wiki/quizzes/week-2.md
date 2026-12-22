@@ -18,7 +18,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 ### Q1: Post-Quantum Cryptography
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week3.md:447](/mit-raw/week3.md) · **Concepts:** [[concepts/post-quantum-cryptography|Post-quantum cryptography]]
+> **Raw:** [week3.md:447](../../mit-raw/week3.md) · **Concepts:** [[concepts/post-quantum-cryptography|Post-quantum cryptography]]
 
 Although there is currently no quantum computer available that is able to decrypt our encrypted communications, what is the primary reason one should care about developing post-quantum cryptography schemes today?
 
@@ -28,7 +28,7 @@ Although there is currently no quantum computer available that is able to decryp
 - [ ] **D.** Because, in the future, most computers will be quantum computers and all cryptography will be quantum.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image29.png)
+> ![](../../mit-raw/week3/media/media/image29.png)
 
 
 ## CYU · Single-Photon Schemes
@@ -37,7 +37,7 @@ Although there is currently no quantum computer available that is able to decryp
 ### Q1: Beam Splitters
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week3.md:1590](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]]
+> **Raw:** [week3.md:1590](../../mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]]
 
 When a single photon enters an ideal, lossless 50:50 spatial beam splitter at port 1 - shown in Figure 1 - it is partially transmitted to port 3 and partially reflected to port 4. Therefore, a single photon leaves the beamsplitter in a superposition state of being in both the tranmission and reflection arms. A detection event then randomly collapses the photon into one of those arms, with a 50% chance of detecting the photon in the transmission arm, and a 50% chance of detecting it in the reflection arm. On the other hand, if the beam splitter is a polarizing beam splitter - illustrated in Figure 2 - then the horizontal component of the photon is transmitted and detected at port 3, whereas the vertical component gets reflected and detected at port 4.
 
@@ -53,14 +53,14 @@ Which of the following phrases is valid?
 - [ ] **D.** In Figure 1, detectors in ports 3 and 4 can detect a photon, and in Figure 2, only the detector in port 4 can detect a photon.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image58.png)
-> ![](/mit-raw/week3/media/media/image37.png)
+> ![](../../mit-raw/week3/media/media/image58.png)
+> ![](../../mit-raw/week3/media/media/image37.png)
 
 
 ### Q1: The BB84 Protocol I
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week3.md:3539](/mit-raw/week3.md) · **Concepts:** [[concepts/bb84|BB84]]
+> **Raw:** [week3.md:3539](../../mit-raw/week3.md) · **Concepts:** [[concepts/bb84|BB84]]
 
 The figure below shows an example of the BB84 protocol. The horizontal and vertical arrows refer to the horizontal and vertical photon polarization, $|H\rangle$ and $|V\rangle$, respectively. The arrows in 45° counter-clockwise and 45° clockwise with respect to the horizontal arrow refer to the right-diagonal and left-diagonal photon polarization, $|+45\rangle$ and $|-45\rangle$, respectively.
 
@@ -89,8 +89,8 @@ Which is the key to be used by Alice and Bob?
 > Mark each column *match / no match* by basis only (rectilinear H/V vs diagonal ±45). Keep matches, then map H, +45 → 0 and V, −45 → 1.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image24.png)
-> ![](/mit-raw/week3/media/media/image30.png)
+> ![](../../mit-raw/week3/media/media/image24.png)
+> ![](../../mit-raw/week3/media/media/image30.png)
 
 
 ## CYU · Entangled-Photon Schemes
@@ -99,7 +99,7 @@ Which is the key to be used by Alice and Bob?
 ### Q1: Spontaneous Parametric Down-Conversion
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week3.md:5132](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]] · [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
+> **Raw:** [week3.md:5132](../../mit-raw/week3.md) · **Concepts:** [[concepts/photon-sources-and-detectors|Photon sources, beam splitters and detectors]] · [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 According to the figure below, which phrase is **not valid**?
 
@@ -112,14 +112,14 @@ According to the figure below, which phrase is **not valid**?
 > Write energy and momentum conservation for pump → signal + idler. Then ask: does measuring one photon *destroy* the other, or only collapse the joint state?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image53.png)
-> ![](/mit-raw/week3/media/media/image63.png)
+> ![](../../mit-raw/week3/media/media/image53.png)
+> ![](../../mit-raw/week3/media/media/image63.png)
 
 
 ### Q1: The Ekert91 Protocol
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week3.md:6549](/mit-raw/week3.md) · **Concepts:** [[concepts/ekert91|Ekert 91 and BBM92]] · [[concepts/bell-inequality|Bell inequality]]
+> **Raw:** [week3.md:6549](../../mit-raw/week3.md) · **Concepts:** [[concepts/ekert91|Ekert 91 and BBM92]] · [[concepts/bell-inequality|Bell inequality]]
 
 In the Ekert91 quantum key distribution protocol, an entangled photon source emits photon pairs in one of the four maximally entangled polarization states such as $(|HH\rangle + |VV\rangle)/\sqrt{2}$, where $|H\rangle$ and $|V\rangle$ refer to the horizontal and vertical polarization directions. Alice and Bob receive one photon each and measure their polarization in a measurement basis that each chooses at random from a predetermined set. They then coordinate on a public channel to determine which of their measurements had been made using the same basis; they use these results to communicate securely. In cases where they did not choose the same basis, the photon measurements are used to detect the presence/absence of an eavesdropper.
 
@@ -131,7 +131,7 @@ Regarding the Ekert91 protocol, which of the following is **not true**?
 - [ ] **D.** Ekert91 requires an entangled photon source, but it does not require a Bell state measurement.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image49.png)
+> ![](../../mit-raw/week3/media/media/image49.png)
 
 
 ## CYU · Random Number Generators
@@ -140,7 +140,7 @@ Regarding the Ekert91 protocol, which of the following is **not true**?
 ### Q1: Bell's Inequality
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week3.md:8482](/mit-raw/week3.md) · **Concepts:** [[concepts/bell-inequality|Bell inequality]]
+> **Raw:** [week3.md:8482](../../mit-raw/week3.md) · **Concepts:** [[concepts/bell-inequality|Bell inequality]]
 
 In the context of Bell's Inequality, which of the following statements is **not true**?
 
@@ -150,7 +150,7 @@ In the context of Bell's Inequality, which of the following statements is **not 
 - [ ] **D.** The free-choice loophole states that the basis election has to be independent of any classical variable. Alice and Bob have to select their basis freely.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image44.png)
+> ![](../../mit-raw/week3/media/media/image44.png)
 
 
 ## CYU · Quantum Repeaters
@@ -159,7 +159,7 @@ In the context of Bell's Inequality, which of the following statements is **not 
 ### Q1: Quantum Entanglement I
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (2nd try) · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week3.md:10131](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
+> **Raw:** [week3.md:10131](../../mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 Alice and Bob share polarization-entangled photons prepared in the Bell state,
 
@@ -180,14 +180,14 @@ Alice takes her photon ($A$) to the Moon and Bob takes his photon ($B$) to Mars.
 > Collapse first (what is Bob's photon after Alice's click?), then compute $|\langle +45|\psi_B\rangle|^2$. Be clear about *which* polarization the detector reads.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image54.png)
-> ![](/mit-raw/week3/media/media/image8.png)
+> ![](../../mit-raw/week3/media/media/image54.png)
+> ![](../../mit-raw/week3/media/media/image8.png)
 
 
 ### Q1: Quantum Repeaters
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week3.md:11119](/mit-raw/week3.md) · **Concepts:** [[concepts/quantum-repeaters|Quantum repeaters]]
+> **Raw:** [week3.md:11119](../../mit-raw/week3.md) · **Concepts:** [[concepts/quantum-repeaters|Quantum repeaters]]
 
 Which of the following phrases are **true**?
 
@@ -200,7 +200,7 @@ Which of the following phrases are **true**?
 > Fiber loss is quoted in dB/km. Is a dB figure linear or exponential in distance, and what about the transmitted *power* $10^{-\alpha L/10}$?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image52.png)
+> ![](../../mit-raw/week3/media/media/image52.png)
 
 
 ## Quiz
@@ -209,7 +209,7 @@ Which of the following phrases are **true**?
 ### Q1: BB84 Protocol II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week3.md:11146](/mit-raw/week3.md) · **Concepts:** [[concepts/bb84|BB84]]
+> **Raw:** [week3.md:11146](../../mit-raw/week3.md) · **Concepts:** [[concepts/bb84|BB84]]
 
 The figure below shows an example of the BB84 protocol. The horizontal and vertical arrows refer to the horizontal and vertical photon polarization, $|H\rangle$ and $|V\rangle$, respectively. The arrows in +45 and -45 degrees with respect to the horizontal arrow refer to the right-diagonal and left-diagonal photon polarization, $|R\rangle$ and $|L\rangle$, respectively.
 
@@ -238,13 +238,13 @@ Which is the key to be used by Alice and Bob?
 > Mark each column *match / no match* by basis only (rectilinear H/V vs diagonal ±45). Keep matches, then map H, +45 → 0 and V, −45 → 1.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image26.png)
+> ![](../../mit-raw/week3/media/media/image26.png)
 
 
 ### Q2: Quantum Entanglement II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week3.md:11179](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
+> **Raw:** [week3.md:11179](../../mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 Alice and Bob shared polarization entangled photons prepared in the Bell state,
 
@@ -263,13 +263,13 @@ Alice takes her photon ($A$) to Jupiter and Bob takes his photon ($B$) to Pluto.
 > Same steps as Entanglement I with $V$ instead of $H$: $|\langle +45|V\rangle|^2 = ?$
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image40.png)
+> ![](../../mit-raw/week3/media/media/image40.png)
 
 
 ### Q3: Quantum Teleportation
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 1  
-> **Raw:** [week3.md:11206](/mit-raw/week3.md) · **Concepts:** [[concepts/quantum-teleportation|Quantum teleportation]]
+> **Raw:** [week3.md:11206](../../mit-raw/week3.md) · **Concepts:** [[concepts/quantum-teleportation|Quantum teleportation]]
 
 The figure below shows a high-level diagram of the protocol of teleportation. While photons A and C belong to Alice, photon B belongs to Bob.
 
@@ -288,13 +288,13 @@ Which of the following phrases is **not valid**?
 - [ ] **D.** Bob performs a decoding mechanism on his photon to extract the teleported information sent by Alice.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image31.png)
+> ![](../../mit-raw/week3/media/media/image31.png)
 
 
 ### Q4: Half-Wave Plate
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week3.md:11241](/mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
+> **Raw:** [week3.md:11241](../../mit-raw/week3.md) · **Concepts:** [[concepts/photon-polarization-qubits|Photon polarization as a qubit]]
 
 The quantum state of photon polarization is analogous to the quantum state of a qubit. The figure below illustrates this analogy by showing the Bloch sphere for a qubit (left) and the polarization of a photon (right). You can draw the following correspondence between states:
 
@@ -329,6 +329,6 @@ For a half-wave plate with angle $\theta$ with respect to the horizontal, which 
 > Write the plate as a $2\times2$ matrix with columns = images of $|H\rangle, |V\rangle$, then plug in $\theta = 0$ and $45°$ and compare with $X = \left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$, $Z = \left(\begin{smallmatrix}1&0\\0&-1\end{smallmatrix}\right)$.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week3/media/media/image39.png)
-> ![](/mit-raw/week3/media/media/image18.png)
+> ![](../../mit-raw/week3/media/media/image39.png)
+> ![](../../mit-raw/week3/media/media/image18.png)
 

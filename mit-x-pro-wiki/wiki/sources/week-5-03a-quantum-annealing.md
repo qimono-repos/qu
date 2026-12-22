@@ -7,11 +7,11 @@ raw: mit-raw/week5-quantum-annealing.md
 
 # Quantum Annealing
 
-Source page from week 5 (official Week 4), lecture video by Gabriel Samach. [Raw transcript](/mit-raw/week5-quantum-annealing.md)
+Source page from week 5 (official Week 4), lecture video by Gabriel Samach. [Raw transcript](../../mit-raw/week5-quantum-annealing.md)
 
 This page was missing from the original capture of `week5.md`. Captured: the SRT transcript and a screenshot of the Learn text, "Introduction to Quantum Annealing (QA)" (both added 2026-11-22). Still missing: video frames and the page's practice question.
 
-## Learn (summary in my words; [screenshot](/mit-raw/week5/media/annealing/learn-introduction-to-quantum-annealing.png))
+## Learn (summary in my words; [screenshot](../../mit-raw/week5/media/annealing/learn-introduction-to-quantum-annealing.png))
 
 - QA solves classical optimization problems. It is an adiabatic quantum computer allowed to leave its ground state, then tunneling and relaxation bring it back to the ground state or a lower one, which encodes an (approximate) answer.
 - **The name** comes from annealing in metallurgy: heating lets the metal rearrange, and cooling locks in the new, better configuration.

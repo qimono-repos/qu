@@ -69,7 +69,7 @@ during this week, is an example of one such algorithm.
 
 ## **Images**
 
-![](/mit-raw/week4/media/media/image38.png)
+![](week4/media/media/image38.png)
 
 # Q1: Ultra-Cold Atoms
 
@@ -390,7 +390,7 @@ A second idea and issue is how does one
 
 <!-- frame 2:13 · slide · week4/media/media/image43.png -->
 
-![](/mit-raw/week4/media/media/image43.png)
+![](week4/media/media/image43.png)
 
 $$\text{goal: } H_{\mathrm{sys}} \quad \text{given: } \{H_{k}^{\mathrm{QC}}\}$$
 $$\{H_{k}^{\mathrm{QC}}\} \xrightarrow{\text{generate}} H_{\mathrm{sys}}$$
@@ -798,7 +798,7 @@ This is an issue of precision.
 
 <!-- frame 5:44 · slide · week4/media/media/image60.png -->
 
-![](/mit-raw/week4/media/media/image60.png)
+![](week4/media/media/image60.png)
 
 $$|\psi\rangle=e^{-iHt}|\psi\rangle\xrightarrow{\mathrm{measure}}\mathrm{collapses!}$$
 $$\langle\psi|\hat{O}|\psi\rangle$$
@@ -1004,7 +1004,7 @@ You know you\'re entering chemistry when all you see
 
 <!-- frame 7:19 · slide · week4/media/media/image23.png -->
 
-![](/mit-raw/week4/media/media/image23.png)
+![](week4/media/media/image23.png)
 
 # Ideas and Issues
 
@@ -1051,7 +1051,7 @@ Section: hamiltonian simulation
 # **Learn**
 ## **Images**
 
-![](/mit-raw/week4/media/media/image25.png)
+![](week4/media/media/image25.png)
 
 $$\hat{H} = \frac{\hat{p}^2}{2m} + \hat{V}$$
 $$\hat{H}\psi(\vec{x}, t) = i\hbar \frac{d}{dt}\psi(\vec{x}, t),$$
@@ -1073,7 +1073,7 @@ $$\psi(\vec{x}, t) = e^{-i\hat{H}t/\hbar}\psi(\vec{x}, 0),$$
 
 which one can use to find the time-evolution of the quantum state given its initial condition. However, because the size of the Hamiltonian increases exponentially with the size of the system -- for example, for \(n\) qubits, the size of the matrix representing the Hamiltonian operator is \(2^n \times 2^n\) -- solving the differential equation becomes intractable on a classical computer for large \(n\). Thus, another approach is warranted and, throughout the this week, we will introduce several techniques that have been developed for quantum computers to simulate the static and dynamical properties of Hamiltonian systems.
 
-![](/mit-raw/week4/media/media/image19.png)
+![](week4/media/media/image19.png)
 
 $$|\psi_t\rangle = \exp\left(-i H t / \hbar\right) |\psi_0\rangle.$$
 
@@ -1319,7 +1319,7 @@ diagram, like the one shown here.
 
 <!-- frame 1:29 · diagram · week4/media/media/image9.png -->
 
-![](/mit-raw/week4/media/media/image9.png)
+![](week4/media/media/image9.png)
 
 $$
 F_N,\quad F_f,\quad F_g,\quad F_{\mathrm{pull}}
@@ -1477,7 +1477,7 @@ we get an equation x of t, which tells us
 
 <!-- frame 2:26 · slide · week4/media/media/image17.png -->
 
-![](/mit-raw/week4/media/media/image17.png)
+![](week4/media/media/image17.png)
 
 $$\sum F = ma$$
 $$\sum F(x) = m \frac{d^2 x}{dt^2}$$
@@ -2596,7 +2596,7 @@ The generalization to three dimensions follows the same mathematical procedure w
 
 $$\psi(x,y,z)=\sqrt{8/(a_{x}a_{y}a_{z})}\,\sin(n_{x}\pi x/a_{x})\,\sin(n_{y}\pi y/a_{y})\,\sin(n_{z}\pi z/a_{z}).$$
 
-![](/mit-raw/week4/media/media/image57.png)
+![](week4/media/media/image57.png)
 
 $$V(x)$$
 
@@ -2745,7 +2745,7 @@ that are canonical in a molecule as well.
 
 <!-- frame 1:02 · diagram · week4/media/media/image32.png -->
 
-![](/mit-raw/week4/media/media/image32.png)
+![](week4/media/media/image32.png)
 
 $$\mathrm{H}=\frac{p^{2}}{2m}+\mathrm{V}(x)$$
 
@@ -3151,7 +3151,7 @@ $$\hat{U}(t)=e^{-i\hat{H}t/\hbar}=\lim_{\tau\to\infty}\left(\prod_n e^{-i\hat{H}
 
 Essentially, the Lie product formula divides the system time evolution in small time-steps $t/\tau$, each of which implements one factor in the product form of the full Hamiltonian, and then repeats it $\tau$ times. In practice, if the time steps are small enough, this approach – often called "Trotterization" in the context of Hamiltonians and quantum simulation – is a good approximation to the original time evolution. And, in the limit $\tau\to\infty$, corresponding to infinitesimal time slices repeated an infinite number of times, this relation is exact.
 
-![](/mit-raw/week4/media/media/image56.png)
+![](week4/media/media/image56.png)
 
 $$H=H_1+H_2$$
 $$|\psi(t)\rangle=\exp(-iHt)|\psi_0\rangle$$
@@ -3179,7 +3179,7 @@ Which of the following phrases is **not valid**?
 
 (Answer choices are not in this screenshot.)
 
-![](/mit-raw/week4/media/media/image6.png)
+![](week4/media/media/image6.png)
 
 $$
 \exp\big(-i(H_1+H_2)t\big)=\lim_{n\to\infty}\left(\exp\left(-iH_1\frac{t}{n}\right)\exp\left(-iH_2\frac{t}{n}\right)\right)^{n}
@@ -3423,7 +3423,7 @@ into a block in the circuit diagram.
 
 <!-- frame 1:15 · slide · week4/media/media/image48.png -->
 
-![](/mit-raw/week4/media/media/image48.png)
+![](week4/media/media/image48.png)
 
 $$\frac{d|\psi\rangle}{dt}=-i\hat{H}|\psi\rangle$$
 $$|\psi(t)\rangle=e^{-i\hat{H}t}|\psi_{0}\rangle$$
@@ -3497,7 +3497,7 @@ H0 and H1 are much easier.
 
 <!-- frame 1:40 · slide · week4/media/media/image34.png -->
 
-![](/mit-raw/week4/media/media/image34.png)
+![](week4/media/media/image34.png)
 
 $$H=H_{0}+H_{1}$$
 $$|\psi_{0}\rangle \xrightarrow{e^{-i\hat{H}t}} |\psi(t)\rangle$$
@@ -4003,7 +4003,7 @@ Chemistry]{.underline}](https://edu.rsc.org/feature/who-really-discovered-the-ha
 
 ## **Images**
 
-![](/mit-raw/week4/media/media/image7.png)
+![](week4/media/media/image7.png)
 
 $$
 H=T_{\mathrm{nuc}}+T_{\mathrm{elec}}
@@ -4252,7 +4252,7 @@ supply a great deal of energy before you
 
 <!-- frame 2:06 · diagram · week4/media/media/image54.png -->
 
-![](/mit-raw/week4/media/media/image54.png)
+![](week4/media/media/image54.png)
 
 $$\mathrm{N_2}+3\mathrm{H_2}\rightarrow 2\mathrm{NH_3}$$
 
@@ -4721,7 +4721,7 @@ and it has on the order of a 100 kilodaltons of atoms
 
 <!-- frame 6:46 · slide · week4/media/media/image15.png -->
 
-![](/mit-raw/week4/media/media/image15.png)
+![](week4/media/media/image15.png)
 
 $$\mathrm{N_2 + 3H_2 \longrightarrow 2NH_3}$$
 $$8\mathrm{H}^+ + 8e^- \quad 16\,\mathrm{ATP}$$
@@ -4991,7 +4991,7 @@ simply, just the ground state of the system.
 
 ## **Images**
 
-![](/mit-raw/week4/media/media/image53.png)
+![](week4/media/media/image53.png)
 
 $$\hat{U}|u\rangle=e^{2\pi i\phi}|u\rangle$$
 $$\hat{U}^{2^{j}},\quad j=0,\ldots,n-1$$
@@ -5002,7 +5002,7 @@ The protocol of quantum phase estimation requires a register with $n$ qubits ini
 
 The first step of the protocol creates a superposition state composed of the $n$ qubits of the first register. The second step involves controlled $\hat{U}^{2^{j}}$ operation on state $|u\rangle$. The non-negative integer $j$ in $\hat{U}^{2^{j}}$ depends on the individual controlling qubit, $j=0,\cdots,n-1$.
 
-![](/mit-raw/week4/media/media/image5.png)
+![](week4/media/media/image5.png)
 
 $$
 U^{2^{0}},\ U^{2^{1}},\ U^{2^{2}},\ \ldots,\ U^{2^{n-1}}
@@ -5055,7 +5055,7 @@ The last term \(l=2^{n}-1\) contains all digits of \(\phi\) up to the \(n^{th}\)
 
 The phase estimation protocol enables the estimation of the eigenvalue's phase \(\phi\) of a quantum system with an operator \(\hat{U}\) and eigenvector \(|u\rangle\). The output of the measurement of \(n\) qubits estimates the phase \(\phi\) up to a precision \(\propto n\).
 
-![](/mit-raw/week4/media/media/image39.png)
+![](week4/media/media/image39.png)
 
 $$U|\psi\rangle=\exp(i 2\pi\theta)|\psi\rangle$$
 
@@ -5187,7 +5187,7 @@ to the ground state, and an energy,
 
 <!-- frame 1:02 · diagram · week4/media/media/image37.png -->
 
-![](/mit-raw/week4/media/media/image37.png)
+![](week4/media/media/image37.png)
 
 $$H \xrightarrow{\text{Model}} H'$$
 $$|\psi g\rangle,\; E_{g}$$
@@ -5569,7 +5569,7 @@ Well, first it\'s good because you
 
 <!-- frame 4:34 · diagram · week4/media/media/image33.png -->
 
-![](/mit-raw/week4/media/media/image33.png)
+![](week4/media/media/image33.png)
 
 $$|\psi\rangle \approx |\psi g\rangle+\epsilon|\psi_{\mathrm{other}}\rangle$$
 $$H^{\otimes n},\quad H^{K},\quad \mathrm{QFT}^{-1}$$
@@ -5777,7 +5777,7 @@ As explained in the video, the VQE protocol is initiated with a trial wave funct
 
 Early demonstrations of VQEs using superconducting qubits simulated the ground-state energies for a hydrogen molecule H$_2$, lithium hydride LiH and beryllium hydride BeH$_2$ molecule. A demonstration using trapped ion qubits also used VQE to simulate a hydrogen molecule H$_2$ and lithium hydride LiH. And, photonic qubits have been used to find the ground-state energy of a He-H$^+$ molecule.
 
-![](/mit-raw/week4/media/media/image55.png)
+![](week4/media/media/image55.png)
 
 # Q1: Variational Quantum Eigensolver
 
@@ -6105,7 +6105,7 @@ And go back to the beginning, and this is
 
 <!-- frame 3:00 · slide · week4/media/media/image28.png -->
 
-![](/mit-raw/week4/media/media/image28.png)
+![](week4/media/media/image28.png)
 
 $$|\psi(\vec{\theta})\rangle$$
 $$\langle H \rangle(\vec{\theta})$$
@@ -6453,7 +6453,7 @@ So you can say this is actually equal
 
 <!-- frame 5:57 · slide · week4/media/media/image14.png -->
 
-![](/mit-raw/week4/media/media/image14.png)
+![](week4/media/media/image14.png)
 
 $$\langle H \rangle = \langle H_1 \rangle + \langle H_2 \rangle + \cdots \langle H_k \rangle$$
 
@@ -6713,7 +6713,7 @@ The point of minimum energy, though,
 
 <!-- frame 0:20 · diagram · week4/media/media/image21.png -->
 
-![](/mit-raw/week4/media/media/image21.png)
+![](week4/media/media/image21.png)
 
 # Diatomic potential-energy curve
 
@@ -7081,7 +7081,7 @@ onto a reduced number of 6 qubits
 
 <!-- frame 2:39 · diagram · week4/media/media/image18.png -->
 
-![](/mit-raw/week4/media/media/image18.png)
+![](week4/media/media/image18.png)
 
 # Qubit bars, orbitals, and a colored pulse/circuit diagram
 
@@ -7154,7 +7154,7 @@ Making efficient use of coherence time and qubit
 
 <!-- frame 3:00 · diagram · week4/media/media/image24.png -->
 
-![](/mit-raw/week4/media/media/image24.png)
+![](week4/media/media/image24.png)
 
 # Hardware-efficient ansatz circuits (6 qubits)
 
@@ -7199,7 +7199,7 @@ Here is one such example.
 
 <!-- frame 3:13 · diagram · week4/media/media/image30.png -->
 
-![](/mit-raw/week4/media/media/image30.png)
+![](week4/media/media/image30.png)
 
 # VQE energy vs iteration, with parameter insets
 
@@ -7360,7 +7360,7 @@ some of the important sources of error.
 
 <!-- frame 4:10 · diagram · week4/media/media/image16.png -->
 
-![](/mit-raw/week4/media/media/image16.png)
+![](week4/media/media/image16.png)
 
 # Molecular energy curves (H₂, LiH, BeH₂)
 
@@ -7449,7 +7449,7 @@ If there is an easy way to amplify
 
 <!-- frame 4:29 · diagram · week4/media/media/image10.png -->
 
-![](/mit-raw/week4/media/media/image10.png)
+![](week4/media/media/image10.png)
 
 $$
 E(c_2,\lambda),\quad E(c_1,\lambda),\quad E^{*}
@@ -7572,7 +7572,7 @@ involves rescaling the dynamics of the state preparation.
 
 <!-- frame 5:14 · diagram · week4/media/media/image45.png -->
 
-![](/mit-raw/week4/media/media/image45.png)
+![](week4/media/media/image45.png)
 
 # Two 4-qubit circuits
 
@@ -7647,7 +7647,7 @@ enables the benefit of longer computations
 
 <!-- frame 5:38 · diagram · week4/media/media/image36.png -->
 
-![](/mit-raw/week4/media/media/image36.png)
+![](week4/media/media/image36.png)
 
 # Energy vs interatomic distance
 
@@ -7772,7 +7772,7 @@ Section: QIZ
 
 # Practice: 4 questions
 
-![](/mit-raw/week4/media/media/image58.png)
+![](week4/media/media/image58.png)
 
 # Q1: Quantum-Inspired Approximations
 
@@ -7791,7 +7791,7 @@ Save
 
 Submit. You have used 0 of 1 attempt.
 
-![](/mit-raw/week4/media/media/image49.png)
+![](week4/media/media/image49.png)
 
 $$\exp(-iHt)|\psi_{0}\rangle$$
 
@@ -7810,7 +7810,7 @@ Select all that apply
 
 Save. Submit. You have used 0 of 1 attempt.
 
-![](/mit-raw/week4/media/media/image51.png)
+![](week4/media/media/image51.png)
 
 $$U_1U_2\neq U_2U_1$$
 
@@ -7826,7 +7826,7 @@ The figure above shows the original orientation of a 3D object, a cow. Using the
 
 (The question stem is cut off at the bottom of the screenshot.)
 
-![](/mit-raw/week4/media/media/image31.png)
+![](week4/media/media/image31.png)
 
 # Rotations of a 3D cow (non-commuting axes)
 
@@ -7846,7 +7846,7 @@ Two unchecked options. Each shows the same yellow-orange 3D cow in a labeled \(x
 
 (The two results do not match.)
 
-![](/mit-raw/week4/media/media/image59.png)
+![](week4/media/media/image59.png)
 
 Quiz alternatives (checkboxes), each with a pair of orange 3D cow plots in axis boxes labeled $x$, $y$, $z$.
 
@@ -7857,7 +7857,7 @@ Quiz alternatives (checkboxes), each with a pair of orange 3D cow plots in axis 
   - Left: "3D object rotated on 90° around the y axis and then 45° around the x axis." The cow is inverted relative to the top pair.
   - Right: "3D object rotated on 45° around the x axis and then 90° around the y axis." The cow is also strongly reoriented, head toward the lower part of the box.
 
-![](/mit-raw/week4/media/media/image1.png)
+![](week4/media/media/image1.png)
 
 $$
 H=H_1+H_2

@@ -17,7 +17,7 @@ Week 3 uses that violation twice: as the test inside [[concepts/ekert91]], and a
 
 ## Local realism and the loopholes
 
-What a violation rules out is **local realism**. "The local part just says that you can't send out information faster than the speed of light. And realism means that things have definite properties that exist independently of whether or not we choose to measure them" ([raw week 3](/mit-raw/week3.md), Bell transcript, ~3:54). ^local-realism
+What a violation rules out is **local realism**. "The local part just says that you can't send out information faster than the speed of light. And realism means that things have definite properties that exist independently of whether or not we choose to measure them" ([raw week 3](../../mit-raw/week3.md), Bell transcript, ~3:54). ^local-realism
 
 **Loopholes** are "ways in which nature could trick us into thinking local realism is incorrect when in fact, it's not" (~4:52). The course names three (~5:00–5:53):
 - **Locality:** neither side may learn the other's basis in time. Alice and Bob must be far enough apart that the information about Alice's basis can't reach Bob before he chooses his.
@@ -31,4 +31,4 @@ What a violation rules out is **local realism**. "The local part just says that 
 
 - [Bell's inequality](../sources/week-3-06-bell-s-inequality.md)
 - [Certifiable random numbers](../sources/week-3-07-bell-s-inequality-and-certifiable-random-number-generation.md)
-- Raw: [week 3](/mit-raw/week3.md)
+- Raw: [week 3](../../mit-raw/week3.md)

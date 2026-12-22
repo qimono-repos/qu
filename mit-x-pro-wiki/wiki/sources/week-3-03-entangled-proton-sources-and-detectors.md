@@ -7,7 +7,7 @@ raw: mit-raw/week3.md
 
 # entangled proton sources and detectors
 
-Source page from week 3. [Raw week 3](/mit-raw/week3.md)
+Source page from week 3. [Raw week 3](../../mit-raw/week3.md)
 
 ## Learn
 

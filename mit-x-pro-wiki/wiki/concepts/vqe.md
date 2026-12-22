@@ -25,4 +25,4 @@ Week 4 contrasts this hybrid loop with Trotter-plus-phase-estimation, then looks
 
 - [Variational quantum eigensolver](../sources/week-4-06-variational-quantum-eigensolver.md)
 - [VQE in practice](../sources/week-4-07-vqe-in-practice.md)
-- Raw: [week 4](/mit-raw/week4.md)
+- Raw: [week 4](../../mit-raw/week4.md)

@@ -10,7 +10,7 @@ Fiber loses photons. Classical links fix that with amplifiers, but the no-clonin
 
 ## Why amplifiers don't work
 
-Classical "repeater stations" boost the signal along the line. Amplifying a single photon's unknown quantum state would copy it into more photons carrying the same quantum information, which the no-cloning theorem forbids ([raw week 3](/mit-raw/week3.md), repeaters Learn, ~line 11062). ^no-amplification
+Classical "repeater stations" boost the signal along the line. Amplifying a single photon's unknown quantum state would copy it into more photons carrying the same quantum information, which the no-cloning theorem forbids ([raw week 3](../../mit-raw/week3.md), repeaters Learn, ~line 11062). ^no-amplification
 
 ## How bad fiber loss is
 

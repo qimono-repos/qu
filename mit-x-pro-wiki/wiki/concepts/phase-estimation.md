@@ -37,11 +37,11 @@ $$
 =\frac{1}{2^{n}}\sum_{l=0}^{2^{n}-1}\frac{1-e^{2\pi i(2^{n}\phi-l)}}{1-e^{2\pi i(\phi-l/2^{n})}}\,|l\rangle .
 $$
 
-If $\phi = 0.\phi_1\ldots\phi_n$ fits exactly in $n$ bits, the amplitude is 1 at $l = 2^n\phi$ and 0 elsewhere, so the readout is exact. Otherwise the amplitude spreads over neighbouring $l$ and you get the best $n$-bit estimate with high, not certain, probability. That's why the course says the output estimates $\phi$ "up to a precision $\propto n$" ([raw week 4](/mit-raw/week4.md), "Phase estimation (reading)"). ^derivation
+If $\phi = 0.\phi_1\ldots\phi_n$ fits exactly in $n$ bits, the amplitude is 1 at $l = 2^n\phi$ and 0 elsewhere, so the readout is exact. Otherwise the amplitude spreads over neighbouring $l$ and you get the best $n$-bit estimate with high, not certain, probability. That's why the course says the output estimates $\phi$ "up to a precision $\propto n$" ([raw week 4](../../mit-raw/week4.md), "Phase estimation (reading)"). ^derivation
 
 ## Circuit (generated with Qiskit)
 
-![Phase estimation, 4 clock qubits, controlled phase gates, inverse QFT](/wiki/media/circuits/phase-estimation.svg)
+![Phase estimation, 4 clock qubits, controlled phase gates, inverse QFT](../media/circuits/phase-estimation.svg)
 
 Same circuit as text, which works in any viewer and diffs cleanly in git:
 
@@ -61,7 +61,7 @@ m: 4/═════════════════════════
                                                             0  1  2  3 
 ```
 
-Generator: [`tools/circuits/phase_estimation.py`](/tools/circuits/phase_estimation.py), using $U = P(2\pi\theta)$ with eigenstate $|1\rangle$ and 4 clock qubits. Clock qubit $c_j$ controls $U^{2^j}$, so the angles double down the circuit. Simulating it (Qiskit statevector):
+Generator: [`tools/circuits/phase_estimation.py`](../../tools/circuits/phase_estimation.py), using $U = P(2\pi\theta)$ with eigenstate $|1\rangle$ and 4 clock qubits. Clock qubit $c_j$ controls $U^{2^j}$, so the angles double down the circuit. Simulating it (Qiskit statevector):
 
 | $\theta$ | fits in 4 bits? | most likely readout | probability |
 |---|---|---|---|
@@ -79,4 +79,4 @@ Exact phases come out exact. Others come out as the nearest $n$-bit estimate, mo
 ## Sources
 
 - [Phase estimation](../sources/week-4-05-phase-estimation.md)
-- Raw: [week 4](/mit-raw/week4.md), and the order-finding pages in [week 1](/mit-raw/week1.md)
+- Raw: [week 4](../../mit-raw/week4.md), and the order-finding pages in [week 1](../../mit-raw/week1.md)

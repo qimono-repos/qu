@@ -282,15 +282,15 @@ Nodes (7): Exactly-1 3-SAT, Grover on this instance, Oracle construction (course
 
 ### Community 18 - "mit-raw (6)"
 Cohesion: 0.33
-Nodes (6): ![](/mit-raw/week3/media/media/image18.png), ![](/mit-raw/week3/media/media/image26.png), ![](/mit-raw/week3/media/media/image31.png), ![](/mit-raw/week3/media/media/image39.png), Page Title: Quantum Cryptography Quiz (4 questions), **PRACTICE**
+Nodes (6): ![](../mit-raw/week3/media/media/image18.png), ![](../mit-raw/week3/media/media/image26.png), ![](../mit-raw/week3/media/media/image31.png), ![](../mit-raw/week3/media/media/image39.png), Page Title: Quantum Cryptography Quiz (4 questions), **PRACTICE**
 
 ### Community 19 - "mit-raw (6)"
 Cohesion: 0.33
-Nodes (6): $$f(x)=\begin{cases}0& \text{if }x=00,01,11,\\ 1& \text{if }x=10.\end{cases}$$, Grover's Algorithm: Introduction, **Learn**, ![](/mit-raw/week5/media/media/image1.png), **PRACTICE ( 1 question)**, **Transcript (there is no video in this page)**
+Nodes (6): $$f(x)=\begin{cases}0& \text{if }x=00,01,11,\\ 1& \text{if }x=10.\end{cases}$$, Grover's Algorithm: Introduction, **Learn**, ![](../mit-raw/week5/media/media/image1.png), **PRACTICE ( 1 question)**, **Transcript (there is no video in this page)**
 
 ### Community 20 - "mit-raw (6)"
 Cohesion: 0.33
-Nodes (6): **Learn**, ![](/mit-raw/week5/media/media/image27.png), **PRACTICE (1 question)**, Q1: Syntax Error, **Syntax of QASM**, **Transcript (no video in this page)**
+Nodes (6): **Learn**, ![](../mit-raw/week5/media/media/image27.png), **PRACTICE (1 question)**, Q1: Syntax Error, **Syntax of QASM**, **Transcript (no video in this page)**
 
 ### Community 21 - "wiki (6)"
 Cohesion: 0.33
@@ -326,7 +326,7 @@ Nodes (5): **Images**, **Learn**, Page Title:single-photon sources and detectors
 
 ### Community 29 - "mit-raw (5)"
 Cohesion: 0.40
-Nodes (5): **Images (no video i this page.**, **Learn**, ![](/mit-raw/week3/media/media/image52.png), **PRACTICE (1 question)**, **Transcript (no video in this page)**
+Nodes (5): **Images (no video i this page.**, **Learn**, ![](../mit-raw/week3/media/media/image52.png), **PRACTICE (1 question)**, **Transcript (no video in this page)**
 
 ### Community 30 - "mit-raw (5)"
 Cohesion: 0.40
@@ -390,7 +390,7 @@ Nodes (4): **Images**, **Learn**, Shor's Algorithm: introduction to the short qu
 
 ### Community 45 - "mit-raw (4)"
 Cohesion: 0.50
-Nodes (4): ![](/mit-raw/week1/media/media/image44.png), Page Title:Case Study Concept Questions, **PRACTICE (3 questions)**, **Transcript (no video in this practice )**
+Nodes (4): ![](../mit-raw/week1/media/media/image44.png), Page Title:Case Study Concept Questions, **PRACTICE (3 questions)**, **Transcript (no video in this practice )**
 
 ### Community 46 - "mit-raw (4)"
 Cohesion: 0.50
@@ -590,7 +590,7 @@ Nodes (3): Issues:, Strategic Goals:, TIQC Realization of Shor's Algorithm: Goal
 
 ### Community 95 - "mit-raw (3)"
 Cohesion: 0.67
-Nodes (3): ![](/mit-raw/week1/media/media/image35.png), Page Title: Modern Cryptography and Shor's Algorithm Quiz, **PRACTICE (5 questions)**
+Nodes (3): ![](../mit-raw/week1/media/media/image35.png), Page Title: Modern Cryptography and Shor's Algorithm Quiz, **PRACTICE (5 questions)**
 
 ### Community 96 - "mit-raw (3)"
 Cohesion: 0.67

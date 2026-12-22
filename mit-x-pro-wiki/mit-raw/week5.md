@@ -137,13 +137,13 @@ annealing computers feature quantum enhancement.
 
 ## **Images**
 
-![](/mit-raw/week5/media/media/image4.png)
+![](week5/media/media/image4.png)
 
 $$|+\rangle=\frac{1}{\sqrt{2}}(|0\rangle+|1\rangle)$$
 
 An adiabatic quantum algorithm for a given computational problem is comprised of the choice for the initial Hamiltonian, the evolution path, and the problem Hamiltonian. None of these choices are unique (except, possibly, the problem Hamiltonian). The initial Hamiltonian is generally chosen to have a known ground state and a simple implementation, e.g., all spins aligned along the X-axis of the Bloch sphere (state $|+\rangle=\frac{1}{\sqrt{2}}(|0\rangle+|1\rangle)$) due to an interaction with a large control field. The problem of interest is then *embedded* onto the hardware to create the problem Hamiltonian, within the constraints imposed by the available qubits and their interactions. Lastly, an evolution path from the initial Hamiltonian to the target Hamiltonian is chosen, and ideally, this choice respects the conditions imposed by the adiabatic theorem. Using this approach, small-scale adiabatic quantum algorithms for search, factorization, and optimization have been experimentally demonstrated with nuclear spins and magnetic resonance, superconducting qubits, and photonic qubits.
 
-![](/mit-raw/week5/media/media/image41.png)
+![](week5/media/media/image41.png)
 
 ## Q1: Adiabatic Quantum Computation I
 
@@ -948,7 +948,7 @@ functions,\" and how it is implemented using spin Hamiltonians.
 
 ## **Images**
 
-![](/mit-raw/week5/media/media/image36.png)
+![](week5/media/media/image36.png)
 
 ## Q1: Adiabatic Quantum Computation II
 
@@ -1651,7 +1651,7 @@ because the cost function, the way I happened to define it,
 
 <!-- frame 5:15 · diagram · week5/media/media/image39.png -->
 
-![](/mit-raw/week5/media/media/image39.png)
+![](week5/media/media/image39.png)
 
 **Energy vs. time** (no title on the slide)
 
@@ -1866,7 +1866,7 @@ for yourself on the IBM quantum computer.
 
 ## **Images**
 
-![](/mit-raw/week5/media/media/image2.png)
+![](week5/media/media/image2.png)
 
 $$N=2^n$$
 $$R\le\left(\frac{\pi}{4}\sqrt{\frac{N}{M}}\right)$$
@@ -2088,7 +2088,7 @@ for problems with large N.
 
 <!-- frame 1:16 · slide · week5/media/media/image20.png -->
 
-![](/mit-raw/week5/media/media/image20.png)
+![](week5/media/media/image20.png)
 
 $$f(x_i)=\begin{cases}1&\text{for one or more}\\0&\text{otherwise}\end{cases}$$ $$x_i:f(x_i)=1$$ $$O(N/M)$$ $$O(\sqrt{N/M})$$
 
@@ -2691,7 +2691,7 @@ just like the one we started with.
 
 <!-- frame 5:06 · diagram · week5/media/media/image40.png -->
 
-![](/mit-raw/week5/media/media/image40.png)
+![](week5/media/media/image40.png)
 
 $$|x\rangle\to(-1)^{f(x)}|x\rangle$$
 
@@ -3054,7 +3054,7 @@ and we assume there\'s only one or a few solutions,
 
 <!-- frame 7:21 · diagram · week5/media/media/image30.png -->
 
-![](/mit-raw/week5/media/media/image30.png)
+![](week5/media/media/image30.png)
 
 $$|\psi\rangle=\frac{1}{\sqrt{N}}\sum_{x=0}^{N-1}|x\rangle=\sqrt{\frac{N-M}{N}}|\alpha\rangle+\sqrt{\frac{M}{N}}|\beta\rangle$$
 
@@ -3185,7 +3185,7 @@ The iterative reflections continue
 
 <!-- frame 8:03 · slide · week5/media/media/image19.png -->
 
-![](/mit-raw/week5/media/media/image19.png)
+![](week5/media/media/image19.png)
 
 $$\hat{O}|\psi\rangle=\hat{O}(a|\alpha\rangle+b|\beta\rangle)=a|\alpha\rangle-b|\beta\rangle$$ $$\hat{H}^{\otimes q}(2|0\rangle\langle 0|-\hat{I})\hat{H}^{\otimes q}(\hat{O}|\psi\rangle)=(2|\psi\rangle\langle\psi|-\hat{I})(\hat{O}|\psi\rangle)$$ $$\hat{G}|\psi\rangle=\cos\frac{3\theta}{2}|\alpha\rangle+\sin\frac{3\theta}{2}|\beta\rangle$$ $$\hat{G}^{k}|\psi\rangle=\cos\left(\frac{2k+1}{2}\theta\right)|\alpha\rangle+\sin\left(\frac{2k+1}{2}\theta\right)|\beta\rangle$$
 
@@ -3306,7 +3306,7 @@ In fact, we can place an upper bound on the number R,
 
 <!-- frame 8:45 · diagram · week5/media/media/image37.png -->
 
-![](/mit-raw/week5/media/media/image37.png)
+![](week5/media/media/image37.png)
 
 $$R=CI\left(\frac{\arccos\sqrt{M/N}}{\theta}\right)$$
 
@@ -3389,7 +3389,7 @@ algorithm, and learn how it is applied to a specific problem called the
 
 ## **Images**
 
-![](/mit-raw/week5/media/media/image9.png)
+![](week5/media/media/image9.png)
 
 $$f(x_1,x_2,x_3)=(x_1\lor x_2\lor\neg x_3)\land(\neg x_1\lor\neg x_2\lor\neg x_3)\land(\neg x_1\lor x_2\lor x_3)$$
 
@@ -3699,7 +3699,7 @@ It is assumed that the function f
 
 <!-- frame 1:50 · diagram · week5/media/media/image11.png -->
 
-![](/mit-raw/week5/media/media/image11.png)
+![](week5/media/media/image11.png)
 
 $$|x\rangle_{n}\xrightarrow{U_f}|x\rangle_{n}$$ $$|y\rangle\xrightarrow{U_f}|y\oplus f(x)\rangle$$
 
@@ -3809,7 +3809,7 @@ that makes the formula evaluate to true, ensuring
 
 <!-- frame 2:34 · diagram · week5/media/media/image34.png -->
 
-![](/mit-raw/week5/media/media/image34.png)
+![](week5/media/media/image34.png)
 
 $$(x_1\vee x_2\vee\neg x_3)\wedge(\neg x_1\vee\neg x_2\vee\neg x_3)\wedge(\neg x_1\vee x_2\vee x_3)$$
 
@@ -3930,7 +3930,7 @@ The example formula has three Boolean variables,
 
 <!-- frame 3:24 · slide · week5/media/media/image16.png -->
 
-![](/mit-raw/week5/media/media/image16.png)
+![](week5/media/media/image16.png)
 
 Truth table on a video slide. Legend under the table: $1=$ true, $0=$ false.
 
@@ -4026,7 +4026,7 @@ that sets the corresponding zero qubit to one
 
 <!-- frame 3:55 · diagram · week5/media/media/image43.png -->
 
-![](/mit-raw/week5/media/media/image43.png)
+![](week5/media/media/image43.png)
 
 $$y_1=(x_1\vee x_2\vee\neg x_3)$$
 
@@ -4212,7 +4212,7 @@ that q4 is set to one if and only if q0, q1, q2 are one.
 
 <!-- frame 5:30 · diagram · week5/media/media/image15.png -->
 
-![](/mit-raw/week5/media/media/image15.png)
+![](week5/media/media/image15.png)
 
 Five-qubit circuit. Labels $q[0]$ and $q[4]$ are highlighted blue. Three multi-controlled $X$ columns, left to right:
 
@@ -4267,7 +4267,7 @@ the full circuit that implements uf using four auxiliary qubits,
 
 <!-- frame 5:50 · diagram · week5/media/media/image22.png -->
 
-![](/mit-raw/week5/media/media/image22.png)
+![](week5/media/media/image22.png)
 
 Wide Qiskit-style oracle circuit, eight wires top to bottom:
 
@@ -4333,7 +4333,7 @@ Finally, we run the same circuit in reverse
 
 <!-- frame 6:08 · diagram · week5/media/media/image5.png -->
 
-![](/mit-raw/week5/media/media/image5.png)
+![](week5/media/media/image5.png)
 
 $$|f_{\mathrm{in}}[0]\rangle,\;|f_{\mathrm{in}}[1]\rangle,\;|f_{\mathrm{in}}[2]\rangle$$
 $$|f_{\mathrm{out}}[0]\rangle$$
@@ -4671,7 +4671,7 @@ In comparison, any deterministic classical algorithm
 
 <!-- frame 8:26 · diagram · week5/media/media/image17.png -->
 
-![](/mit-raw/week5/media/media/image17.png)
+![](week5/media/media/image17.png)
 
 Bar chart of measurement probabilities. Vertical axis labeled **Probabilities**, ticks at 0.0, 0.2, 0.4, 0.6, 0.8, and 1.0. Horizontal axis is the 3-bit outcomes. The bar for `101` is near 1 and is drawn green; the others are small.
 
@@ -4810,7 +4810,7 @@ time proceeding from left to right. The five qubits are labeled in order
 as: q\[0\], q\[1\], q\[2\], q\[3\] and q\[4\]. The qubits are always
 initialized in the quantum state:
 
-![](/mit-raw/week5/media/media/image23.png)
+![](week5/media/media/image23.png)
 
 $$|0\rangle=\begin{pmatrix}1\\0\end{pmatrix}$$
 
@@ -4840,7 +4840,7 @@ register. The number below the grey arrowhead indicates into which
 classical bit the result will be stored. In this case, the result is
 stored in bit c\[0\].
 
-![](/mit-raw/week5/media/media/image24.png)
+![](week5/media/media/image24.png)
 
 Circuit fragment on a black background. A pink square holds a white meter icon: a semicircular gauge, a needle toward the upper right, and a $z$ with an upward arrow. A vertical gray wire drops from that box to a horizontal classical wire. At the junction the classical wire has a slash (bundled register) and a downward arrow.
 
@@ -4899,7 +4899,7 @@ Let\'s take a look at what each line of the previous code does.
 
 ## **PRACTICE (1 question)**
 
-## ![](/mit-raw/week5/media/media/image27.png)
+## ![](week5/media/media/image27.png)
 
 ## Q1: Syntax Error
 
@@ -4936,7 +4936,7 @@ Section: Lab practicum: Grover's Algorithm
 
 # **Learn**
 
-![](/mit-raw/week5/media/media/image21.png)
+![](week5/media/media/image21.png)
 
 $$N=2^{n}$$ $$G=WO$$ $$\frac{\pi}{4}\sqrt{N}$$
 
@@ -4946,7 +4946,7 @@ Grover's algorithm can be decomposed into three steps: Initialization of the sys
 
 $$\frac{\pi}{4}\sqrt{N}.$$
 
-![](/mit-raw/week5/media/media/image31.png)
+![](week5/media/media/image31.png)
 
 $$f(x)=\begin{cases} 0 & \text{If } x\neq\beta, \\ 1 & \text{if } x=\beta. \end{cases}$$
 
@@ -4968,7 +4968,7 @@ In this problem, we will consider the following associations:
 
 - For a list of $N=4$ items and a system of two-qubits
 
-![](/mit-raw/week5/media/media/image14.png)
+![](week5/media/media/image14.png)
 
 $$|x\rangle\to(-1)^{f(x)}|x\rangle=\begin{cases}|x\rangle&\text{if }x\neq\beta,\\ -|x\rangle&\text{if }x=\beta.\end{cases}$$
 
@@ -5018,7 +5018,7 @@ $$|10\rangle\to(-1)^{f(10)}|10\rangle=-|10\rangle,$$
 
 $$|11\rangle\to(-1)^{f(11)}|11\rangle=|11\rangle.$$
 
-![](/mit-raw/week5/media/media/image28.png)
+![](week5/media/media/image28.png)
 
 $$f(x)=\begin{cases} 1 & \text{if } x=010, \\ 0 & \text{otherwise,} \end{cases}$$
 
@@ -5042,7 +5042,7 @@ $$|x\rangle \to (-1)^{f(x)}|x\rangle = |x\rangle,\ \text{for } x\neq 010.$$
 
 ## **PRACTICE ( 1 question)**
 
-## ![](/mit-raw/week5/media/media/image1.png)
+## ![](week5/media/media/image1.png)
 
 $$N=512$$
 
@@ -5071,7 +5071,7 @@ Section: Qiz
 
 ## **PRACTICE (5 questions)**
 
-![](/mit-raw/week5/media/media/image33.png)
+![](week5/media/media/image33.png)
 
 ## Q1: Adiabatic Evolution
 
@@ -5090,7 +5090,7 @@ Save
 
 Submit (inactive) — You have used 0 of 1 attempt
 
-![](/mit-raw/week5/media/media/image32.png)
+![](week5/media/media/image32.png)
 
 ## Q2: Quantum Annealing III
 
@@ -5109,7 +5109,7 @@ Save
 
 Submit (inactive) — You have used 0 of 1 attempt
 
-![](/mit-raw/week5/media/media/image6.png)
+![](week5/media/media/image6.png)
 
 $$\sum_j X^j$$
 $$J\sum_{i\neq j} Z^i Z^{j+1}$$
@@ -5150,7 +5150,7 @@ Save
 
 Submit. You have used 0 of 1 attempt.
 
-![](/mit-raw/week5/media/media/image42.png)
+![](week5/media/media/image42.png)
 
 $$G=(2|\psi\rangle\langle\psi|-I)O$$
 
@@ -5173,7 +5173,7 @@ Save
 
 Submit (inactive) — You have used 0 of 1 attempt
 
-![](/mit-raw/week5/media/media/image35.png)
+![](week5/media/media/image35.png)
 
 $$f(x_1,x_2,x_3)=1$$
 

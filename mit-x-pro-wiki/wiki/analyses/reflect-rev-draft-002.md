@@ -194,7 +194,7 @@ For the final reflection, focus on the funding decision and evidence rather than
 | 2 | [[papers/omalley-2016-h2-molecular-energies\|O'Malley et al. 2016]], *Scalable quantum simulation of molecular energies*, **Phys. Rev. X 6, 031007 (2016)**. [[mit-raw/external/papers/omalley-2016-h2-molecular-energies-arxiv-1512.06860.pdf\|📄 local PDF]] | Superconducting · Google + UCSB (+ Harvard, LBNL, Tufts, UCL) | H₂ energy curve via VQE (chemical accuracy) and Trotterized phase estimation. VQE is more robust to errors. |
 | 3 | [[papers/kandala-2017-hardware-efficient-vqe\|Kandala et al. 2017]], *Hardware-efficient VQE for small molecules and quantum magnets*, **Nature 549, 242–246 (14 Sep 2017)**. [[mit-raw/external/papers/kandala-2017-hardware-efficient-vqe-arxiv-1704.05018.pdf\|📄 local PDF]] | Superconducting · IBM T.J. Watson | Up to 6 qubits, 100+ Pauli terms, molecules up to BeH₂, plus a quantum magnet. Results match a noisy device model. |
 
-Paper notes (page-by-page guides with wiki links): [[papers/zhang-2017-53-ion-dynamical-phase-transition]] · [[papers/omalley-2016-h2-molecular-energies]] · [[papers/kandala-2017-hardware-efficient-vqe]] · Combined summary: [external note](/mit-raw/external/reflect-review-papers.md).
+Paper notes (page-by-page guides with wiki links): [[papers/zhang-2017-53-ion-dynamical-phase-transition]] · [[papers/omalley-2016-h2-molecular-energies]] · [[papers/kandala-2017-hardware-efficient-vqe]] · Combined summary: [external note](../../mit-raw/external/reflect-review-papers.md).
 
 ---
 
@@ -254,7 +254,7 @@ Two papers came from **big companies** (Google, IBM) using **superconducting chi
 
 
 > [!note]- 🔗 Wiki connections for Q2
-> - **The two hardware worlds in our notes:** atoms and ions (analog simulators, BECs, time-averaged Hamiltonians) in [[concepts/quantum-simulation#^analog-deformation]] and [[quizzes/week-3#Q1: Ultra-Cold Atoms]]; superconducting circuits in IBM's roadmap and our [Qiskit circuits](/tools/circuits/README.md).
+> - **The two hardware worlds in our notes:** atoms and ions (analog simulators, BECs, time-averaged Hamiltonians) in [[concepts/quantum-simulation#^analog-deformation]] and [[quizzes/week-3#Q1: Ultra-Cold Atoms]]; superconducting circuits in IBM's roadmap and our [Qiskit circuits](../../tools/circuits/README.md).
 > - **A corporate example in our own course:** D-Wave's "adiabatic → annealing" rebranding, told by Shor: [[concepts/quantum-annealing#^dwave]] and [[sources/week-5-03b-quantum-annealing-expert-view]]. Institution shaped expectations there too.
 > - **The IBM paper's authors (Chow, Gambetta)** lead IBM's 2026 roadmap: [[papers/kandala-2017-hardware-efficient-vqe]].
 
@@ -276,7 +276,7 @@ Two papers came from **big companies** (Google, IBM) using **superconducting chi
 | **Hedge: superconducting scale-up** | Fabrication and roadmap (see §4) | **IBM (NYSE: IBM)**; Rigetti (Nasdaq: RGTI); Alphabet (Nasdaq: GOOGL) |
 | **Hedge: neutral atoms** | Fastest growth in atom count; Lukin's 2017 rival line | **Infleqtion (NYSE: INFQ)**, the first public neutral-atom company, IPO 17 Feb 2026 ([Motley Fool](https://fool.com/investing/2026/05/10/3-quantum-computing-stocks-that-went-public-2026/)) |
 | **Different model: annealing (optimization)** | Not gate-model, so a separate thesis (see [[concepts/quantum-annealing]] and the D-Wave expert view) | **D-Wave (NYSE: QBTS)** |
-| **Software, education and tools layer** | Every platform needs developers who understand the physics | **Qimono (TM)**: Albert's venture ([qimono.vip](https://www.qimono.vip)). Products: TORCXO, PROXORA (classical vs variational quantum regression), ELSTARU (quantum-learning app). Role: turning results like Zhang's into tools, tutorials and reproducible demos, e.g. this vault's [Qiskit circuits](/tools/circuits/README.md). |
+| **Software, education and tools layer** | Every platform needs developers who understand the physics | **Qimono (TM)**: Albert's venture ([qimono.vip](https://www.qimono.vip)). Products: TORCXO, PROXORA (classical vs variational quantum regression), ELSTARU (quantum-learning app). Role: turning results like Zhang's into tools, tutorials and reproducible demos, e.g. this vault's [Qiskit circuits](../../tools/circuits/README.md). |
 
 > **Candidate paragraph:** "Yes. I would fund the trapped-ion line this paper helped launch, because its 2017 advantages (individual control, high connectivity, single-shot readout) are exactly what 2026's best ion machines advertise in Nature. As a funding agency I'd hedge across superconducting (IBM) and neutral atoms (Infleqtion), keep annealing (D-Wave) as a separate optimization bet, and reserve a slice for the software and education layer, which is where my own venture, Qimono, works: tools that make results like this reproducible for developers."
 
@@ -284,7 +284,7 @@ Two papers came from **big companies** (Google, IBM) using **superconducting chi
 > [!note]- 🔗 Wiki connections for Q3
 > - **What the money buys, technically:** individual addressing and all-to-all coupling ([[papers/zhang-2017-53-ion-dynamical-phase-transition]]), the same Ising machinery as [[concepts/quantum-annealing#^encoding-and-gap]] and [[concepts/adiabatic-quantum-computing#^ising]].
 > - **Why simulation before cryptography:** Shor needs fault tolerance ([[concepts/shors-algorithm#^reduction-summary]]); the risk timeline is in [[concepts/post-quantum-cryptography#^mosca-inequality]].
-> - **Qimono's layer, already in this vault:** the [Qiskit circuit generators](/tools/circuits/README.md) (phase estimation, Grover, Shor N = 15, teleportation), the [[analyses/quiz-concept-map]], and this Karpathy-style wiki itself.
+> - **Qimono's layer, already in this vault:** the [Qiskit circuit generators](../../tools/circuits/README.md) (phase estimation, Grover, Shor N = 15, teleportation), the [[analyses/quiz-concept-map]], and this Karpathy-style wiki itself.
 
 ---
 
@@ -337,7 +337,7 @@ Two papers came from **big companies** (Google, IBM) using **superconducting chi
 > - **RSA and why primes matter:** [[concepts/rsa-cryptosystem#^key-generation]], [[concepts/rsa-cryptosystem#^encrypt-decrypt]].
 > - **The actual quantum threat:** [[concepts/shors-algorithm#^reduction-summary]] and its [[concepts/shors-algorithm#^circuit-qiskit|N = 15 circuit]]; [[concepts/phase-estimation#^uses]].
 > - **The response:** [[concepts/post-quantum-cryptography#^why-now]], [[concepts/post-quantum-cryptography#^pqc-response]], [[concepts/post-quantum-cryptography#^mosca-inequality]].
-> - **Classical methods raising the bar:** [[concepts/quantum-simulation#^quantum-inspired]] (DMRG → PEPS/MERA) and the external note [DMRG for Dummies](/mit-raw/external/dmrg-for-dummies.md).
+> - **Classical methods raising the bar:** [[concepts/quantum-simulation#^quantum-inspired]] (DMRG → PEPS/MERA) and the external note [DMRG for Dummies](../../mit-raw/external/dmrg-for-dummies.md).
 
 ---
 

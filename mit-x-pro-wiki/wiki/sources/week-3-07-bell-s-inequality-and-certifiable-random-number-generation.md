@@ -7,7 +7,7 @@ raw: mit-raw/week3.md
 
 # Bell's Inequality and Certifiable Random Number Generation
 
-Source page from week 3. [Raw week 3](/mit-raw/week3.md)
+Source page from week 3. [Raw week 3](../../mit-raw/week3.md)
 
 ## Learn
 

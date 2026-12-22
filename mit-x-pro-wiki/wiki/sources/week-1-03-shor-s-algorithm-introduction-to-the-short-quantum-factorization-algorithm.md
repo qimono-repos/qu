@@ -7,7 +7,7 @@ raw: mit-raw/week1.md
 
 # Shor's Algorithm: introduction to the short quantum factorization algorithm
 
-Source page from week 1. [Raw week 1](/mit-raw/week1.md)
+Source page from week 1. [Raw week 1](../../mit-raw/week1.md)
 
 ## Learn
 

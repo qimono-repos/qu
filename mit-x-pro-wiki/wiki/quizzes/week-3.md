@@ -18,7 +18,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 ### Q1: Ultra-Cold Atoms
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week4.md:74](/mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
+> **Raw:** [week4.md:74](../../mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
 
 Because of the numerous techniques that can be used to control their quantum properties, optically trapped ultracold atoms are a promising candidate for both quantum simulation and quantum computation.
 
@@ -30,7 +30,7 @@ As alluded to in the video, which of the following processes are commonly used i
 - [ ] **D.** PEPS (applying two-qubit gates between pairs of neutral atoms)
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image38.png)
+> ![](../../mit-raw/week4/media/media/image38.png)
 
 
 ## CYU · Hamiltonian Simulation
@@ -39,7 +39,7 @@ As alluded to in the video, which of the following processes are commonly used i
 ### Q1: The Role of Hamiltonians in Quantum Mechanics
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week4.md:1080](/mit-raw/week4.md) · **Concepts:** [[concepts/hamiltonian-simulation|Hamiltonian simulation]]
+> **Raw:** [week4.md:1080](../../mit-raw/week4.md) · **Concepts:** [[concepts/hamiltonian-simulation|Hamiltonian simulation]]
 
 Regarding the role of Hamiltonians in quantum mechanics, which of the following statements is **not valid**?
 
@@ -49,13 +49,13 @@ Regarding the role of Hamiltonians in quantum mechanics, which of the following 
 - [ ] **D.** It gives the degree of entanglement of a system
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image19.png)
+> ![](../../mit-raw/week4/media/media/image19.png)
 
 
 ### Q1: Particle in a Box
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week4.md:2603](/mit-raw/week4.md) · **Concepts:** [[concepts/hamiltonian-simulation|Hamiltonian simulation]]
+> **Raw:** [week4.md:2603](../../mit-raw/week4.md) · **Concepts:** [[concepts/hamiltonian-simulation|Hamiltonian simulation]]
 
 In the particle in a box problem, a particle is trapped between two large potential walls. For simplicity, it is assumed that the particle can only move in one dimension, usually denoted with $x$, and the potential $V(x)$ is then written as a function of $x$.
 
@@ -70,13 +70,13 @@ Which of the following is **not valid**?
 > Write the full $\hat H$ for a particle and check: inside the box $V(x)=0$. What would be left if you dropped the kinetic term?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image57.png)
+> ![](../../mit-raw/week4/media/media/image57.png)
 
 
 ### Q1: Trotterization
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week4.md:3160](/mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
+> **Raw:** [week4.md:3160](../../mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
 
 The total Hamiltonian of a quantum system can be defined by more than one term, such as
 
@@ -103,8 +103,8 @@ Which of the following phrases is **not valid**?
 > Does the product formula $\big(\prod_\ell e^{-iH_\ell t/n}\big)^n$ care how many terms $H_\ell$ there are?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image56.png)
-> ![](/mit-raw/week4/media/media/image6.png)
+> ![](../../mit-raw/week4/media/media/image56.png)
+> ![](../../mit-raw/week4/media/media/image6.png)
 
 
 ## CYU · Chemistry
@@ -113,7 +113,7 @@ Which of the following phrases is **not valid**?
 ### Q1: Simulation of Chemistry Problems
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that are NOT valid · **Attempts:** 3  
-> **Raw:** [week4.md:4012](/mit-raw/week4.md) · **Concepts:** [[concepts/quantum-chemistry|Quantum chemistry simulation]]
+> **Raw:** [week4.md:4012](../../mit-raw/week4.md) · **Concepts:** [[concepts/quantum-chemistry|Quantum chemistry simulation]]
 
 Quantum simulators allow you to solve for the ground state and energy eigenvalues of complex systems composed of several interacting parts. Applications are found in the field of Quantum Chemistry, which studies the interactions and chemical reactions between different molecules, usually composed of several atoms.
 
@@ -128,13 +128,13 @@ Which of the following sentences about simulating quantum chemistry problems is/
 > List every term of a molecular Hamiltonian: kinetic energies **and** all pairwise Coulomb interactions. Then check each option against that list.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image7.png)
+> ![](../../mit-raw/week4/media/media/image7.png)
 
 
 ### Q1: Phase Estimation Algorithm
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one (which is NOT valid) · **Attempts:** 2  
-> **Raw:** [week4.md:5062](/mit-raw/week4.md) · **Concepts:** [[concepts/phase-estimation|Phase estimation]]
+> **Raw:** [week4.md:5062](../../mit-raw/week4.md) · **Concepts:** [[concepts/phase-estimation|Phase estimation]]
 
 Regarding the phase estimation algorithm, which of the following statements is **not valid**?
 
@@ -147,13 +147,13 @@ Regarding the phase estimation algorithm, which of the following statements is *
 > A $t$-qubit register can hold only $t$ binary digits of $\theta$. What if $\theta$ needs more?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image39.png)
+> ![](../../mit-raw/week4/media/media/image39.png)
 
 
 ### Q1: Variational Quantum Eigensolver
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week4.md:5782](/mit-raw/week4.md) · **Concepts:** [[concepts/vqe|Variational quantum eigensolver]]
+> **Raw:** [week4.md:5782](../../mit-raw/week4.md) · **Concepts:** [[concepts/vqe|Variational quantum eigensolver]]
 
 Although quantum computers can perform certain calculations much faster than classical ones, classical computers are robust, reliable, and we have been learning how to use them for a longer time. Instead of just jumping into a fully functional quantum computer, and dropping our usual ones, it might be a good idea to combine the best of both worlds. This is the idea behind Variational Quantum Eigensolver, a kind of hybrid computation. In particular, it presents a way to obtain the ground state of a Hamiltonian by computing certain parts of an algorithm in a classical computer and others in a quantum computer. *(completed from the screenshot; the raw transcription is cut short)*solver, a kind of hybrid computation. In particular, it presents a way to obtain the ground state of a Hamiltonian by computing certain parts of an algorithm in a classical computer and others in a quantum computer.
 
@@ -165,7 +165,7 @@ Which one of the following steps of the algorithm is run in a classical computer
 - [ ] **D.** Error correction
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image55.png)
+> ![](../../mit-raw/week4/media/media/image55.png)
 
 
 ### ⚠️ Reflect and Review Activity — NOT CAPTURED
@@ -179,7 +179,7 @@ Which one of the following steps of the algorithm is run in a classical computer
 ### Q1: Quantum-Inspired Approximations
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week4.md:7777](/mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
+> **Raw:** [week4.md:7777](../../mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
 
 The idea behind quantum simulation is to use well-controlled quantum systems to simulate more complex ones. However, it is not an easy task to implement them properly. A different strategy to tackle this problem is to improve classical simulations of a quantum system by using better quantum-inspired approximations.
 
@@ -191,13 +191,13 @@ The first technique created with the propose of improving classical simulations 
 - [ ] **D.** Multi-scale entanglement renormalization ansatz or MERA
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image58.png)
+> ![](../../mit-raw/week4/media/media/image58.png)
 
 
 ### Q2: Ideas and Issues of Quantum Simulation
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply · **Attempts:** 1  
-> **Raw:** [week4.md:7798](/mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
+> **Raw:** [week4.md:7798](../../mit-raw/week4.md) · **Concepts:** [[concepts/quantum-simulation|Quantum simulation: approaches and issues]]
 
 Which of the following are **valid** statements?
 
@@ -207,13 +207,13 @@ Which of the following are **valid** statements?
 - [ ] **D.** One of the ideas behind quantum simulation is to use well-controlled quantum systems to simulate more complex systems that can't be modeled with classical methods.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image49.png)
+> ![](../../mit-raw/week4/media/media/image49.png)
 
 
 ### Q3: Non-Commuting Terms
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select all that apply  
-> **Raw:** [week4.md:7817](/mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
+> **Raw:** [week4.md:7817](../../mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
 
 Two operators, $U_1$ and $U_2$, are said to not commute if $U_1U_2\neq U_2U_1$. This means that the order in which the operators are applied matters. Applying $U_1$ and then $U_2$ is not the same as applying $U_2$ and then $U_1$.
 
@@ -232,18 +232,18 @@ The figure above shows the original orientation of a 3D object, a cow. Using the
 > Rotations about the *same* axis just add their angles. What happens when the axes differ? Try it with a book in your hands.
 
 > [!info]- Original eDX screenshot (full page)
-> ![](/wiki/quizzes/media/w3-non-commuting-terms.png)
+> ![](media/w3-non-commuting-terms.png)
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image51.png)
-> ![](/mit-raw/week4/media/media/image31.png)
-> ![](/mit-raw/week4/media/media/image59.png)
+> ![](../../mit-raw/week4/media/media/image51.png)
+> ![](../../mit-raw/week4/media/media/image31.png)
+> ![](../../mit-raw/week4/media/media/image59.png)
 
 
 ### Q4: Evolution of a State
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week4.md:7878](/mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
+> **Raw:** [week4.md:7878](../../mit-raw/week4.md) · **Concepts:** [[concepts/trotterization|Trotterization]]
 
 Which of the following correspond to the exact time evolution of the initial quantum state $|\psi(0)\rangle$ under a Hamiltonian $H=H_1+H_2$?
 
@@ -256,5 +256,5 @@ Which of the following correspond to the exact time evolution of the initial qua
 > Solve Schrödinger's equation formally, then recall when $e^{A}e^{B} = e^{A+B}$ holds (Baker–Campbell–Hausdorff).
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week4/media/media/image1.png)
+> ![](../../mit-raw/week4/media/media/image1.png)
 

@@ -20,7 +20,7 @@ Here $T$ are the kinetic energies of nuclei and electrons, and the $V$ terms are
 
 "Although the Hamiltonian that describes a chemical reaction might be well known, we do not necessarily know how to solve it, or if it can be solved at all." This sentence appears among the course's own quiz options and matches the lecture's framing. ^known-but-unsolved
 
-**The motivating example.** The Haber–Bosch process makes ammonia ($N_2 + 3H_2 \to 2NH_3$) with metal catalysts at about 450 °C and high pressure (the Learn note corrects the lecture's "200 MPa" to 200 atm ≈ 20 MPa). Nature does the same with the **nitrogenase** enzyme in bacteria *at room temperature and pressure*, "in a remarkably different way, which we do not understand today." The point of simulation is to understand such low-energy routes, *not* to find how to raise the temperature ([raw week 4](/mit-raw/week4.md), chemistry transcript ~2:52–4:31). ^haber-bosch-nitrogenase
+**The motivating example.** The Haber–Bosch process makes ammonia ($N_2 + 3H_2 \to 2NH_3$) with metal catalysts at about 450 °C and high pressure (the Learn note corrects the lecture's "200 MPa" to 200 atm ≈ 20 MPa). Nature does the same with the **nitrogenase** enzyme in bacteria *at room temperature and pressure*, "in a remarkably different way, which we do not understand today." The point of simulation is to understand such low-energy routes, *not* to find how to raise the temperature ([raw week 4](../../mit-raw/week4.md), chemistry transcript ~2:52–4:31). ^haber-bosch-nitrogenase
 
 ## How the course reads out energies
 

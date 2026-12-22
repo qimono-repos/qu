@@ -7,7 +7,7 @@ raw: mit-raw/week4.md
 
 # Simulation example: Particle in a box
 
-Source page from week 4. [Raw week 4](/mit-raw/week4.md)
+Source page from week 4. [Raw week 4](../../mit-raw/week4.md)
 
 ## Learn
 

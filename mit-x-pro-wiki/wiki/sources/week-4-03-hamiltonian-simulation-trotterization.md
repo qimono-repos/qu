@@ -7,7 +7,7 @@ raw: mit-raw/week4.md
 
 # Hamiltonian simulation : Trotterization
 
-Source page from week 4. [Raw week 4](/mit-raw/week4.md)
+Source page from week 4. [Raw week 4](../../mit-raw/week4.md)
 
 ## Learn
 

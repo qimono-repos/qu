@@ -8,7 +8,7 @@ raw_line: 1
 
 # Introduction: quantum simulation (Manin, Feynman, ultra-cold atoms)
 
-Source page from raw week 4, line 1. Official Week 3 · "Introduction (15 min) (1 Question)". [Raw week 4](/mit-raw/week4.md)
+Source page from raw week 4, line 1. Official Week 3 · "Introduction (15 min) (1 Question)". [Raw week 4](../../mit-raw/week4.md)
 
 This page had a blank or level-2 `Page Title` in the capture, so the first build skipped it. Added by the 2026-11-21 lint pass.
 

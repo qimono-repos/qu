@@ -39,4 +39,4 @@ $$
 ## Sources
 
 - [Hamiltonian simulation: Trotterization](../sources/week-4-03-hamiltonian-simulation-trotterization.md)
-- Raw: [week 4](/mit-raw/week4.md)
+- Raw: [week 4](../../mit-raw/week4.md)

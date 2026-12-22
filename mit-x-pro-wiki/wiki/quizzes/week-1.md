@@ -18,7 +18,7 @@ Back to [[quizzes/index|all quizzes]] · [[analyses/quiz-concept-map|quiz → co
 ### Q1: Encryption/Decryption Process
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select all that apply · **Attempts:** 3  
-> **Raw:** [week2.md:714](/mit-raw/week2.md) · **Concepts:** [[concepts/modern-cryptography|Modern cryptography]]
+> **Raw:** [week2.md:714](../../mit-raw/week2.md) · **Concepts:** [[concepts/modern-cryptography|Modern cryptography]]
 
 Concerning modern encryption/decryption schemes, ________.
 
@@ -28,7 +28,7 @@ Concerning modern encryption/decryption schemes, ________.
 - [ ] **D.** Quantum key distribution is a protocol that is used to exchange keys.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week2/media/media/image29.png)
+> ![](../../mit-raw/week2/media/media/image29.png)
 
 
 ## CYU · RSA Cryptosystem
@@ -37,7 +37,7 @@ Concerning modern encryption/decryption schemes, ________.
 ### Q1: RSA Key Generation
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 4/4 (1st try) · **Type:** Enter a value · **Attempts:** 5  
-> **Raw:** [week2.md:1981](/mit-raw/week2.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
+> **Raw:** [week2.md:1981](../../mit-raw/week2.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 In the RSA protocol described in the video and the text unit, Alice follows five steps to generate the public and private keys:
 
@@ -67,7 +67,7 @@ In the RSA protocol described in the video and the text unit, Alice follows five
 > Factor $r=(p-1)(q-1)$ into primes first; a valid $e$ must share none of them. For $d$, solve $e\,d \equiv 1 \pmod r$ with the extended Euclidean algorithm (or `A^(-1) mod C`).
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week2/media/media/image2.png)
+> ![](../../mit-raw/week2/media/media/image2.png)
 
 
 ## Case Study
@@ -76,7 +76,7 @@ In the RSA protocol described in the video and the text unit, Alice follows five
 ### Q1: Reduction of the Factorization Problem
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week1.md:10109](/mit-raw/week1.md) · **Concepts:** [[concepts/shors-algorithm|Shor's algorithm]]
+> **Raw:** [week1.md:10109](../../mit-raw/week1.md) · **Concepts:** [[concepts/shors-algorithm|Shor's algorithm]]
 
 Although the application that leverages Shor's algorithm is prime factorization, Shor's algorithm itself does not actually factor numbers. Rather, it solves a different problem on a quantum computer, the results of which can then be used by a classical computer to solve the factorization problem. The name of the problem solved by Shor's algorithm on a quantum computer is called ________.
 
@@ -86,7 +86,7 @@ Although the application that leverages Shor's algorithm is prime factorization,
 - [ ] **D.** Machine learning
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image44.png)
+> ![](../../mit-raw/week1/media/media/image44.png)
 
 
 ### Q2: Nuclear Magnetic Resonance
@@ -104,7 +104,7 @@ In 2001 Lieven M.K. Vandersypen et al., implemented Shor's algorithm using nucle
 ### Q3: Trapped Ions
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 2  
-> **Raw:** [week1.md:10124](/mit-raw/week1.md) · **Concepts:** [[concepts/shor-demonstrations|Experimental demonstrations of Shor's algorithm]]
+> **Raw:** [week1.md:10124](../../mit-raw/week1.md) · **Concepts:** [[concepts/shor-demonstrations|Experimental demonstrations of Shor's algorithm]]
 
 In 2016 Thomas Monz, Isaac Chuang, Rainer Blatt, and their team implemented Shor's algorithm using trapped ions. In principle, the protocol requires twelve qubits. However, by using "qubit recycling" based on Kitaev's implementation of Shor's algorithm, they were able to reuse certain qubits and thereby reduce the total number of physical qubits. They factored the number 15 by using how many physical (not cache) qubits?
 
@@ -114,7 +114,7 @@ In 2016 Thomas Monz, Isaac Chuang, Rainer Blatt, and their team implemented Shor
 - [ ] **D.** Nine qubits
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image61.png)
+> ![](../../mit-raw/week1/media/media/image61.png)
 
 
 ## Quiz
@@ -123,7 +123,7 @@ In 2016 Thomas Monz, Isaac Chuang, Rainer Blatt, and their team implemented Shor
 ### Q1: RSA Encryption
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Enter a value · **Attempts:** 1  
-> **Raw:** [week1.md:10153](/mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
+> **Raw:** [week1.md:10153](../../mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 Suppose Bob wants to communicate the plaintext message m = 9726 to Alice using the RSA public-key cryptosystem. Assume that the modulus is N = 11413, the public exponent is e = 3533 and the private d = 6597.
 
@@ -136,13 +136,13 @@ c = [empty text box]
 > Which key does the *sender* hold? Use $c = m^{\,?} \bmod N$, and sanity-check by decrypting your $c$ with the other exponent.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image35.png)
+> ![](../../mit-raw/week1/media/media/image35.png)
 
 
 ### Q2: RSA Decryption
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Enter a value · **Attempts:** 1  
-> **Raw:** [week1.md:10170](/mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
+> **Raw:** [week1.md:10170](../../mit-raw/week1.md) · **Concepts:** [[concepts/rsa-cryptosystem|RSA cryptosystem]]
 
 Bob encrypted a plaintext message as the ciphertext $c = 9167$ and sent it to Alice. She decrypted the ciphertext to recover the message $m$ by using her private key $d$. Assume that Alice generated $N$ using the prime numbers $p = 101$ and $q = 113$, and also assume that her public exponent was $e = 13$. What was the plaintext message $m$ sent by Bob? You can use a modular calculator such as this. To compute the modulus of $A^B \bmod N$ write $A^B \bmod N$.
 
@@ -153,13 +153,13 @@ $m =$ [empty text box]
 > Rebuild Alice's private key first: $r=(p-1)(q-1)$, then $d=e^{-1}\bmod r$ **for this $e$**. Then $m=c^{d}\bmod N$.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image72.png)
+> ![](../../mit-raw/week1/media/media/image72.png)
 
 
 ### Q3: Quantum Fourier Transform II
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week1.md:10187](/mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
+> **Raw:** [week1.md:10187](../../mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 For a two qubit system, the quantum Fourier transform maps the input state $|j\rangle = |j_1 j_2\rangle$ to the output state
 
@@ -178,13 +178,13 @@ When $j_1 = 1$ and $j_2 = 0$, which is the value of the second qubit's relative 
 > $0.j_1j_2$ is a **binary** fraction: $0.j_1j_2 = j_1/2 + j_2/4$.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image63.png)
+> ![](../../mit-raw/week1/media/media/image63.png)
 
 
 ### Q4: Quantum Fourier Transform III
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one · **Attempts:** 1  
-> **Raw:** [week1.md:10212](/mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
+> **Raw:** [week1.md:10212](../../mit-raw/week1.md) · **Concepts:** [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 Which of the following quantum circuits implements the Quantum Fourier Transform for a two-qubit system?
 
@@ -197,13 +197,13 @@ Which of the following quantum circuits implements the Quantum Fourier Transform
 > Each qubit needs its own Hadamard, plus controlled-$R_k$ phases from the qubits below it, then a SWAP to fix the order. Count the Hadamards in each option.
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image50.png)
+> ![](../../mit-raw/week1/media/media/image50.png)
 
 
 ### Q5: Period Finding Algorithm
 
 > **Status:** ✅ CHECKED in eDX · 🎯 graded 1/1 (1st try) · **Type:** Select one (which is NOT valid) · **Attempts:** 1  
-> **Raw:** [week1.md:10228](/mit-raw/week1.md) · **Concepts:** [[concepts/period-finding|Period finding]] · [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
+> **Raw:** [week1.md:10228](../../mit-raw/week1.md) · **Concepts:** [[concepts/period-finding|Period finding]] · [[concepts/quantum-fourier-transform|Quantum Fourier transform]]
 
 Shor's quantum algorithm finds the period of a modular exponentiation function $f(x)$. The figure below shows the generic diagram of the period finding algorithm. The quantum circuit reads as follows:
 
@@ -229,5 +229,5 @@ Shor's quantum algorithm finds the period of a modular exponentiation function $
 > Apply each stage to $|0\rangle^{\otimes n}$ and write the state. What does a QFT (equivalently $H^{\otimes n}$) do to $|0\dots0\rangle$?
 
 > [!info]- Original eDX screenshot
-> ![](/mit-raw/week1/media/media/image58.png)
+> ![](../../mit-raw/week1/media/media/image58.png)
 

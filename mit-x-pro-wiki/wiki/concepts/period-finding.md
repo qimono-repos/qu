@@ -46,7 +46,7 @@ $$
 
 That last line is the whole trick: **the offset (which value of $x$ you happened to land on) goes into the phase, and the period goes into the position of the peaks.** Measurement only sees the positions.
 
-One honest caveat: here $r = 6$ ($11^6 = 1771561 \equiv 1 \pmod{21}$), and $2^9/6 \approx 85.3$ is not an integer. The course's last line is the idealized case where $r$ divides $2^l$. In reality the peaks are sharp but sit *near* $z \cdot 85.3$, and that is exactly why the classical step uses continued fractions (convergents $z_n/r_n$) instead of plain division. Source: [raw week 1](/mit-raw/week1.md), first page.
+One honest caveat: here $r = 6$ ($11^6 = 1771561 \equiv 1 \pmod{21}$), and $2^9/6 \approx 85.3$ is not an integer. The course's last line is the idealized case where $r$ divides $2^l$. In reality the peaks are sharp but sit *near* $z \cdot 85.3$, and that is exactly why the classical step uses continued fractions (convergents $z_n/r_n$) instead of plain division. Source: [raw week 1](../../mit-raw/week1.md), first page.
 
 ## Related
 
@@ -57,4 +57,4 @@ One honest caveat: here $r = 6$ ($11^6 = 1771561 \equiv 1 \pmod{21}$), and $2^9/
 - [Period finding algorithm](../sources/week-1-01-period-finding-algorithm.md)
 - [Detailed steps of quantum order finding](../sources/week-1-05-shor-s-algorithm-detailed-steps-of-the-quantum-order-finding-algorithm.md)
 - [Measurement result as a geometric sum](../sources/week-1-06-shor-s-algorithm-order-finding-algorithm-measurement-result-as-a-geometric-sum.md)
-- Raw: [week 1](/mit-raw/week1.md)
+- Raw: [week 1](../../mit-raw/week1.md)

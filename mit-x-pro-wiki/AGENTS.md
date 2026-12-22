@@ -12,7 +12,7 @@ The course material is MIT xPRO QCFx2 (Quantum Algorithms for Cybersecurity, Che
 | Wiki | `wiki/` | The LLM. Summaries, concepts, comparisons, the index, the log. |
 | Schema | `AGENTS.md` (this file) | Human, occasionally. Conventions for ingest, query, and lint. |
 
-Obsidian vault root is this directory. Image embeds use vault-absolute paths: `![](/mit-raw/week5/media/media/image26.png)`. Do not use `/workspace/...` paths.
+Obsidian vault root is this directory. Image embeds use vault-absolute paths: `![](mit-raw/week5/media/media/image26.png)`. Do not use `/workspace/...` paths.
 
 ## Raw conventions
 

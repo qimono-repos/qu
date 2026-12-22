@@ -7,7 +7,7 @@ raw: mit-raw/week2.md
 
 # Factoring with a quantum computer: shor's algorithm
 
-Source page from week 2. [Raw week 2](/mit-raw/week2.md)
+Source page from week 2. [Raw week 2](../../mit-raw/week2.md)
 
 ## Learn
 

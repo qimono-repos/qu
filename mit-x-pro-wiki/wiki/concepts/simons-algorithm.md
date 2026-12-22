@@ -30,4 +30,4 @@ Shor's circuit is the same picture with the group changed from bitstrings to int
 ## Course sources
 
 - [Simon's algorithm](../sources/week-1-04-simon-s-algorithm.md)
-- Raw: [week 1](/mit-raw/week1.md)
+- Raw: [week 1](../../mit-raw/week1.md)

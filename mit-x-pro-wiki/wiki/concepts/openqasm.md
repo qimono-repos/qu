@@ -18,7 +18,7 @@ creg c[5];              // classical register of 5 bits
 measure q[0] -> c[0];   // measure qubit 0 into bit 0
 ```
 
-Course notes for each line: line 1 includes all gates in the quantum gate library, and "**each line has to end in a semicolon ";"**". Line 2 defines a 5-qubit quantum register (you may use 1–5). The classical register holds measurement results ([raw week 5](/mit-raw/week5.md), lab practicum, ~line 4849). ^qasm-syntax
+Course notes for each line: line 1 includes all gates in the quantum gate library, and "**each line has to end in a semicolon ";"**". Line 2 defines a 5-qubit quantum register (you may use 1–5). The classical register holds measurement results ([raw week 5](../../mit-raw/week5.md), lab practicum, ~line 4849). ^qasm-syntax
 
 ## Access note
 

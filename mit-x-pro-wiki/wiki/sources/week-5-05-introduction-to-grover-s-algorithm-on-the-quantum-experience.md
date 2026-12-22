@@ -7,7 +7,7 @@ raw: mit-raw/week5.md
 
 # Introduction to Grover's Algorithm on the Quantum Experience
 
-Source page from week 5. [Raw week 5](/mit-raw/week5.md)
+Source page from week 5. [Raw week 5](../../mit-raw/week5.md)
 
 ## Learn
 

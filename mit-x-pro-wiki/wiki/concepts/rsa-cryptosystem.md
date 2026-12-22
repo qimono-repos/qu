@@ -10,7 +10,7 @@ RSA is the standard public-key cryptosystem. Anyone can encrypt with the public 
 
 ## Why public keys exist at all
 
-The course reaches RSA through the history of *symmetric* encryption, where one key both encrypts and decrypts: Enigma, then DES (1975, a 56-bit key brute-forced in about 23 hours by Distributed.Net), then AES (2001). Symmetric schemes leave a chicken-and-egg problem: how do two parties share a key before they have a secure channel to send it over? Diffie–Hellman (1976) started *asymmetric* cryptography: a public key to encrypt and a related but different private key to decrypt, linked by a **one-way function**. RSA (Rivest, Shamir, Adleman, 1978) became the workhorse. In practice, public-key crypto mostly sets up a channel and hands over a symmetric key, and the bulk data then goes through the symmetric cipher, because asymmetric encryption costs more ([raw week 2](/mit-raw/week2.md), line 816). → [Modern cryptography](../sources/week-2-04-modern-cryptography.md)
+The course reaches RSA through the history of *symmetric* encryption, where one key both encrypts and decrypts: Enigma, then DES (1975, a 56-bit key brute-forced in about 23 hours by Distributed.Net), then AES (2001). Symmetric schemes leave a chicken-and-egg problem: how do two parties share a key before they have a secure channel to send it over? Diffie–Hellman (1976) started *asymmetric* cryptography: a public key to encrypt and a related but different private key to decrypt, linked by a **one-way function**. RSA (Rivest, Shamir, Adleman, 1978) became the workhorse. In practice, public-key crypto mostly sets up a channel and hands over a symmetric key, and the bulk data then goes through the symmetric cipher, because asymmetric encryption costs more ([raw week 2](../../mit-raw/week2.md), line 816). → [Modern cryptography](../sources/week-2-04-modern-cryptography.md)
 
 The one-way function, as drawn in the lecture:
 
@@ -24,7 +24,7 @@ $$
 
 The course splits RSA into: (1) key generation, (2) public-key distribution, (3) encryption and transmission, (4) decryption. → [RSA cryptosystem](../sources/week-2-05-rsa-cryptosystem.md)
 
-**Key generation (Alice).** These are the slide formulas from [raw week 2](/mit-raw/week2.md), "Determining e and d":
+**Key generation (Alice).** These are the slide formulas from [raw week 2](../../mit-raw/week2.md), "Determining e and d":
 
 $$
 \begin{aligned}
@@ -104,7 +104,7 @@ The course sums it up as: "the challenge of order finding can be related to the 
 
 ## Graded items that use this concept
 
-- CYU *RSA Key Generation* (4 points): [raw week 2](/mit-raw/week2.md), line 1981
+- CYU *RSA Key Generation* (4 points): [raw week 2](../../mit-raw/week2.md), line 1981
 - Week 1 Quiz Q1 *RSA Encryption*, Q2 *RSA Decryption*: [Week 1 quiz](../sources/week-1-15-modern-cryptography-and-shor-s-algorithm-quiz.md)
 - See [quiz inventory](../analyses/quiz-inventory.md)
 
@@ -114,4 +114,4 @@ The course sums it up as: "the challenge of order finding can be related to the 
 - [RSA cryptosystem](../sources/week-2-05-rsa-cryptosystem.md): the four steps, modular exponentiation, $3^i \bmod 10$, $e$ and $d$
 - [Factoring with a quantum computer: Shor's algorithm](../sources/week-2-06-factoring-with-a-quantum-computer-shor-s-algorithm.md): why RSA falls
 - [Classical and quantum gates from course 1](../sources/week-2-03-classical-and-quantum-gates-from-course-number-1.md): the one-way-function and Alice/Bob/Eve slides sit in this page's raw range (week 2, lines 686–712), together with the Modern Cryptography check-your-understanding question (line 714)
-- Raw: [week 2](/mit-raw/week2.md), headings "One-way functions", "RSA Algorithm", "Modular Exponentiation and RSA Cryptosystem", "Exponentiation and modular arithmetic", "Determining e and d"
+- Raw: [week 2](../../mit-raw/week2.md), headings "One-way functions", "RSA Algorithm", "Modular Exponentiation and RSA Cryptosystem", "Exponentiation and modular arithmetic", "Determining e and d"

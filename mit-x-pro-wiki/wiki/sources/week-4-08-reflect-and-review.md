@@ -7,7 +7,7 @@ raw: mit-raw/week4-reflect-review.md
 
 # Reflect and Review Activity (official Week 3)
 
-Raw: [screenshot + description](/mit-raw/week4-reflect-review.md). Papers: [external summaries](/mit-raw/external/reflect-review-papers.md).
+Raw: [screenshot + description](../../mit-raw/week4-reflect-review.md). Papers: [external summaries](../../mit-raw/external/reflect-review-papers.md).
 
 - **Weight:** the Reflect/Review bucket is 10% of the final grade. Three required parts, no partial credit: **Reflect** (150–300-word journal entry, seen only by staff), **Share** (post part of it to the forum), **Review** (reply to at least 2 peers). Due Dec 14, 2026 (suggested: post by Dec 6, replies by Dec 8).
 - **Prompts:** business-industry impact, and whether it was the most influential of the three; superconducting/corporate vs trapped-ion/university and the press expectations; would you invest.

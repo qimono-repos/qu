@@ -10,9 +10,9 @@ Exactly-1 3-SAT asks for an assignment of Boolean variables that makes a 3-CNF f
 
 ## Vocabulary
 
-Course legend ([raw week 5](/mit-raw/week5.md), slide at ~line 3810): $\vee$ = OR, $\wedge$ = AND, $\neg$ = NOT. A bracket marks one parenthesized factor as a **clause** and its three terms as **literals**.
+Course legend ([raw week 5](../../mit-raw/week5.md), slide at ~line 3810): $\vee$ = OR, $\wedge$ = AND, $\neg$ = NOT. A bracket marks one parenthesized factor as a **clause** and its three terms as **literals**.
 
-Formal definitions that the course leaves implicit. These come from [external source: Boolean satisfiability](/mit-raw/external/boolean-satisfiability.md), not the course:
+Formal definitions that the course leaves implicit. These come from [external source: Boolean satisfiability](../../mit-raw/external/boolean-satisfiability.md), not the course:
 
 | Term | Meaning |
 |---|---|
@@ -58,7 +58,7 @@ Compare row 110. As plain 3-SAT, $(1,1,0)$ satisfies all three clauses (each has
 
 ## Oracle construction (course circuit)
 
-One ancilla $y_\alpha$ per clause, then the output qubit is set iff all $y_\alpha = 1$ ([raw week 5](/mit-raw/week5.md), ~lines 4010–4160):
+One ancilla $y_\alpha$ per clause, then the output qubit is set iff all $y_\alpha = 1$ ([raw week 5](../../mit-raw/week5.md), ~lines 4010–4160):
 
 1. $X$ on every variable that appears negated in the clause, so the wire now carries the literal value.
 2. Three CNOTs into $y_\alpha$: $y_\alpha = l_1 \oplus l_2 \oplus l_3$, which is 1 iff an **odd** number of literals is true (1 or 3).
@@ -78,4 +78,4 @@ $N = 8$, one marked state. Two iterations give $|101\rangle$ with probability �
 - [Introduction to Grover's algorithm on the Quantum Experience](../sources/week-5-05-introduction-to-grover-s-algorithm-on-the-quantum-experience.md): formula, truth table, oracle construction, iteration histograms
 - [Lab practicum: Grover's algorithm](../sources/week-5-06-lab-practicum-grover-s-algorythm.md)
 - [Quantum optimization quiz](../sources/week-5-08-quantum-optimization-qiz.md): Q5 tests the definitions on this page
-- External: [Boolean satisfiability](/mit-raw/external/boolean-satisfiability.md): formal definitions of literal, clause, CNF, satisfiable
+- External: [Boolean satisfiability](../../mit-raw/external/boolean-satisfiability.md): formal definitions of literal, clause, CNF, satisfiable

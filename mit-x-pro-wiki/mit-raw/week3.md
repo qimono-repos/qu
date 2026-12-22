@@ -270,7 +270,7 @@ We\'ll also discuss the importance of randomness
 
 <!-- frame 1:41 · slide · week3/media/media/image65.png -->
 
-![](/mit-raw/week3/media/media/image65.png)
+![](week3/media/media/image65.png)
 
 # The Importance of Randomness
 
@@ -442,7 +442,7 @@ standards are updated.
 
 ## **Images**
 
-![](/mit-raw/week3/media/media/image29.png)
+![](week3/media/media/image29.png)
 
 Q1: Post-Quantum Cryptography
 
@@ -578,7 +578,7 @@ to establish a symmetric key, and then AES
 
 <!-- frame 0:46 · slide · week3/media/media/image36.png -->
 
-![](/mit-raw/week3/media/media/image36.png)
+![](week3/media/media/image36.png)
 
 Diagram of encrypting a message across an untrusted network.
 
@@ -911,7 +911,7 @@ the x years of confidentiality that you\'re supposed to.
 
 <!-- frame 3:03 · diagram · week3/media/media/image55.png -->
 
-![](/mit-raw/week3/media/media/image55.png)
+![](week3/media/media/image55.png)
 
 $$
 \text{If } x + y \ge z, \text{ then worry}
@@ -1510,7 +1510,7 @@ the transmission arm or the reflection arm.
 
 ## **Images**
 
-![](/mit-raw/week3/media/media/image20.png)
+![](week3/media/media/image20.png)
 
 Four-port beamsplitter.
 
@@ -1521,7 +1521,7 @@ A cube with a diagonal mirror face. Labels:
 - port 2, top: black dashed arrow pointing down into the cube
 - port 4, bottom: cyan dashed arrow marked reflected, leaving downward
 
-![](/mit-raw/week3/media/media/image12.png)
+![](week3/media/media/image12.png)
 
 Optical layout for a polarization measurement.
 
@@ -1585,7 +1585,7 @@ a_3 = t a_1 + r a_2 \quad \& \quad a_4 = r a_1 + t a_2
 
 Since the fields \(a_i\) are amplitudes, it follows that obtaining the photon field energy or photon number requires taking the magnitude squared \(|a_i|^2 = a_i^{*} a_i\). In cases where these are quantum-mechanical photon-field operators, one similarly calculates an ensemble average \(\langle a_i^{\dagger} a_i \rangle\). The matrix unitarity condition \(U_{\mathrm{BS}}^{\dagger} U_{\mathrm{BS}} = I\) requires that \(|r|^2 + |t|^2 = 1\) and \(r^{*} t + t^{*} r = 0\), and this ensures that photons are neither lost nor gained in the beamsplitting process. In other words, it conserves probability \(T + R = 1\) where \(T = |t|^2\) is the transmission probability and \(R = |r|^2\) is the reflection probability. For a 50:50 beamsplitter, one can take \(r = i/\sqrt{2}\) and \(t = 1/\sqrt{2}\). With this matrix relation in hand, one can calculate the average output field intensity and the intensity fluctuations induced due to the beamsplitter partitioning process.
 
-![](/mit-raw/week3/media/media/image58.png)
+![](week3/media/media/image58.png)
 
 **Q1: Beam Splitters**
 
@@ -1599,7 +1599,7 @@ When a single photon enters an ideal, lossless 50:50 spatial beam splitter at po
 
 The question prompt's answer choices are not in this frame.
 
-![](/mit-raw/week3/media/media/image37.png)
+![](week3/media/media/image37.png)
 
 Which of the following phrases is valid?
 
@@ -2112,7 +2112,7 @@ and rotates from horizontal at the north pole
 
 <!-- frame 3:08 · diagram · week3/media/media/image2.png -->
 
-![](/mit-raw/week3/media/media/image2.png)
+![](week3/media/media/image2.png)
 
 $$|V\rangle,\quad |H\rangle,\quad |D\rangle,\quad |A\rangle$$
 $$|A\rangle=\frac{1}{\sqrt{2}}(|H\rangle-|V\rangle)$$
@@ -2239,7 +2239,7 @@ polarized light as just special cases
 
 <!-- frame 3:47 · slide · week3/media/media/image46.png -->
 
-![](/mit-raw/week3/media/media/image46.png)
+![](week3/media/media/image46.png)
 
 $$
 |D\rangle = \frac{1}{\sqrt{2}}(|H\rangle + |V\rangle)
@@ -2565,7 +2565,7 @@ is given by a Poisson Distribution
 
 <!-- frame 5:34 · slide · week3/media/media/image19.png -->
 
-![](/mit-raw/week3/media/media/image19.png)
+![](week3/media/media/image19.png)
 
 $$|\alpha\rangle = \sum_{n=0}^{\infty} e^{-\frac{|\alpha|^2}{2}} \frac{\alpha^n}{\sqrt{n!}} |n\rangle$$
 $$P(n) = |\langle n|\alpha\rangle|^2 = e^{-|\alpha|^2} \frac{|\alpha|^{2n}}{n!}$$
@@ -2753,7 +2753,7 @@ will we measure more than one photon.
 
 <!-- frame 6:30 · slide · week3/media/media/image60.png -->
 
-![](/mit-raw/week3/media/media/image60.png)
+![](week3/media/media/image60.png)
 
 $$
 P(n) = |\langle n|\alpha\rangle|^{2} = e^{-|\alpha|^{2}}\frac{|\alpha|^{2n}}{n!}
@@ -3163,7 +3163,7 @@ to the qubit state we need for our QKD protocol.
 
 <!-- frame 8:50 · diagram · week3/media/media/image3.png -->
 
-![](/mit-raw/week3/media/media/image3.png)
+![](week3/media/media/image3.png)
 
 $$|V\rangle=\frac{1}{\sqrt{2}}(|D\rangle+|A\rangle)$$
 
@@ -3298,7 +3298,7 @@ measurable electrical current,
 
 <!-- frame 9:37 · diagram · week3/media/media/image43.png -->
 
-![](/mit-raw/week3/media/media/image43.png)
+![](week3/media/media/image43.png)
 
 # Single Photon Detector
 
@@ -3532,7 +3532,7 @@ $$|\psi_V\rangle = |V\rangle,$$
 $$|\psi_+\rangle = \frac{1}{\sqrt{2}}(|H\rangle+|V\rangle),$$
 $$|\psi_-\rangle = \frac{1}{\sqrt{2}}(|H\rangle-|V\rangle).$$
 
-![](/mit-raw/week3/media/media/image24.png)
+![](week3/media/media/image24.png)
 
 $$|H\rangle,\ |V\rangle,\ |+45\rangle,\ |-45\rangle$$
 
@@ -3556,7 +3556,7 @@ Legend: orange arrow up = V; blue arrow horizontal = H; red diagonal = +45°; gr
 4. She compares Bob's basis with the sequence of polarizers that she used, and tells Bob if he measured in the correct basis or not.
 5. Alice and Bob agree on which results to use. And, they associate the states $|H\rangle$ and $|+45\rangle$ to bit 0, they associate $|V\rangle$ and $|-45\rangle$ to bit 1.
 
-![](/mit-raw/week3/media/media/image30.png)
+![](week3/media/media/image30.png)
 
 Which is the key to be used by Alice and Bob?
 
@@ -3775,7 +3775,7 @@ by some amount.
 
 <!-- frame 1:22 · slide · week3/media/media/image61.png -->
 
-![](/mit-raw/week3/media/media/image61.png)
+![](week3/media/media/image61.png)
 
 $$
 \text{probability }\cos^{2}\theta
@@ -3928,7 +3928,7 @@ that are, pairwise, perfectly distinguishable.
 
 <!-- frame 2:31 · diagram · week3/media/media/image4.png -->
 
-![](/mit-raw/week3/media/media/image4.png)
+![](week3/media/media/image4.png)
 
 Two unlabeled schematics of photon pairs passing through a crystal into a pair of detectors (no on-screen text).
 
@@ -4149,7 +4149,7 @@ each containing a single photon of one of those four states.
 
 <!-- frame 4:00 · diagram · week3/media/media/image6.png -->
 
-![](/mit-raw/week3/media/media/image6.png)
+![](week3/media/media/image6.png)
 
 Stylized green banknote used as a teaching graphic.
 
@@ -4512,7 +4512,7 @@ a rectilinear measurement that is vertical versus horizontal,
 
 <!-- frame 6:31 · slide · week3/media/media/image38.png -->
 
-![](/mit-raw/week3/media/media/image38.png)
+![](week3/media/media/image38.png)
 
 # Quantum Cryptographic Key Distribution
 
@@ -4763,7 +4763,7 @@ a horizontal is 0, or for the diagonal photons,
 
 <!-- frame 8:09 · slide · week3/media/media/image62.png -->
 
-![](/mit-raw/week3/media/media/image62.png)
+![](week3/media/media/image62.png)
 
 # Quantum Cryptographic Key Distribution
 
@@ -5022,7 +5022,7 @@ Entanglement is a manifestly quantum mechanical state of two or more quantum sys
 
 In the case of photons, a common approach to generated Bell states is spontaneous parametric downconversion (SPDC), as described in the video. In this case, a nonlinear crystal, such as one made from beta-barium borate (BBO), converts incident "pump" photons at frequency $\omega_p$ into two photons: a signal photon at frequency $\omega_s$ and an idler photon at frequency $\omega_i$. The process is energy conserving, and hence the frequencies of the two newly created photons will sum to that of the original pump photon: $\omega_p = \omega_s + \omega_i$ (see Planck-Einstein relation). Similarly, the process is momentum conserving, and the vector momenta similar sum together as $\vec{k}_p = \vec{k}_s + \vec{k}_i$. Since the momenta $\vec{k}_s$ and $\vec{k}_i$ are vector quantities, momentum conservation correlates both the magnitude of the momentum and the directionality of the emitted photons.
 
-![](/mit-raw/week3/media/media/image16.png)
+![](week3/media/media/image16.png)
 
 $$\omega_p$$
 $$\omega_i$$
@@ -5036,7 +5036,7 @@ A blue arrow labeled $\omega_p$ enters a cube labeled BBO crystal from the left.
 - middle straight orange arrow (unlabeled)
 - lower red arrow with a hatched shaft labeled $\omega_s$
 
-![](/mit-raw/week3/media/media/image1.png)
+![](week3/media/media/image1.png)
 
 $$|\Psi\rangle=\frac{1}{\sqrt{2}}\left(|H\rangle_s|V\rangle_i+e^{i\phi}|V\rangle_s|H\rangle_i\right)$$
 $$|\Psi^{-}\rangle=\frac{1}{\sqrt{2}}\left(|H\rangle_s|V\rangle_i-|V\rangle_s|H\rangle_i\right)$$
@@ -5051,7 +5051,7 @@ $$|\Psi^{-}\rangle=\frac{1}{\sqrt{2}}\left(|H\rangle_s|V\rangle_i-|V\rangle_s|H\
 
 In the following section, we'll look at how to generate the three other Bell states starting from $|\Psi^{-}\rangle$.
 
-![](/mit-raw/week3/media/media/image25.png)
+![](week3/media/media/image25.png)
 
 $$|\Psi^+\rangle = \frac{1}{\sqrt{2}}(|H_A V_B\rangle + |V_A H_B\rangle)$$
 
@@ -5123,7 +5123,7 @@ $$|\Phi^-\rangle = \frac{1}{\sqrt{2}}(|0\rangle_1|0\rangle_2 - |1\rangle_1|1\ran
 
 The two-qubit states are measured after a CNOT gate and Hadamard gate on the first qubit is applied. The measurement reveals the underlying type of Bell state.
 
-![](/mit-raw/week3/media/media/image53.png)
+![](week3/media/media/image53.png)
 
 $$
 \theta_1,\quad \theta_2
@@ -5137,7 +5137,7 @@ According to the figure below, which phrase is **not valid**?
 
 Figure: a blue beam enters a box labeled **Non-linear crystal** from the left. Two red rays leave to the right, one above and one below a dashed horizontal axis, at angles \(\theta_1\) and \(\theta_2\). Black dots on the rays are labeled **Photon 1** (upper) and **Photon 2** (lower), inside a yellow ellipse. The red rays continue past the ellipse. Answer choices are not in this frame.
 
-![](/mit-raw/week3/media/media/image63.png)
+![](week3/media/media/image63.png)
 
 $$
 \frac{(|H\rangle|H\rangle+|V\rangle|V\rangle)}{\sqrt{2}}
@@ -6540,7 +6540,7 @@ The CHSH inequality is true, meaning the absolute value of the result is $|S| \l
 
 Shortly after, Charles Bennett, Gilles Brassard, and N. David Mermin generalized BB84 and Ekert91 — referred to as BBM92. The BBM92 protocol is equivalent to BB84 and a simplified version of Ekert91 that does not require a measurement of Bell's inequality to ensure its security. Furthermore, it is able to withstand all known attacks allowed by the properties of quantum mechanics.
 
-![](/mit-raw/week3/media/media/image49.png)
+![](week3/media/media/image49.png)
 
 $$
 \frac{|HH\rangle + |VV\rangle}{\sqrt{2}}
@@ -6619,7 +6619,7 @@ where one user, Alice, prepares a specific state that she
 
 <!-- frame 0:19 · diagram · week3/media/media/image42.png -->
 
-![](/mit-raw/week3/media/media/image42.png)
+![](week3/media/media/image42.png)
 
 # QDK Types
 
@@ -6949,7 +6949,7 @@ and measurement results.
 
 <!-- frame 2:44 · slide · week3/media/media/image41.png -->
 
-![](/mit-raw/week3/media/media/image41.png)
+![](week3/media/media/image41.png)
 
 Title: BBM 92
 
@@ -7123,7 +7123,7 @@ is generated and distributed between Alice and Bob.
 
 <!-- frame 3:55 · slide · week3/media/media/image5.png -->
 
-![](/mit-raw/week3/media/media/image5.png)
+![](week3/media/media/image5.png)
 
 # Ekert91
 
@@ -8197,7 +8197,7 @@ they could compromise the randomness of a ring
 
 <!-- frame 5:24 · slide · week3/media/media/image9.png -->
 
-![](/mit-raw/week3/media/media/image9.png)
+![](week3/media/media/image9.png)
 
 Title: Example: Adversarial Control of an RNG
 
@@ -8252,7 +8252,7 @@ Looking at this, you might say, OK,
 
 <!-- frame 5:44 · slide · week3/media/media/image35.png -->
 
-![](/mit-raw/week3/media/media/image35.png)
+![](week3/media/media/image35.png)
 
 Title: Example: Adversarial Control of an RNG
 
@@ -8322,7 +8322,7 @@ the digits of pi, for instance.
 
 <!-- frame 6:08 · slide · week3/media/media/image50.png -->
 
-![](/mit-raw/week3/media/media/image50.png)
+![](week3/media/media/image50.png)
 
 $$
 \text{“Looks Random”} \neq \text{“Is Random”}
@@ -8477,7 +8477,7 @@ Section: quantum makes new cryptography, entangled proton schemes
 
 ## **Images**
 
-![](/mit-raw/week3/media/media/image44.png)
+![](week3/media/media/image44.png)
 
 **Q1: Bell's Inequality**
 
@@ -9365,7 +9365,7 @@ This was a tremendous accomplishment.
 
 <!-- frame 6:13 · slide · week3/media/media/image48.png -->
 
-![](/mit-raw/week3/media/media/image48.png)
+![](week3/media/media/image48.png)
 
 Journal page shown in the lecture player.
 
@@ -9588,7 +9588,7 @@ one basis or the other, each gets out a 0 or 1,
 
 <!-- frame 0:48 · slide · week3/media/media/image51.png -->
 
-![](/mit-raw/week3/media/media/image51.png)
+![](week3/media/media/image51.png)
 
 $$
 |\psi\rangle
@@ -9661,7 +9661,7 @@ you need to know to know how much entropy is in the system
 
 <!-- frame 1:11 · slide · week3/media/media/image13.png -->
 
-![](/mit-raw/week3/media/media/image13.png)
+![](week3/media/media/image13.png)
 
 $$|\psi\rangle$$
 $$2\sqrt{2}$$
@@ -9762,7 +9762,7 @@ This concept is called device independence or black box
 
 <!-- frame 1:42 · slide · week3/media/media/image28.png -->
 
-![](/mit-raw/week3/media/media/image28.png)
+![](week3/media/media/image28.png)
 
 $$|\psi\rangle$$
 $$2\sqrt{2}$$
@@ -10122,7 +10122,7 @@ For example, if the BSM between Alice's two qubits results in $|\Psi^-\rangle$, 
 
 Quantum teleportation is consistent with the physical principles that information cannot be sent faster than light and that quantum information cannot be cloned. The first is apparent because Bob is unable to recover $|\psi_0\rangle$ until he is told the result of Alice's BSM, which must be sent to Bob using some sort of classical method, and therefore cannot be transferred faster than light. The principle of no-cloning is satisfied, because Alice's BSM leaves her two qubits in a Bell state, which is now completely independent of the state $|\psi_0\rangle$. Explicitly, if you were to look at the state of either of Alice's qubits individually after the BSM, you would find an even statistical mixture of the states $|0\rangle$ and $|1\rangle$, which clearly contains no information related to $|\psi_0\rangle$.
 
-![](/mit-raw/week3/media/media/image54.png)
+![](week3/media/media/image54.png)
 
 $$
 \frac{|H\rangle_A|H\rangle_B + |V\rangle_A|V\rangle_B}{\sqrt{2}}, \qquad (1)
@@ -10146,7 +10146,7 @@ Select all that apply
 
 The answer choices are not in this frame.
 
-![](/mit-raw/week3/media/media/image8.png)
+![](week3/media/media/image8.png)
 
 Select all that apply (the question stem is not in this frame).
 
@@ -10269,7 +10269,7 @@ It seems like the uncertainty principle prevents you
 
 <!-- frame 0:39 · slide · week3/media/media/image33.png -->
 
-![](/mit-raw/week3/media/media/image33.png)
+![](week3/media/media/image33.png)
 
 Title: Pulse Sequence (a=7)
 
@@ -11086,7 +11086,7 @@ Optical fibers are made of silica (SiO\(_2\)) which has two leading loss mechani
 
 Outside of this optimal wavelength the attenuation coefficient increases which defines a relatively small range of wavelengths useful for telecommunications in optical fiber, limiting the prospect of multiplexing signals to overcome loss. It should be noted that the optimal attenuation coefficient for silica of 0.2 dB/km should be thought of as the lower bound for attenuation coefficients found in real fibers where other loss mechanisms such as absorption due to material impurities or fiber bending also contribute to the overall attenuation.
 
-![](/mit-raw/week3/media/media/image7.png)
+![](week3/media/media/image7.png)
 
 $$10^{10}$$
 $$L/2$$
@@ -11114,7 +11114,7 @@ of the unknown state.
 
 ## **PRACTICE (1 question)** 
 
-## ![](/mit-raw/week3/media/media/image52.png)
+## ![](week3/media/media/image52.png)
 
 **Q1: Quantum Repeaters**
 
@@ -11139,7 +11139,7 @@ Section: Qiz
 
 ## **PRACTICE** 
 
-## ![](/mit-raw/week3/media/media/image26.png)
+## ![](week3/media/media/image26.png)
 
 $$|H\rangle,\ |V\rangle,\ |R\rangle,\ |L\rangle$$
 
@@ -11172,7 +11172,7 @@ Unselected radio options:
 - 0110
 - 1111
 
-Save (right). Submit is disabled. "You have used 0 of 1 attempt".**  **![](/mit-raw/week3/media/media/image40.png)
+Save (right). Submit is disabled. "You have used 0 of 1 attempt".**  **![](week3/media/media/image40.png)
 
 $$\frac{|H\rangle_A|H\rangle_B + |V\rangle_A|V\rangle_B}{\sqrt{2}}, \qquad (2)$$
 
@@ -11199,7 +11199,7 @@ Save (right). Submit is disabled. "You have used 0 of 1 attempt".
 
 ## 
 
-## ![](/mit-raw/week3/media/media/image31.png)
+## ![](week3/media/media/image31.png)
 
 $$|\psi\rangle$$
 
@@ -11229,7 +11229,7 @@ Save (right). Submit is disabled. "You have used 0 of 1 attempt".
 
 ## 
 
-## ![](/mit-raw/week3/media/media/image39.png)
+## ![](week3/media/media/image39.png)
 
 $$|0\rangle \rightarrow |H\rangle, \qquad (3)$$
 $$|1\rangle \rightarrow |V\rangle. \qquad (4)$$
@@ -11270,7 +11270,7 @@ Select all that apply. (The choice list is not in this frame.)
 
 ## 
 
-## ![](/mit-raw/week3/media/media/image18.png)
+## ![](week3/media/media/image18.png)
 
 $$\theta = 0$$
 $$\theta = 45$$

@@ -7,7 +7,7 @@ raw: mit-raw/week5-quantum-annealing-expert-view.md
 
 # Quantum Annealing: Expert View
 
-Source page from week 5 (official Week 4): a classroom recording about D-Wave. Albert identifies the lecturer as Peter Shor. [Raw transcript](/mit-raw/week5-quantum-annealing-expert-view.md)
+Source page from week 5 (official Week 4): a classroom recording about D-Wave. Albert identifies the lecturer as Peter Shor. [Raw transcript](../../mit-raw/week5-quantum-annealing-expert-view.md)
 
 Missing from the original `week5.md` capture; transcript added 2026-11-22. The page's practice question is **Q1: Quantum Annealing II** ([[quizzes/week-4|Week 4 quizzes]]).
 

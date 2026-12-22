@@ -29,4 +29,4 @@ The first electronic-structure calculation on a programmable superconducting pro
 - **The molecular Hamiltonian** it starts from: [[concepts/quantum-chemistry#^molecular-hamiltonian]] (5 terms, V_ne).
 - **Graded questions it illuminates:** [[quizzes/week-3#Q1: Variational Quantum Eigensolver]], [[quizzes/week-3#Q1: Phase Estimation Algorithm]], [[quizzes/week-3#Q1: Trotterization]], [[quizzes/week-3#Q1: Simulation of Chemistry Problems]].
 - **Course pages:** [[sources/week-4-05-phase-estimation]], [[sources/week-4-06-variational-quantum-eigensolver]], [[sources/week-4-07-vqe-in-practice]].
-- **Circuit:** [phase estimation, generated with Qiskit](/wiki/media/circuits/phase-estimation.svg).
+- **Circuit:** [phase estimation, generated with Qiskit](../media/circuits/phase-estimation.svg).

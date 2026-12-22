@@ -7,7 +7,7 @@ raw: mit-raw/week2.md
 
 # Classical and quantum gates from course number 1
 
-Source page from week 2. [Raw week 2](/mit-raw/week2.md)
+Source page from week 2. [Raw week 2](../../mit-raw/week2.md)
 
 ## Learn
 

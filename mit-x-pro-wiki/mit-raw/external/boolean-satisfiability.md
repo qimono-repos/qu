@@ -17,7 +17,7 @@ Paraphrased definitions with links. Not copied text. Outside the MIT course capt
 - **CNF (conjunctive normal form):** a conjunction (AND, $\wedge$) of clauses. (same sources)
 - **3-CNF:** a CNF formula in which every clause has exactly 3 literals. **3-SAT** is the problem of deciding whether a given 3-CNF formula is satisfiable. (UIUC 21.6; [arXiv:2305.02659, Defs. 1–3](https://arxiv.org/pdf/2305.02659))
 - **Satisfying assignment / satisfiable:** an assignment of 0/1 values to the variables *satisfies* a CNF formula when every clause has at least one literal made true. A formula is **satisfiable** when at least one such assignment exists, i.e. the formula evaluates to 1 (True). **SAT** is the decision problem "is this formula satisfiable?" (Wikipedia; [arXiv:math/0702261, §3.1](https://arxiv.org/pdf/math/0702261))
-- **Connectives:** $\neg$ = NOT (flips the value of the variable it precedes: $\neg 0 = 1$, $\neg 1 = 0$), $\vee$ = OR, $\wedge$ = AND. Standard propositional-logic notation; the course legend agrees ([raw week 5](/mit-raw/week5.md), slide under line 3810).
+- **Connectives:** $\neg$ = NOT (flips the value of the variable it precedes: $\neg 0 = 1$, $\neg 1 = 0$), $\vee$ = OR, $\wedge$ = AND. Standard propositional-logic notation; the course legend agrees ([raw week 5](../week5.md), slide under line 3810).
 - **Complexity:** SAT was the first problem proven NP-complete (Cook–Levin). Checking all assignments by truth table costs $O(2^n)$ for $n$ variables. ([Baeldung: Cook–Levin and 3-SAT](https://www.baeldung.com/cs/cook-levin-theorem-3sat))
 
 ## Relation to the course

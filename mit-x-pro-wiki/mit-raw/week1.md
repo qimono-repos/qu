@@ -7,7 +7,7 @@ this section, you will learn about this quantum subroutine.
 
 ## **Images**
 
-![](/mit-raw/week1/media/media/image36.png)
+![](week1/media/media/image36.png)
 
 $$f(x) = f(x+r)$$
 $$f(x) = 2^{x} \bmod 15 = 1 \bmod 15$$
@@ -170,7 +170,7 @@ where \(|0\rangle\) represents the ground state of 9 qubits.
 
 (the sentence is cut off at the bottom of the frame; the fraction itself is not visible).
 
-![](/mit-raw/week1/media/media/image46.png)
+![](week1/media/media/image46.png)
 
 $$\frac{c}{2^l}=\frac{427}{2^9}=0+\cfrac{1}{1+\cfrac{1}{5+\cfrac{1}{42+\cfrac{1}{2}}}}$$
 $$\gcd(z_0,r_0)=\gcd(0,1)=1$$
@@ -1038,7 +1038,7 @@ and then did classical post-processing.
 
 <!-- frame 1:17 · diagram · week1/media/media/image67.png -->
 
-![](/mit-raw/week1/media/media/image67.png)
+![](week1/media/media/image67.png)
 
 $$|+\rangle^{n}\xrightarrow{\;x\;} H^{\otimes n}\;\text{measure},\qquad |0\rangle^{n}\xrightarrow{\;f(x)\;}$$
 $$H^{\otimes n}=\text{QFT over }(\mathbb{Z}_2)^{n}$$
@@ -1464,7 +1464,7 @@ And then we do classical post-processing.
 
 <!-- frame 5:36 · diagram · week1/media/media/image19.png -->
 
-![](/mit-raw/week1/media/media/image19.png)
+![](week1/media/media/image19.png)
 
 $$|+\rangle^{2n}$$
 $$|0\rangle^{n}$$
@@ -1609,7 +1609,7 @@ with the following restrictions:
 
 ## **Images**
 
-![](/mit-raw/week1/media/media/image45.png)
+![](week1/media/media/image45.png)
 
 $$f(a_1)\neq f(a_2)$$
 $$a_1\oplus s=a_2,\quad s\neq 0^n$$
@@ -1648,7 +1648,7 @@ In the above equation we understand \(a\) to represent a binary number that runs
 
 The frame cuts off at the start of the next displayed equation.
 
-![](/mit-raw/week1/media/media/image28.png)
+![](week1/media/media/image28.png)
 
 $$\frac{1}{\sqrt{2^{n}}}\sum_{a=0}^{2^{n}-1}|a\rangle|0^{n}\rangle \xrightarrow{U_f} \frac{1}{\sqrt{2^{n}}}\sum_{a=0}^{2^{n}-1}|a\rangle|f(a)\rangle$$
 $$\frac{1}{\sqrt{2^{n}}}\sum_{a=0}^{2^{n}-1}|a\rangle|f(a)\rangle \xrightarrow{H^{\otimes n} I^{\otimes n}} \frac{1}{2^{n}}\sum_{b=0}^{2^{n}-1}\sum_{a=0}^{2^{n}-1}(-1)^{a\cdot b}|b\rangle|f(a)\rangle.$$
@@ -2485,7 +2485,7 @@ this section, you will learn about this quantum subroutine.
 
 <!-- frame 2:22 · diagram · week1/media/media/image32.png -->
 
-![](/mit-raw/week1/media/media/image32.png)
+![](week1/media/media/image32.png)
 
 $$e^{\frac{-2\pi i x_{0} z}{2^{2l}}}$$
 $$e^{\frac{-2\pi i (x_{0}-r) z}{2^{2l}}}$$
@@ -2985,7 +2985,7 @@ of around 300 pulses.
 
 <!-- frame 0:39 · diagram · week1/media/media/image7.png -->
 
-![](/mit-raw/week1/media/media/image7.png)
+![](week1/media/media/image7.png)
 
 # Pulse Sequence (a=7)
 
@@ -3161,7 +3161,7 @@ had fewer than 12 qubits, and so certain simplifications
 
 <!-- frame 1:46 · diagram · week1/media/media/image57.png -->
 
-![](/mit-raw/week1/media/media/image57.png)
+![](week1/media/media/image57.png)
 
 # Bloch spheres: period register and modular-multiplication register
 
@@ -3389,7 +3389,7 @@ Section: case of study: demonstrations of shor\'s algorithm
 
 <!-- frame 7:56 · slide · week1/media/media/image55.png -->
 
-![](/mit-raw/week1/media/media/image55.png)
+![](week1/media/media/image55.png)
 
 # Simulation of Decoherence
 
@@ -3521,7 +3521,7 @@ And certainly, it was clear that there was an enormous interest
 
 <!-- frame 0:39 · diagram · week1/media/media/image7.png -->
 
-![](/mit-raw/week1/media/media/image7.png)
+![](week1/media/media/image7.png)
 
 # Pulse Sequence (a=7)
 
@@ -5491,7 +5491,7 @@ The third step is the quantum Fourier transform.
 
 <!-- frame 2:21 · diagram · week1/media/media/image13.png -->
 
-![](/mit-raw/week1/media/media/image13.png)
+![](week1/media/media/image13.png)
 
 $$a^x \bmod N$$
 
@@ -5639,7 +5639,7 @@ are a being 7 and 11.
 
 <!-- frame 3:26 · diagram · week1/media/media/image12.png -->
 
-![](/mit-raw/week1/media/media/image12.png)
+![](week1/media/media/image12.png)
 
 $$
 a,\ a^{2},\ a^{4},\ a^{8},\ a^{16},\ a^{32},\ a^{64},\ a^{128}
@@ -5691,7 +5691,7 @@ to realize the modular exponentiation.
 
 <!-- frame 3:38 · diagram · week1/media/media/image70.png -->
 
-![](/mit-raw/week1/media/media/image70.png)
+![](week1/media/media/image70.png)
 
 # Simplest Meaningful Factoring?
 
@@ -5913,7 +5913,7 @@ with one bit of x involved\-- the least significant bit.
 
 <!-- frame 5:23 · slide · week1/media/media/image8.png -->
 
-![](/mit-raw/week1/media/media/image8.png)
+![](week1/media/media/image8.png)
 
 $$
 11^{1} \bmod 15 = 11
@@ -6154,7 +6154,7 @@ This circuit includes both the easy and the hard cases.
 
 <!-- frame 6:49 · diagram · week1/media/media/image56.png -->
 
-![](/mit-raw/week1/media/media/image56.png)
+![](week1/media/media/image56.png)
 
 # Simplest Meaningful Factoring?
 
@@ -6209,7 +6209,7 @@ modulo 15, we find that this sequence of gates suffices.
 
 <!-- frame 7:05 · diagram · week1/media/media/image10.png -->
 
-![](/mit-raw/week1/media/media/image10.png)
+![](week1/media/media/image10.png)
 
 $$
 \sum_{x=000\ldots111} |x\rangle
@@ -6446,7 +6446,7 @@ was also done, this using linear optics quantum computing.
 
 <!-- frame 8:53 · slide · week1/media/media/image1.png -->
 
-![](/mit-raw/week1/media/media/image1.png)
+![](week1/media/media/image1.png)
 
 # Shor Algorithm Realizations: Prior Art & Perspective
 
@@ -6550,7 +6550,7 @@ This point is driven home by a beautiful article
 
 <!-- frame 9:43 · slide · week1/media/media/image15.png -->
 
-![](/mit-raw/week1/media/media/image15.png)
+![](week1/media/media/image15.png)
 
 $$a^2 \bmod N$$
 
@@ -6653,7 +6653,7 @@ One of the main points of the trapped ion quantum computing
 
 <!-- frame 10:27 · slide · week1/media/media/image30.png -->
 
-![](/mit-raw/week1/media/media/image30.png)
+![](week1/media/media/image30.png)
 
 Title (yellow banner): Quantum Factoring as a Test of Scalability
 
@@ -6797,7 +6797,7 @@ And finally, one of the most important goals
 
 <!-- frame 11:38 · slide · week1/media/media/image53.png -->
 
-![](/mit-raw/week1/media/media/image53.png)
+![](week1/media/media/image53.png)
 
 Yellow title: Quantum Factoring as a Test of Scalability
 
@@ -7035,7 +7035,7 @@ can connect with the D5/2 level via an 854 nanometer
 
 <!-- frame 1:07 · diagram · week1/media/media/image40.png -->
 
-![](/mit-raw/week1/media/media/image40.png)
+![](week1/media/media/image40.png)
 
 Title: Two-level Atom = qubit
 
@@ -7115,7 +7115,7 @@ also form a closed cycle and provide the primary transitions
 
 <!-- frame 1:49 · diagram · week1/media/media/image17.png -->
 
-![](/mit-raw/week1/media/media/image17.png)
+![](week1/media/media/image17.png)
 
 # Two-level Atom = qubit
 
@@ -7190,7 +7190,7 @@ via electrical voltage is applied.
 
 <!-- frame 2:20 · diagram · week1/media/media/image21.png -->
 
-![](/mit-raw/week1/media/media/image21.png)
+![](week1/media/media/image21.png)
 
 Title (yellow, underlined): Trapping an ion
 
@@ -7421,7 +7421,7 @@ First, imagine rotating the electrode configuration
 
 <!-- frame 4:20 · diagram · week1/media/media/image42.png -->
 
-![](/mit-raw/week1/media/media/image42.png)
+![](week1/media/media/image42.png)
 
 Title: Trapping an ion
 
@@ -7469,7 +7469,7 @@ This configuration still traps ions.
 
 <!-- frame 4:44 · diagram · week1/media/media/image51.png -->
 
-![](/mit-raw/week1/media/media/image51.png)
+![](week1/media/media/image51.png)
 
 Title: Trapping an ion
 
@@ -7566,7 +7566,7 @@ at the University of Mainz, MIT, Maryland, Sussex, Sandia
 
 <!-- frame 5:30 · slide · week1/media/media/image2.png -->
 
-![](/mit-raw/week1/media/media/image2.png)
+![](week1/media/media/image2.png)
 
 # Segmented surface-electrode ion traps
 
@@ -7624,7 +7624,7 @@ The ion trapped chips have also been
 
 <!-- frame 5:54 · slide · week1/media/media/image22.png -->
 
-![](/mit-raw/week1/media/media/image22.png)
+![](week1/media/media/image22.png)
 
 Title: MIT Cryogenic Ion Trap Chip
 
@@ -7890,7 +7890,7 @@ that a multi-qubit gate operation is
 
 <!-- frame 8:21 · slide · week1/media/media/image33.png -->
 
-![](/mit-raw/week1/media/media/image33.png)
+![](week1/media/media/image33.png)
 
 $$U_{\sigma_z^{(j)}}(\theta) = e^{-i\frac{\theta}{2}\sigma_z^{(j)}}$$
 $$S_x^{2} = \sigma_x^{(0)}\sigma_x^{(1)} + \sigma_x^{(1)}\sigma_x^{(2)} + \sigma_x^{(0)}\sigma_x^{(2)}$$
@@ -7953,7 +7953,7 @@ The basic set of Molmer-Sorensen collective spin flip
 
 <!-- frame 8:38 · slide · week1/media/media/image14.png -->
 
-![](/mit-raw/week1/media/media/image14.png)
+![](week1/media/media/image14.png)
 
 $$H_i \in \{ S_y^{\,2},\, S_y,\, \sigma_z^{(1)},\, \sigma_z^{(2)},\, \ldots,\, \sigma_z^{(N)} \}$$
 
@@ -8096,7 +8096,7 @@ can also be employed as quantum memories
 
 <!-- frame 10:05 · slide · week1/media/media/image62.png -->
 
-![](/mit-raw/week1/media/media/image62.png)
+![](week1/media/media/image62.png)
 
 # TIQC Capabilities at a glance: Qubits & Gates (2014)
 
@@ -8328,7 +8328,7 @@ Third, multi-qubit gate fidelities
 
 <!-- frame 1:17 · slide · week1/media/media/image74.png -->
 
-![](/mit-raw/week1/media/media/image74.png)
+![](week1/media/media/image74.png)
 
 # TIQC Realization of Shor's Algorithm: Goals & Challenge
 
@@ -8482,7 +8482,7 @@ to read out single qubits and to re-initialize and reset
 
 <!-- frame 2:26 · slide · week1/media/media/image39.png -->
 
-![](/mit-raw/week1/media/media/image39.png)
+![](week1/media/media/image39.png)
 
 Slide title (yellow banner): Challenge 1: Feed-forward control → KQFT
 
@@ -8653,7 +8653,7 @@ by counting the number of uses of the permutation operation.
 
 <!-- frame 3:37 · slide · week1/media/media/image23.png -->
 
-![](/mit-raw/week1/media/media/image23.png)
+![](week1/media/media/image23.png)
 
 $$\Pi^{r} = 1$$
 $$|x\rangle \xrightarrow{H^{\otimes \ell}} \bullet \xrightarrow{QFT^{-1}} \text{measure}$$
@@ -8701,7 +8701,7 @@ And it simplifies to this 3-qubit quantum
 
 <!-- frame 3:49 · diagram · week1/media/media/image4.png -->
 
-![](/mit-raw/week1/media/media/image4.png)
+![](week1/media/media/image4.png)
 
 $$
 |x_2\rangle = |0\rangle,\quad |x_1\rangle = |0\rangle,\quad |x_0\rangle = |0\rangle
@@ -8760,7 +8760,7 @@ and produced these results shown in red,
 
 <!-- frame 4:03 · diagram · week1/media/media/image16.png -->
 
-![](/mit-raw/week1/media/media/image16.png)
+![](week1/media/media/image16.png)
 
 # Experimental results: Quantum Order-Finding with 3 ions
 
@@ -8841,7 +8841,7 @@ and the algorithm finds the order of a to the x mod N.
 
 <!-- frame 4:33 · slide · week1/media/media/image31.png -->
 
-![](/mit-raw/week1/media/media/image31.png)
+![](week1/media/media/image31.png)
 
 $$\pi(y) = ay \bmod N \text{ for } y = 1$$
 $$a^{r/2} \pm 1$$
@@ -8970,7 +8970,7 @@ only uses local information and is blind to the final result,
 
 <!-- frame 5:25 · diagram · week1/media/media/image48.png -->
 
-![](/mit-raw/week1/media/media/image48.png)
+![](week1/media/media/image48.png)
 
 Yellow title: Kitaev-Shor implementation (15 base 7)
 
@@ -9026,7 +9026,7 @@ been realized with trapped ion systems before this experiment.
 
 <!-- frame 5:45 · diagram · week1/media/media/image54.png -->
 
-![](/mit-raw/week1/media/media/image54.png)
+![](week1/media/media/image54.png)
 
 Yellow title: Experimental results: Kitaev-Shor implementation
 
@@ -9146,7 +9146,7 @@ TIQC-SPICE compiles quantum algorithms into laser pulses,
 
 <!-- frame 6:36 · diagram · week1/media/media/image25.png -->
 
-![](/mit-raw/week1/media/media/image25.png)
+![](week1/media/media/image25.png)
 
 Title (yellow banner): Challenge 4: Predicting Scaling → TIQC-SPICE
 
@@ -9199,7 +9199,7 @@ cases of the quantum factoring demonstration.
 
 <!-- frame 7:04 · slide · week1/media/media/image20.png -->
 
-![](/mit-raw/week1/media/media/image20.png)
+![](week1/media/media/image20.png)
 
 Title (yellow banner): Challenge 4: Predicting Scaling → TIQC-SPICE
 
@@ -9307,7 +9307,7 @@ These results indicate that scalability is largely
 
 <!-- frame 7:52 · slide · week1/media/media/image66.png -->
 
-![](/mit-raw/week1/media/media/image66.png)
+![](week1/media/media/image66.png)
 
 # Quantum Factoring with Trapped Ions: a Test of Scalability
 
@@ -9365,7 +9365,7 @@ Fourier Montgomery Multiplier as an elementary building block,
 
 <!-- frame 8:09 · slide · week1/media/media/image11.png -->
 
-![](/mit-raw/week1/media/media/image11.png)
+![](week1/media/media/image11.png)
 
 $$
 2n+2,\quad O(12n^{2}),\quad O(n),\quad <3n
@@ -9866,7 +9866,7 @@ and qp is the inverse of q mod p, then by construction,
 
 <!-- frame 2:48 · slide · week1/media/media/image41.png -->
 
-![](/mit-raw/week1/media/media/image41.png)
+![](week1/media/media/image41.png)
 
 $$a=\pm p p_q \pm q q_p$$
 $$a^2=1 \pmod{p}$$
@@ -10102,7 +10102,7 @@ Section: case study: demonstrations of shor\'s algorithm
 
 ## **PRACTICE (3 questions)**
 
-## ![](/mit-raw/week1/media/media/image44.png)
+## ![](week1/media/media/image44.png)
 
 Graded question (no video clock).
 
@@ -10119,7 +10119,7 @@ Radio options (none selected):
 
 Save. Submit. You have used 0 of 2 attempts.
 
-![](/mit-raw/week1/media/media/image61.png)
+![](week1/media/media/image61.png)
 
 # Q3: Trapped Ions
 
@@ -10142,7 +10142,7 @@ Section: Week 1 qiz
 
 ## **PRACTICE (5 questions)**
 
-## ![](/mit-raw/week1/media/media/image35.png)
+## ![](week1/media/media/image35.png)
 
 $$m = 9726$$
 $$N = 11413$$
@@ -10163,7 +10163,7 @@ Save
 Submit
 You have used 0 of 1 attempt
 
-![](/mit-raw/week1/media/media/image72.png)
+![](week1/media/media/image72.png)
 
 $$c=9167,\quad p=101,\quad q=113,\quad e=13$$
 
@@ -10179,7 +10179,7 @@ Submit · You have used 0 of 1 attempt · Save
 
 No video player clock on this page.
 
-![](/mit-raw/week1/media/media/image63.png)
+![](week1/media/media/image63.png)
 
 $$|j\rangle=|j_1 j_2\rangle \rightarrow \left(\frac{|0\rangle+\exp(2\pi i\, 0.j_2)|1\rangle}{\sqrt{2}}\right)\otimes\left(\frac{|0\rangle+\exp(2\pi i\, 0.j_1 j_2)|1\rangle}{\sqrt{2}}\right)$$
 $$\phi_2=2\pi\, 0.j_1 j_2$$
@@ -10205,7 +10205,7 @@ Submit · You have used 0 of 1 attempt · Save
 
 No video player clock on this page.
 
-![](/mit-raw/week1/media/media/image50.png)
+![](week1/media/media/image50.png)
 
 Graded question (no video clock).
 
@@ -10223,7 +10223,7 @@ Four radio options, none selected. Each ends in a SWAP (× on both wires, joined
 
 Save. Submit. You have used 0 of 1 attempt.
 
-![](/mit-raw/week1/media/media/image58.png)
+![](week1/media/media/image58.png)
 
 # Q5: Period Finding Algorithm
 

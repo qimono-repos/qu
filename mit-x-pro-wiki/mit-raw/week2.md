@@ -4,7 +4,7 @@ Pre-Assesment
 
 # Qiz: 9 questions
 
-![](/mit-raw/week2/media/media/image32.png)
+![](week2/media/media/image32.png)
 
 Please take 10 minutes to complete this required Pre-Assessment. Once completed, the rest of the course content will unlock and course materials will become available to you.
 
@@ -14,7 +14,7 @@ You will receive credit towards your overall grade for completing both the Pre- 
 
 **Note:** You will not see whether or not you submitted the correct answer, but you will see a confirmation notice that an answer has been submitted.
 
-![](/mit-raw/week2/media/media/image3.png)
+![](week2/media/media/image3.png)
 
 # Q1: Modern Cryptography Schemes
 1.0/1.0 point (graded)
@@ -28,7 +28,7 @@ Concerning the role of encryption and decryption processes, select the valid sta
 
 Green check mark shown. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image43.png)
+![](week2/media/media/image43.png)
 
 # Q2: Reduction of the Factorization Problem
 1.0/1.0 point (graded)
@@ -42,7 +42,7 @@ Although the goal of Shor's algorithm is to factorize a number, this algorithm r
 
 Green check mark. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image50.png)
+![](week2/media/media/image50.png)
 
 # Q3: Post-Quantum Cryptography
 1.0/1.0 point (graded)
@@ -56,7 +56,7 @@ If there is no quantum computer capable of decrypting our secrets yet, why shoul
 
 Green check mark. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image8.png)
+![](week2/media/media/image8.png)
 
 $$\frac{|H\rangle_A|H\rangle_B + |V\rangle_A|V\rangle_B}{\sqrt{2}}, \qquad (1)$$
 
@@ -78,7 +78,7 @@ Alice takes her photon ($A$) to the Moon and Bob takes his photon ($B$) to Mars.
 
 Green check mark shown. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image42.png)
+![](week2/media/media/image42.png)
 
 # Q5: Quantum Teleportation
 1.0/1.0 point (graded)
@@ -102,7 +102,7 @@ Which one of the following phrases is not valid?
 
 Green check mark. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image18.png)
+![](week2/media/media/image18.png)
 
 $$|\psi_0\rangle \to \exp(-iHt)|\psi_0\rangle.$$
 
@@ -121,7 +121,7 @@ $$|\psi_0\rangle \to \exp(-iHt)|\psi_0\rangle.$$
 
 Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image31.png)
+![](week2/media/media/image31.png)
 
 $$H = T_{nuc} + T_{elec} + V_{nn} + V_{nc} + V_{ee}, \qquad (9)$$
 
@@ -143,7 +143,7 @@ where $T_{nuc}$ and $T_{elec}$ refer to the kinetic energy of the nuclei and ele
 
 Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image40.png)
+![](week2/media/media/image40.png)
 
 # Q8: Variational Quantum Eigensolver
 1.0/1.0 point (graded)
@@ -159,7 +159,7 @@ Which one of the following steps of the algorithm is run in a classical computer
 
 Green check mark. Show answer. Submit. You have used 1 of 1 attempt.
 
-![](/mit-raw/week2/media/media/image39.png)
+![](week2/media/media/image39.png)
 
 # Q9: Adiabatic Quantum Computing
 1.0/1.0 point (graded)
@@ -178,7 +178,7 @@ WEEK 1
 
 Introduction
 
-![](/mit-raw/week2/media/media/image27.png)
+![](week2/media/media/image27.png)
 
 # Week 1
 
@@ -672,15 +672,15 @@ there are three images. the first image is a list of classical gates.
 the second is a list of quantum one-qubit gates and the third is a list
 of two-qubit gates
 
-![](/mit-raw/week2/media/media/image36.jpg)
+![](week2/media/media/image36.jpg)
 
-![](/mit-raw/week2/media/media/image46.jpg)
+![](week2/media/media/image46.jpg)
 
-![](/mit-raw/week2/media/media/image51.jpg)
+![](week2/media/media/image51.jpg)
 
 Modern Cryptography
 
-![](/mit-raw/week2/media/media/image9.png)
+![](week2/media/media/image9.png)
 
 $$p \times q \rightarrow N$$
 $$p \times q \leftarrow N$$
@@ -691,7 +691,7 @@ $$p \times q \leftarrow N$$
 
 **Hard** (right): $N$ enters a box labeled factor, $p \times q \leftarrow N$, and the two outputs are marked $?$ and $?.$
 
-![](/mit-raw/week2/media/media/image4.png)
+![](week2/media/media/image4.png)
 
 # RSA Algorithm
 
@@ -700,7 +700,7 @@ Diagram on a dark background:
 - Right: blue computer labeled **Bob**. Above Bob is an open (unlocked) padlock; a yellow key labeled **E** is to Bob's left; a black envelope icon is below Bob.
 - Bottom center: red computer labeled **Eve**.
 
-![](/mit-raw/week2/media/media/image5.png)
+![](week2/media/media/image5.png)
 
 # RSA Algorithm
 
@@ -709,7 +709,7 @@ Later frame of the same RSA diagram:
 - Right: blue computer **Bob**, with a yellow key labeled **E** to his left.
 - Bottom center: red computer **Eve**, with a small closed padlock and a small yellow key to her right.
 
-![](/mit-raw/week2/media/media/image29.png)
+![](week2/media/media/image29.png)
 
 # Q1: Encryption/Decryption Process
 0.0/1.0 point (graded)
@@ -1804,7 +1804,7 @@ modern day communication systems.
 
 ## **Images**
 
-![](/mit-raw/week2/media/media/image26.png)
+![](week2/media/media/image26.png)
 
 $$\left(m^{e}\right)^{d} = m \pmod{N}$$
 
@@ -1818,7 +1818,7 @@ $$\left(m^{e}\right)^{d} = m \pmod{N}$$
 - $d$: numerical decryption key *(highlighted)*
 - $N$: large number (product of two prime numbers) *(highlighted)*
 
-![](/mit-raw/week2/media/media/image19.png)
+![](week2/media/media/image19.png)
 
 $$c = m^{e} \pmod{N}$$
 $$c^{d} = \left(m^{e}\right)^{d} = m \pmod{N}$$
@@ -1851,7 +1851,7 @@ In the decryption equation, the outer exponent $d$ and the modulus $N$ are highl
 - $N$: modulus is also used for decryption
 
 
-![](/mit-raw/week2/media/media/image37.png)
+![](week2/media/media/image37.png)
 
 $$p \times q \rightarrow N$$
 
@@ -1892,7 +1892,7 @@ The remainder $7$ on the $3^{3}$ line is highlighted in blue.
 
 Callout: "$k$ modulo $10$ is the remainder when dividing $k$ by $10$."
 
-![](/mit-raw/week2/media/media/image20.png)
+![](week2/media/media/image20.png)
 
 $$3^{j} \pmod{N}$$
 $$3^{1} = 3 \pmod{10} = 3$$
@@ -1928,7 +1928,7 @@ $$
 \end{align}
 $$
 
-![](/mit-raw/week2/media/media/image15.png)
+![](week2/media/media/image15.png)
 
 $$x^{i} \pmod{N},\quad i=1,2,3,\ldots,\quad N=p\times q$$
 $$\frac{(p-1)(q-1)}{r}=\text{integer}$$
@@ -1949,7 +1949,7 @@ $$\frac{(p-1)(q-1)}{r} = \text{integer}$$
 - Calculated (highlighted): $r' = (p-1)(q-1) = 1 \times 4 = 4$
 - Observed: $r = 4$
 
-![](/mit-raw/week2/media/media/image28.png)
+![](week2/media/media/image28.png)
 
 $$3 \le e \le r$$
 $$e = 2^{16} + 1 = 65{,}537 \rightarrow 10000000000000001$$
@@ -1967,7 +1967,7 @@ $$e \cdot d = 1 \pmod{r} \rightarrow d = e^{-1} \pmod{r}$$
 
 *Alice makes public: $e$ and $N$*
 
-![](/mit-raw/week2/media/media/image2.png)
+![](week2/media/media/image2.png)
 
 $$N = pq$$
 $$r = (p-1)(q-1)$$
@@ -3348,7 +3348,7 @@ will write rather than as we have been doing in this course.
 
 ## **Images**
 
-![](/mit-raw/week2/media/media/image14.png)
+![](week2/media/media/image14.png)
 
 $$|0\rangle^{\otimes 2L}$$
 $$2^{L} > 2r_{\text{total}} = N \rightarrow N^{2} < 2^{2L} < 2N^{2} \rightarrow 2L \text{ qubits}$$
@@ -3367,7 +3367,7 @@ A play-button overlay sits in the middle of the frame. Below: $|0\rangle^{\otime
 
 The subscript on $r$ is small; it reads as "total".
 
-![](/mit-raw/week2/media/media/image10.png)
+![](week2/media/media/image10.png)
 
 $$|0\rangle^{\otimes 2L}$$
 
@@ -3379,7 +3379,7 @@ Blue box labeled **Initialize**:
 
 Below the box, the same two kets sit side by side: yellow $|0\rangle^{\otimes 2L}$ and green $|0\rangle^{\otimes 2L}$.
 
-![](/mit-raw/week2/media/media/image21.png)
+![](week2/media/media/image21.png)
 
 $$|0\rangle^{\otimes 2L}$$
 $$H^{\otimes 2L}$$
@@ -3962,7 +3962,7 @@ as a sum over x.
 
 <!-- frame 3:56 · diagram · week2/media/media/image38.png -->
 
-![](/mit-raw/week2/media/media/image38.png)
+![](week2/media/media/image38.png)
 
 $$|0\rangle^{\otimes 2L} \xrightarrow{H^{\otimes 2L}} \frac{1}{\sqrt{2^{2L}}}\left(|0\rangle + |1\rangle\right)^{\otimes 2L}|0\rangle^{\otimes 2L}$$
 $$= \frac{1}{\sqrt{2^{2L}}}\left(|000\ldots 0\rangle + \ldots + |111\ldots 1\rangle\right)|0\rangle^{\otimes 2L}$$
@@ -4024,7 +4024,7 @@ outputs a number a to the x power modulo N.
 
 <!-- frame 4:11 · diagram · week2/media/media/image45.png -->
 
-![](/mit-raw/week2/media/media/image45.png)
+![](week2/media/media/image45.png)
 
 $$|0\rangle^{\otimes 2L}$$
 $$H^{\otimes 2L}$$
@@ -4270,7 +4270,7 @@ spike at plus or minus that frequency
 
 <!-- frame 5:41 · slide · week2/media/media/image22.png -->
 
-![](/mit-raw/week2/media/media/image22.png)
+![](week2/media/media/image22.png)
 
 $$y_k \equiv \frac{1}{\sqrt{N}} \sum_{j=0}^{N-1} x_j e^{i 2\pi j k / N}$$
 
@@ -4381,7 +4381,7 @@ Transform of the probability amplitudes xj.
 
 <!-- frame 6:25 · slide · week2/media/media/image11.png -->
 
-![](/mit-raw/week2/media/media/image11.png)
+![](week2/media/media/image11.png)
 
 $$y_k = \frac{1}{\sqrt{N}}\sum_{j=0}^{N-1} x_j e^{i 2\pi jk/N}$$
 $$|j\rangle \rightarrow \frac{1}{\sqrt{N}}\sum_{k=0}^{N-1} e^{i 2\pi jk/N}|k\rangle$$
@@ -4690,7 +4690,7 @@ Thus, it can be used to find the period
 
 <!-- frame 8:19 · diagram · week2/media/media/image41.png -->
 
-![](/mit-raw/week2/media/media/image41.png)
+![](week2/media/media/image41.png)
 
 $$|0\rangle^{\otimes 2L}$$
 $$H^{\otimes 2L}$$
@@ -4788,7 +4788,7 @@ quantum fourier transform.
 
 ## **Images**
 
-![](/mit-raw/week2/media/media/image7.png)
+![](week2/media/media/image7.png)
 
 $$x = 0,1,2,3,4,5,6,7,8,9,10,11,\ldots,2^{(2L)}-1$$
 $$f(x) = 1,3,9,7,1,3,9,7,1,3,9,7,\ldots,2^{(2L)}-1$$
@@ -5419,7 +5419,7 @@ We won\'t discuss here in detail how that\'s done.
 
 <!-- frame 4:35 · slide · week2/media/media/image49.png -->
 
-![](/mit-raw/week2/media/media/image49.png)
+![](week2/media/media/image49.png)
 
 $$\left(\frac{2\pi}{2^{2L}}zr\right)=2\pi d \longrightarrow \frac{1}{2^{2L}}zr=\mathrm{integer}=d \longrightarrow z=d\times\frac{2^{2L}}{r}$$
 $$w=f(x_0)$$
@@ -5580,7 +5580,7 @@ But in our case here, we\'re OK.
 
 <!-- frame 5:36 · slide · week2/media/media/image25.png -->
 
-![](/mit-raw/week2/media/media/image25.png)
+![](week2/media/media/image25.png)
 
 $$\gcd(a,N)=1$$
 $$a^{x} \bmod N$$
@@ -5748,7 +5748,7 @@ Therefore, p equals 2, q equals 5\--
 
 <!-- frame 6:35 · slide · week2/media/media/image48.png -->
 
-![](/mit-raw/week2/media/media/image48.png)
+![](week2/media/media/image48.png)
 
 $$a^{r}\equiv 1\bmod N$$
 $$a^{r}-1=kN$$
@@ -5944,7 +5944,7 @@ When the system consists of more than one qubit and is not initialized in its gr
 The figure below shows a graphical representation of the Quantum Fourier
 Transform for an n-qubit system.
 
-![](/mit-raw/week2/media/media/image6.png)
+![](week2/media/media/image6.png)
 
 $$\frac{|0\rangle+\exp(2\pi i\,0.j_n)|1\rangle}{\sqrt{2}}$$
 $$\frac{|0\rangle+\exp(2\pi i\,0.j_{n-1}j_n)|1\rangle}{\sqrt{2}}$$
@@ -6023,7 +6023,7 @@ $$R_k|1\rangle = \exp\left(i \frac{2\pi}{2^{k}}\right)|1\rangle.$$
 
 The circuit figure itself is not in this frame.
 
-![](/mit-raw/week2/media/media/image44.png)
+![](week2/media/media/image44.png)
 
 $$|j_1\rangle,\ |j_2\rangle,\ |j_3\rangle,\ |j_4\rangle,\ |j_{n-1}\rangle,\ |j_n\rangle$$
 

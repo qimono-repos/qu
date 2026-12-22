@@ -39,7 +39,7 @@ supply the $x-y$ and $x+y$ above. If the condition fails, draw another $g$. (A s
 
 Worked examples in the course, both with $N = 21$:
 
-- $g = 2$: the powers of 2 mod 21 repeat with $2^6 \equiv 1 \pmod{21}$, so $r = 6$ and $\gcd(2^3 - 1, 21) = 7$ ([raw week 1](/mit-raw/week1.md), "How do we find x² and y²?").
+- $g = 2$: the powers of 2 mod 21 repeat with $2^6 \equiv 1 \pmod{21}$, so $r = 6$ and $\gcd(2^3 - 1, 21) = 7$ ([raw week 1](../../mit-raw/week1.md), "How do we find x² and y²?").
 - $g = 11$: the full quantum walk-through on a 9-qubit first register is on [[concepts/period-finding]].
 
 ## Quantum part
@@ -50,9 +50,9 @@ The period is recovered in time polynomial in $\log r$, not linear in $r$. An ap
 
 ## Circuit: order finding for N = 15 (generated with Qiskit)
 
-Order finding for $N = 15$, $a = 7$: phase estimation of $U|x\rangle = |7x \bmod 15\rangle$, with the work register starting in $|1\rangle$. Counting qubit $c_j$ controls $U^{2^j}$, i.e. multiplication by $7^{2^j} \bmod 15 = 7, 4, 1, 1$. The last two are the identity, because $7^4 \equiv 1$, a first hint that the order is 4. The multipliers are permutation-matrix gates, not an efficient modular-arithmetic circuit. Generator: [`tools/circuits/circuits.py`](/tools/circuits/circuits.py) (`shor_order_finding`).
+Order finding for $N = 15$, $a = 7$: phase estimation of $U|x\rangle = |7x \bmod 15\rangle$, with the work register starting in $|1\rangle$. Counting qubit $c_j$ controls $U^{2^j}$, i.e. multiplication by $7^{2^j} \bmod 15 = 7, 4, 1, 1$. The last two are the identity, because $7^4 \equiv 1$, a first hint that the order is 4. The multipliers are permutation-matrix gates, not an efficient modular-arithmetic circuit. Generator: [`tools/circuits/circuits.py`](../../tools/circuits/circuits.py) (`shor_order_finding`).
 
-![Shor order finding, N = 15, a = 7, 4 counting qubits](/wiki/media/circuits/shor-order-finding-15.svg)
+![Shor order finding, N = 15, a = 7, 4 counting qubits](../media/circuits/shor-order-finding-15.svg)
 
 ```text
      ┌───┐                                                        ┌─────────┐┌─┐         

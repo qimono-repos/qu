@@ -7,7 +7,7 @@ raw: mit-raw/week1.md
 
 # Shor's Algorithm: Order Finding Algorithm Measurement Result as a Geometric Sum
 
-Source page from week 1. [Raw week 1](/mit-raw/week1.md)
+Source page from week 1. [Raw week 1](../../mit-raw/week1.md)
 
 ## Learn
 

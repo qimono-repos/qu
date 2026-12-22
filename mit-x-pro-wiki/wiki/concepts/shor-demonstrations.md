@@ -10,15 +10,15 @@ The historical hardware demonstrations covered in this lesson factor small integ
 
 ## NMR, IBM, 2001: seven qubits for N = 15
 
-Factoring 15 started as a PhD challenge from Ike Chuang in 1998, after the first two-qubit NMR algorithms on chloroform. The final experiment used **seven qubits**: nuclear spins in a custom molecule, controlled with a four-channel NMR spectrometer, run in fall/winter 2000–2001 at IBM. The analysis of the circuit showed that "only seven qubits are needed to realize Shor's algorithm for factoring 15," for both the easy and the hard case of the base ([raw week 1](/mit-raw/week1.md), NMR pages, ~lines 3410–4590). ^nmr-2001
+Factoring 15 started as a PhD challenge from Ike Chuang in 1998, after the first two-qubit NMR algorithms on chloroform. The final experiment used **seven qubits**: nuclear spins in a custom molecule, controlled with a four-channel NMR spectrometer, run in fall/winter 2000–2001 at IBM. The analysis of the circuit showed that "only seven qubits are needed to realize Shor's algorithm for factoring 15," for both the easy and the hard case of the base ([raw week 1](../../mit-raw/week1.md), NMR pages, ~lines 3410–4590). ^nmr-2001
 
 ## Trapped ions, 2016: Kitaev QFT plus qubit recycling
 
-Monz, Chuang, Blatt et al. replaced the multi-qubit QFT with **Kitaev's serial, single-qubit version**, which uses feed-forward from mid-circuit measurements. One control ion is measured and re-prepared ("recycled") several times, while other ions act as quantum memory. The general count in the lecture is $\log N + 1$ qubits ("for 15, this works out to five bits as the minimum"). The results slide lists the hard case as **"Feed-forward · 5 ions · Fredkins, CNOTs"** ([raw week 1](/mit-raw/week1.md), trapped-ion pages, ~lines 6876–9500). ^trapped-ions-2016
+Monz, Chuang, Blatt et al. replaced the multi-qubit QFT with **Kitaev's serial, single-qubit version**, which uses feed-forward from mid-circuit measurements. One control ion is measured and re-prepared ("recycled") several times, while other ions act as quantum memory. The general count in the lecture is $\log N + 1$ qubits ("for 15, this works out to five bits as the minimum"). The results slide lists the hard case as **"Feed-forward · 5 ions · Fredkins, CNOTs"** ([raw week 1](../../mit-raw/week1.md), trapped-ion pages, ~lines 6876–9500). ^trapped-ions-2016
 
 ## "Pretending to factor": the compilation trap
 
-If you already know the answer, you can choose the base $a$ so that $r = 2$ (the "easy case") and compile the circuit down to almost nothing. The lecture's slide lists photonic $N = 21$ (2011), superconducting $N = 15$ with 3 qubits and 2 CNOTs (2012), and "compiled factoring with one qubit". Smolin, Smith and Vargo (*Nature* 499, 2013) made the point explicitly: over-compiled demonstrations prove very little ([raw week 1](/mit-raw/week1.md), "pretending to factor", ~line 9440). ^pretending-to-factor
+If you already know the answer, you can choose the base $a$ so that $r = 2$ (the "easy case") and compile the circuit down to almost nothing. The lecture's slide lists photonic $N = 21$ (2011), superconducting $N = 15$ with 3 qubits and 2 CNOTs (2012), and "compiled factoring with one qubit". Smolin, Smith and Vargo (*Nature* 499, 2013) made the point explicitly: over-compiled demonstrations prove very little ([raw week 1](../../mit-raw/week1.md), "pretending to factor", ~line 9440). ^pretending-to-factor
 
 ## Primary-paper verification (2026-11-30)
 

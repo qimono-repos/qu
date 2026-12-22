@@ -10,7 +10,7 @@ Encryption turns readable **plaintext** into unreadable **ciphertext** using a k
 
 ## Vocabulary
 
-A **cipher** is the algorithm that maps plaintext to ciphertext under a cryptographic key. Enigma was an electro-mechanical rotor cipher machine: each character of the plaintext was substituted according to the rotor wiring, and the rotor shifted after every character ([raw week 2](/mit-raw/week2.md), "Modern cryptography", ~line 741). **Encryption** produces ciphertext from plaintext; **decryption** recovers the plaintext from the ciphertext. ^cipher-terms
+A **cipher** is the algorithm that maps plaintext to ciphertext under a cryptographic key. Enigma was an electro-mechanical rotor cipher machine: each character of the plaintext was substituted according to the rotor wiring, and the rotor shifted after every character ([raw week 2](../../mit-raw/week2.md), "Modern cryptography", ~line 741). **Encryption** produces ciphertext from plaintext; **decryption** recovers the plaintext from the ciphertext. ^cipher-terms
 
 ## Symmetric vs. asymmetric
 
@@ -18,7 +18,7 @@ A **cipher** is the algorithm that maps plaintext to ciphertext under a cryptogr
 
 **Asymmetric (public-key):** "a public key is used for encryption and a separate independent, private key is used for decryption," and the two are related mathematically through a one-way function (transcript, ~line 760ff). Diffie–Hellman (1976) introduced public-key key exchange; RSA (1978) is the workhorse. See [[concepts/rsa-cryptosystem]]. ^asymmetric-keys
 
-**How they're combined in practice:** public-key encryption is "primarily used to establish a secure channel and distribute symmetric keys, which are in turn used to encrypt messages," because asymmetric encryption is more resource-intensive ([raw week 2](/mit-raw/week2.md), line 816). So everyday secure traffic, including the "financial transactions" and "online sales" the lecture lists, relies on *both* families, not on one alone. ^hybrid-in-practice
+**How they're combined in practice:** public-key encryption is "primarily used to establish a secure channel and distribute symmetric keys, which are in turn used to encrypt messages," because asymmetric encryption is more resource-intensive ([raw week 2](../../mit-raw/week2.md), line 816). So everyday secure traffic, including the "financial transactions" and "online sales" the lecture lists, relies on *both* families, not on one alone. ^hybrid-in-practice
 
 ## Where quantum fits
 

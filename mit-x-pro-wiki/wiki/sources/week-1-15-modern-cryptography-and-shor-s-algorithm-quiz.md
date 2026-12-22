@@ -7,7 +7,7 @@ raw: mit-raw/week1.md
 
 # Modern Cryptography and Shor's Algorithm Quiz
 
-Source page from week 1. [Raw week 1](/mit-raw/week1.md)
+Source page from week 1. [Raw week 1](../../mit-raw/week1.md)
 
 ## Learn
 
